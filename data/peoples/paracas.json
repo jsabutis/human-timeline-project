@@ -1,0 +1,17 @@
+{
+  "name": "Paracas",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "People of the south coast of Peru, known for spectacular pottery and textiles and for early ground drawings. Their culture is the direct forerunner of the Nazca.",
+  "sources": [
+    { "title": "PLOS ONE: The Final Days of Paracas in Cerro del Gentil, Chincha Valley, Peru (2016)", "url": "https://doi.org/10.1371/journal.pone.0153465", "gives": [-800, -200], "read": "full", "says": "is the direct antecedent of the famous Nazca culture located a few hundred kilometers to the south (Fig 1). It is famous for its spectacular pottery, gourd and textile arts. Two generations of research teach us that Paracas developed around 800 BC and continued up to around 200 BC" },
+    { "title": "PNAS: A 2,300-year-old architectural and astronomical complex in the Chincha Valley, Peru (2014)", "url": "https://doi.org/10.1073/pnas.1406501111", "read": "abstract", "says": "a Late Paracas (ca. 400-100 BCE) mound and geoglyph complex in the middle Chincha Valley" },
+    { "title": "Nature Communications: Ancient DNA and spatial modeling reveal a pre-Inca trans-Andean parrot trade (2026)", "url": "https://doi.org/10.1038/s41467-026-69167-9", "gives": [-800, -100], "read": "full", "says": "Paracas (ca. 800–100 BCE)" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Paracas culture", "url": "https://en.wikipedia.org/wiki/Paracas_culture" }
+  ],
+  "phases": [
+    { "from": -800, "to": -101, "shape": [[-76.7, -12.9], [-75.8, -13], [-74.9, -14.6], [-75.3, -15.3], [-76.6, -14]] }
+  ]
+}

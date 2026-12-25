@@ -1,0 +1,16 @@
+{
+  "name": "Adena",
+  "group": "north-america",
+  "certainty": "approximate",
+  "desc": "Communities of the Ohio valley who buried their dead in earth mounds. One of those mounds, in Athens County, Ohio, held a charred ear of maize.",
+  "estimate": true,
+  "sources": [
+    { "title": "Science: Maize from an Adena Mound in Athens County, Ohio (1971)", "url": "https://doi.org/10.1126/science.171.3974.897", "read": "abstract", "says": "The discovery of a carbonized ear of maize in an Adena burial mound at Athens, Athens County, Ohio" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Adena culture", "url": "https://en.wikipedia.org/wiki/Adena_culture" }
+  ],
+  "phases": [
+    { "from": -500, "to": 100, "shape": [[-86, 39.9], [-83, 40.8], [-80.2, 40.3], [-80.4, 38.6], [-83.4, 37.6], [-85.9, 38.2]] }
+  ]
+}

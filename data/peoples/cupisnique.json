@@ -1,0 +1,15 @@
+{
+  "name": "Cupisnique",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "A culture of the north coast of Peru, dated to about 1500 to 650 BC. A ceramic bottle from the north coast in this period shows a person who has cut their own throat.",
+  "sources": [
+    { "title": "PLOS ONE: Bioarchaeological evidence of decapitation from Pacopampa in the northern Peruvian highlands (2019)", "url": "https://doi.org/10.1371/journal.pone.0210458", "gives": [-1500, -650], "read": "full", "says": "a ceramic bottle depicting an individual who had slit his own throat was discovered on the northern coast, dating to the time of Cupisnique (1500–650 BC)" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Cupisnique", "url": "https://en.wikipedia.org/wiki/Cupisnique" }
+  ],
+  "phases": [
+    { "from": -1500, "to": -650, "shape": [[-80, -6.2], [-79.2, -6.2], [-78.5, -7.6], [-78.3, -8.7], [-79.2, -8.7], [-80, -7.3]] }
+  ]
+}

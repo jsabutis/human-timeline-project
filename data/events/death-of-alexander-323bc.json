@@ -1,0 +1,11 @@
+{
+  "year": -323,
+  "label": "Death of Alexander",
+  "tier": "minor",
+  "desc": "Alexander the Great dies in Babylon in 323 BC, aged 32, after a fever of about two weeks. Poisoning and several infections have been proposed as the cause. His officers were soon fighting a civil war.",
+  "sources": [
+    { "title": "Emerging Infectious Diseases: Alexander the Great and West Nile Virus Encephalitis (2003)", "url": "https://doi.org/10.3201/eid0912.030288", "gives": [-323], "read": "full", "says": "Alexander the Great died in Babylon in 323 BC. His death at age 32 followed a 2-week febrile illness. Speculated causes of death have included poisoning" },
+    { "title": "Livius: Alexander the Great", "url": "https://www.livius.org/articles/person/alexander-the-great/", "read": "page", "says": "civil war between Alexander's officers was about to begin." }
+  ],
+  "checked": "2026-12-23"
+}

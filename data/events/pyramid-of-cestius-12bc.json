@@ -1,0 +1,10 @@
+{
+  "year": -12,
+  "label": "Pyramid of Cestius",
+  "tier": "minor",
+  "desc": "A pyramid 36 metres tall in Rome, built between 18 and 12 BC as the tomb of the magistrate Gaius Cestius. It belongs to a fashion for Egyptian models that took hold after Rome conquered Egypt. An inscription records that the work had to take no more than 330 days.",
+  "sources": [
+    { "title": "Turismo Roma: The Pyramid of Caius Cestius", "url": "https://www.turismoroma.it/en/places/pyramid-caius-cestius", "gives": [-18, -12], "read": "page", "says": "inspired by Egyptian models ... the construction works had to last no more than 330 days. ... The tomb was built along Via Ostiense, between 18 and 12 BC. ... The structure is 36.40 meters high" }
+  ],
+  "checked": "2026-12-23"
+}

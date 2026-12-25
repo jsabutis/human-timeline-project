@@ -1,0 +1,19 @@
+{
+  "year": -38000,
+  "when": { "from": -40000, "to": -36000, "kind": "range", "method": "luminescence", "certainty": "good" },
+  "label": "Lake Mungo",
+  "tier": "major",
+  "desc": "A dry lake in New South Wales, Australia, where the cremated remains of Mungo Lady were uncovered in 1968. They are about 40,000 years old and are believed to be the oldest ritual cremation in the world. Mungo Man, found nearby in 1974, had been buried with ochre about the same time.",
+  "remains": { "kind": "sapiens", "by": "form", "site": "Lake Mungo, New South Wales, Australia", "at": [143.1, -33.7], "found": 1968, "part": "The cremated remains of Mungo Lady and the ochred burial of Mungo Man", "now": "Mungo Lady was returned to the Traditional Owners in 1992 and Mungo Man in November 2017, to the Ngyiampaa, Mutthi Mutthi and Southern Paakantyi peoples" },
+  "sources": [
+    { "title": "DCCEEW: Willandra Lakes Region", "url": "https://www.dcceew.gov.au/parks-heritage/heritage/places/world/willandra", "gives": [-38000], "read": "page", "says": "Arumpo Mungo National Park Rd, Balranald, NSW, Australia ... Excavations in 1968 uncovered the cremated remains of ‘Mungo Lady’ in the dunes of Lake Mungo. At 40,000 years old, this is believed to be the oldest site of ritual cremation in the world. In 1974, the ochred burial of a male was found nearby. The skeleton, known as ‘Mungo Man’, is believed to be 40,000 years old." },
+    { "title": "Nature: New ages for human occupation and climatic change at Lake Mungo, Australia (2003)", "url": "https://doi.org/10.1038/nature01383", "gives": [-40000, -36000], "read": "abstract", "says": "both burials occurred at 40 +/- 2 kyr ago" },
+    { "title": "Bowler: Time to honour a historical legend, 50 years since the discovery of Mungo Lady (2018)", "url": "https://doi.org/10.64628/aa.3xv9ugrtm", "read": "full", "says": "His meticulous cranium reconstruction demonstrated the remains of a fully modern young woman. ... Returned to traditional owners by Alan Thorne in 1992, the skeletal remains of this legendary person" },
+    { "title": "ABC News: Mungo Man returned to ancestral home where he died 40,000 years ago (2017)", "url": "http://www.abc.net.au/news/2017-11-17/mungo-man-returned-to-ancestral-home/9159840", "read": "page", "says": "Mungo Man returned to ancestral home where he died 40,000 years ago ... Posted Fri 17 Nov 2017 ... Traditional owners say the return of the remains of the historic Mungo Man ... Today three different Aboriginal groups have connections to country around Lake Mungo" },
+    { "title": "NSW National Parks: Mungo National Park", "url": "https://www.nationalparks.nsw.gov.au/visit-a-park/parks/mungo-national-park", "read": "page", "says": "This extraordinary place is of great significance to the Ngyiampaa, Mutthi Mutthi and Southern Paakantyi people." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Lake Mungo", "url": "https://en.wikipedia.org/wiki/Lake_Mungo" }
+  ],
+  "checked": "2026-12-24"
+}

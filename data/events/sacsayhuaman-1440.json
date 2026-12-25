@@ -1,0 +1,19 @@
+{
+  "year": 1440,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Sacsayhuamán",
+  "tier": "minor",
+  "desc": "An Inca walled complex above Cusco, whose design is credited to the ruler Pachacuti. Its enormous stone blocks were shaped and fitted so closely that a knife blade cannot go into the joints. Graham Hancock ties such sites to a lost ice age culture, an idea archaeologists reject. Quarry studies show the Inca cut and fitted stone with simple tools.",
+  "sources": [
+    { "title": "Scientific American: Inca Stonemasonry, by Jean-Pierre Protzen (1986)", "url": "https://doi.org/10.1038/scientificamerican0286-94", "read": "page", "says": "Enormous stone blocks were quarried, shaped and fitted so closely that a knife blade cannot be inserted into the joints." },
+    { "title": "Journal of the Society of Architectural Historians: Inca Quarrying and Stonecutting, by Protzen (1985)", "url": "https://doi.org/10.2307/990027", "read": "page", "says": "Investigations of ancient quarry sites and of numerous cut-stone walls reveal that the amazing Inca constructions were built with very simple means." },
+    { "title": "Revista Española de Antropología Americana: El conjunto arqueológico de Saqsaywaman (Cusco): una aproximación a su arquitectura (2015)", "url": "https://doi.org/10.5209/rev_reaa.2014.v44.n1.47633", "read": "abstract", "says": "Saqaywaman was the great Sun House of Hanan Qusqu, built as a counterpoint to Coricancha in the unitary design of the city decided by the great Pachacuti." },
+    { "title": "The Conversation: With Netflix’s Ancient Apocalypse, Graham Hancock has declared war on archaeologists", "url": "https://theconversation.com/with-netflixs-ancient-apocalypse-graham-hancock-has-declared-war-on-archaeologists-194881", "read": "page", "says": "Author Graham Hancock is back, defending his well-trodden theory about an advanced global ice age civilisation ... archaeologists have repeatedly addressed his theories in academic publications" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Sacsayhuamán", "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n" },
+    { "title": "Wikipedia: Graham Hancock", "url": "https://en.wikipedia.org/wiki/Graham_Hancock" }
+  ],
+  "estimate": true,
+  "checked": "2026-12-23"
+}

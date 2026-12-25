@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!--META:dates-->
+    <link rel="stylesheet" href="/src/dates/dates.css" />
+  </head>
+  <body id="top" class="page-inner page-dates">
+    <a class="skip" href="#content">Skip to content</a>
+    <!--HEADER:research-->
+    <main id="content" tabindex="-1">
+      <section class="m-hero" aria-labelledby="d-h">
+        <h1 id="d-h">Dates</h1>
+        <p class="m-lede">Turn a year from one way of counting into another, or calibrate a single radiocarbon age with the IntCal20 curve. Both run in your browser.</p>
+        <noscript><p class="d-noscript">These two calculators need JavaScript to run in your browser.</p></noscript>
+      </section>
+
+      <section class="m-block" aria-labelledby="conv-h">
+        <h2 id="conv-h">Convert a year</h2>
+        <div class="d-body">
+          <p class="d-help" id="conv-help">Type or paste into any field and the others follow. There is no year 0, so 1 BC is followed by 1 AD.</p>
+          <form class="d-fields" id="convert" autocomplete="off">
+            <div class="d-field">
+              <label for="c-year">BC or AD</label>
+              <input id="c-year" data-scale="year" type="text" spellcheck="false" aria-describedby="conv-help conv-error" />
+            </div>
+            <div class="d-field">
+              <label for="c-bp">BP, before 1950</label>
+              <input id="c-bp" data-scale="bp" type="text" spellcheck="false" aria-describedby="conv-help conv-error" />
+            </div>
+            <div class="d-field">
+              <label for="c-ago">Years ago, from <span class="d-now">this year</span></label>
+              <input id="c-ago" data-scale="ago" type="text" spellcheck="false" aria-describedby="conv-help conv-error" />
+            </div>
+            <div class="d-field">
+              <label for="c-b2k">b2k, before AD 2000</label>
+              <input id="c-b2k" data-scale="b2k" type="text" spellcheck="false" aria-describedby="conv-help conv-error" />
+            </div>
+          </form>
+          <p class="d-error" id="conv-error"></p>
+          <p class="d-note" id="conv-note"></p>
+          <div id="conv-out"></div>
+          <button type="button" class="btn" id="conv-copy" hidden>Copy<span class="sr-only"> the converted year as a sentence</span></button>
+          <p class="d-help">BP in a paper can also mean uncalibrated radiocarbon years, which are not calendar years. This converter does not turn those into dates, so calibrate them below.</p>
+        </div>
+      </section>
+
+      <section class="m-block" id="calibrate" aria-labelledby="cal-h">
+        <h2 id="cal-h">Calibrate an age</h2>
+        <div class="d-body">
+          <p class="d-help" id="cal-help">This covers one sample at a time, from land in the Northern Hemisphere. It is not for marine or southern samples, nor for models of several dates.</p>
+          <form class="d-fields d-two" id="cal" autocomplete="off" novalidate>
+            <div class="d-field">
+              <label for="r-age">Radiocarbon age, years BP</label>
+              <input id="r-age" name="age" type="text" inputmode="decimal" spellcheck="false" aria-describedby="cal-help cal-error" />
+            </div>
+            <div class="d-field">
+              <label for="r-err">Error, plus or minus</label>
+              <input id="r-err" name="err" type="text" inputmode="decimal" spellcheck="false" aria-describedby="cal-help cal-error" />
+            </div>
+          </form>
+          <p class="d-error" id="cal-error"></p>
+          <p class="sr-only" id="said" role="status"></p>
+        </div>
+        <div class="d-result" id="cal-out" hidden>
+          <p class="d-warn" id="cal-cut"></p>
+          <div class="d-ranges" id="cal-ranges"></div>
+          <figure>
+            <div id="cal-chart"></div>
+            <figcaption>The measured age is on the left, the IntCal20 curve with its error crosses the middle, and the calibrated years lie below, with the 95.4% ranges in red.</figcaption>
+          </figure>
+          <button type="button" class="btn" id="cal-copy">Copy<span class="sr-only"> the calibrated result as a sentence</span></button>
+        </div>
+      </section>
+
+      <section class="m-block" aria-labelledby="how-h">
+        <h2 id="how-h">Method and limits</h2>
+        <div class="m-text">
+          <p>The curve is IntCal20, by Reimer and others (2020), <a href="https://doi.org/10.1017/RDC.2020.41">https://doi.org/10.1017/RDC.2020.41</a>, shared under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We use every published point and draw straight lines between them.</p>
+          <p>Ages are compared as fractions of modern carbon, and the error of the curve is added to the error of the laboratory. The ranges hold the most probable years, to 68.3% and 95.4% in all.</p>
+          <p>Ranges are whole calendar years, not rounded further, and parts holding under 0.05% are left out. Other programs can differ by a few years, so round as your field expects.</p>
+          <p>A result marked as cut off runs into one end of the curve, which is AD 1950 or 55,000 cal BP. No range is given for an age the curve cannot reach.</p>
+          <p>For marine or southern samples, reservoir corrections or models of several dates, use <a href="https://c14.arch.ox.ac.uk/oxcal/">OxCal</a> or <a href="https://calib.org/calib/">CALIB</a>.</p>
+        </div>
+      </section>
+    </main>
+    <!--FOOTER-->
+    <script type="module" src="/src/dates/dates.ts"></script>
+  </body>
+</html>

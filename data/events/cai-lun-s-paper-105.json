@@ -1,0 +1,13 @@
+{
+  "year": 105,
+  "label": "Cai Lun's Paper",
+  "tier": "minor",
+  "desc": "In 105 AD the Han court official Cai Lun reports the invention of paper to the emperor. The craft was already old, since finds at Dunhuang place it some 200 years earlier. Early Chinese paper appears to have been made from hemp waste, with tree bark and bamboo used later.",
+  "sources": [
+    { "title": "Robert C. Williams Museum of Papermaking: Early Papermaking", "url": "https://paper.gatech.edu/early-papermaking", "gives": [105], "read": "page", "says": "AD 105 is often cited as the year in which papermaking was invented. ... Recent archaeological investigations, however, place the actual invention of papermaking some 200 years earlier. Ancient paper pieces from the Xuanquanzhi ruins of Dunhuang ... Early Chinese paper appears to have been made by from a suspension of hemp waste in water ... Eventually, tree bark, bamboo, and other plant fibers were used" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Cai Lun", "url": "https://en.wikipedia.org/wiki/Cai_Lun" }
+  ],
+  "checked": "2026-12-23"
+}

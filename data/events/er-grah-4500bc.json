@@ -1,0 +1,16 @@
+{
+  "year": -4500,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Er Grah",
+  "tier": "minor",
+  "desc": "The Great Broken Menhir of Locmariaquer in Brittany is the largest standing stone known to have been raised by Neolithic people, with an estimated weight of over 300 tonnes. It was put up in the fifth millennium BC and later fell in pieces. Why it fell is debated, and an earthquake is one suggestion.",
+  "sources": [
+    { "title": "Cuadernos de Arqueología: De la construction à la reconstruction, en passant par la ruine. Une synthèse archeologique autour de la barre de steles du Gran Menhir et la tombe à couloir de la Table des Marchands (Locmariaquer, Morbihan, France) (2018)", "url": "https://doi.org/10.15581/012.16.27725", "gives": [-5000, -4000], "read": "abstract", "says": "La Fase 1, durante el V milenio a.C, vendría marcada por la creación de hasta tres posibles líneas o barras de estelas monumentales ... disposición de los fragmentos del Grand Menhir...) apuntan a una caída accidental y consecutiva, que invita a plantear la hipótesis de un seísmo como causa más factible." },
+    { "title": "Scientific Reports: The provenance of the stones in the Menga dolmen reveals one of the greatest engineering feats of the Neolithic (2023)", "url": "https://doi.org/10.1038/s41598-023-47423-y", "read": "full", "says": "the Grand Menhir Brisé at Locmariaquer (France), which has an estimated weight of 335 tons" },
+    { "title": "Centre des monuments nationaux: The Great Broken Menhir", "url": "https://www.site-megalithique-locmariaquer.fr/en/discover/the-great-broken-menhir", "read": "page", "says": "A stone colossus The largest stele ever erected by man" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Locmariaquer megaliths", "url": "https://en.wikipedia.org/wiki/Locmariaquer_megaliths" }
+  ],
+  "checked": "2026-12-23"
+}

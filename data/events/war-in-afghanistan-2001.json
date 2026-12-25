@@ -1,0 +1,10 @@
+{
+  "year": 2001,
+  "label": "War in Afghanistan",
+  "tier": "minor",
+  "desc": "US-led forces attack Afghanistan in October 2001, after the 9/11 attacks, and topple the Taliban government. It becomes the longest war in US history and ends in 2021 with the Taliban back in power.",
+  "sources": [
+    { "title": "Council on Foreign Relations: The U.S. War in Afghanistan", "url": "https://www.cfr.org/timeline/us-war-afghanistan", "gives": [2001, 2021], "read": "page", "says": "1999 – 2021 The Taliban surged back to power two decades after U.S.-led forces toppled their regime in what led to the United States’ longest war. ... October 7, 2001 The Opening Salvo ... begins a bombing campaign against Taliban forces, officially launching Operation Enduring Freedom." }
+  ],
+  "checked": "2026-12-23"
+}

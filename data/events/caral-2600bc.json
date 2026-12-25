@@ -1,0 +1,14 @@
+{
+  "year": -2600,
+  "label": "Caral",
+  "tier": "major",
+  "desc": "A large town inland from the Pacific coast of Peru, with monumental buildings and irrigation farming from about 2600 BC. It was one of 18 urban settlements in the same area, and had six large pyramidal structures and sunken circular courts.",
+  "sources": [
+    { "title": "Science: Dating Caral, a preceramic site in the Supe Valley on the central coast of Peru (2001)", "url": "https://doi.org/10.1126/science.1059519", "gives": [-2627, -1977], "read": "abstract", "says": "monumental corporate architecture, urban settlement, and irrigation agriculture began in the Americas by 4090 years before the present (2627 calibrated years B.C.) to 3640 years before the present (1977 calibrated years B.C.). Caral is located 23 kilometers inland from the Pacific coast" },
+    { "title": "UNESCO World Heritage List: Sacred City of Caral-Supe", "url": "https://whc.unesco.org/en/list/1269", "read": "page", "says": "monumental stone and earthen platform mounts and sunken circular courts. One of 18 urban settlements situated in the same area, Caral features complex and monumental architecture, including six large pyramidal structures." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Caral", "url": "https://en.wikipedia.org/wiki/Caral" }
+  ],
+  "checked": "2026-12-23"
+}

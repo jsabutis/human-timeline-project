@@ -1,0 +1,16 @@
+{
+  "name": "Khoekhoe",
+  "group": "south-africa",
+  "certainty": "approximate",
+  "desc": "Herders of sheep and cattle in southwestern Africa, whose livestock came down from East Africa about 2,000 years ago. Most of their communities have been broken up over the last few centuries, and the Nama of Namibia are among their descendants.",
+  "sources": [
+    { "title": "BMC Biology: Male-biased migration from East Africa introduced pastoralism into southern Africa (2021)", "url": "https://doi.org/10.1186/s12915-021-01193-z", "gives": [1, 2026], "read": "full", "says": "Hunting and gathering was the only lifeway practiced in southern Africa until approximately 2000 years ago. ... a herding group of East African origin introduced herding practices and livestock into southern Africa and admixed with local hunter-gatherer groups to form what became known as the Khoekhoe populations" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Khoekhoe", "url": "https://en.wikipedia.org/wiki/Khoekhoe" }
+  ],
+  "phases": [
+    { "from": 1, "to": 1799, "shape": [[14.4, -23], [17.4, -23], [18.6, -27.6], [22, -30], [26.6, -32], [26.8, -33.8], [22, -34.4], [18.2, -34.6], [17.6, -31.6], [15.2, -27]] },
+    { "from": 1800, "to": 2026, "shape": [[15, -24], [18.6, -24], [19.6, -28], [18.8, -30.2], [17, -30], [15.2, -27]] }
+  ]
+}

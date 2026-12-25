@@ -1,0 +1,14 @@
+{
+  "year": -599,
+  "label": "Mahavira",
+  "tier": "minor",
+  "desc": "By traditional dates Mahavira was born in 599 BC, in Magadha, south of modern Bihar in India. His vows include non-violence (ahimsa), truthfulness and detachment. Jain tradition holds its teachings to be eternal, so it does not count him as a founder.",
+  "sources": [
+    { "title": "Stanford Encyclopedia of Philosophy: Jaina Philosophy", "url": "https://plato.stanford.edu/entries/jaina-philosophy/", "gives": [-599], "read": "page", "says": "Mahāvīra (traditional dates 599–527/510 BCE, in Magadha, South of modern Bihar)" },
+    { "title": "Internet Encyclopedia of Philosophy: Jain Philosophy", "url": "https://iep.utm.edu/jain/", "gives": [-600, -500], "read": "page", "says": "According to its own traditions, the teachings of Jainism are eternal, and hence have no founder; however, the Jainism of this age can be traced back to Mahavira, a teacher of the sixth century BCE, a contemporary of the Buddha. ... the “five vows”: (1) ahimsa, frequently translated “non-violence,” or “non-harming,” satya, or truthfulness, asteya, not taking anything that is not given, brahmacharya, chastity, and aparigraha, detachment." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Mahavira", "url": "https://en.wikipedia.org/wiki/Mahavira" }
+  ],
+  "checked": "2026-12-23"
+}

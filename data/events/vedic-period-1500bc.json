@@ -1,0 +1,14 @@
+{
+  "year": -1500,
+  "label": "Vedic Period",
+  "tier": "major",
+  "desc": "The age in which the Vedas, the earliest sacred texts of Hinduism, were composed in Sanskrit, from about 1500 to 500 BC. They include the Rig Veda, an anthology of sacred hymns. Priests handed the texts down by word of mouth, using techniques that have kept them intact over thousands of years.",
+  "sources": [
+    { "title": "HISTORY: Hinduism: Origins, Beliefs, Gods and Symbols", "url": "https://www.history.com/articles/hinduism", "gives": [-1500, -500], "read": "page", "says": "The period when the sacred Veda texts were composed became known as the “Vedic Period” and lasted from about 1500 B.C. to 500 B.C. ... The primary sacred texts, known as the Vedas, were composed around 1500 B.C. ... written in Sanskrit" },
+    { "title": "UNESCO Intangible Cultural Heritage: Tradition of Vedic chanting", "url": "https://ich.unesco.org/en/RL/tradition-of-vedic-chanting-00062", "gives": [-1500, null], "read": "page", "says": "developed and composed by Aryans over 3,500 years ago. ... The Rig Veda is an anthology of sacred hymns ... preserving the texts intact over thousands of years." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Rigveda", "url": "https://en.wikipedia.org/wiki/Rigveda" }
+  ],
+  "checked": "2026-12-23"
+}

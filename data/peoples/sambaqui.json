@@ -1,0 +1,13 @@
+{
+  "name": "Sambaqui builders",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "Coastal fishers of Brazil who raised great mounds of shell, many of them burial places. Their way of life lasted for nearly seven thousand years.",
+  "sources": [
+    { "title": "PLOS ONE: Late shellmound occupation in southern Brazil: A multi-proxy study of the Galheta IV archaeological site (2024)", "url": "https://doi.org/10.1371/journal.pone.0300684", "gives": [-6000, 1000], "read": "full", "says": "Brazilian coastal archaeology is renowned for its numerous and large shellmounds (sambaquis), which had been continuously occupied from at least 8000 to 1000 years cal BP." },
+    { "title": "Scientific Reports: Fishing intensification as response to Late Holocene socio-ecological instability in southeastern South America (2021)", "url": "https://doi.org/10.1038/s41598-021-02888-7", "read": "full", "says": "coastal sambaquis, a long-lasting shell mound culture that flourished for nearly 7000 years along the Atlantic Forest coast of Brazil" }
+  ],
+  "phases": [
+    { "from": -6000, "to": 950, "shape": [[-41.8, -22], [-41.6, -23.2], [-45.4, -24.4], [-48, -26.4], [-48.4, -28.8], [-49.6, -29.4], [-49.6, -27.6], [-48.9, -25.2], [-46.6, -23.6], [-43.6, -22.5]] }
+  ]
+}

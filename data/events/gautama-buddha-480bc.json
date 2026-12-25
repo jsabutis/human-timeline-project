@@ -1,0 +1,15 @@
+{
+  "year": -480,
+  "label": "Gautama Buddha",
+  "tier": "major",
+  "desc": "Siddhartha Gautama, born at Lumbini in what is now Nepal, attained enlightenment and spent 45 years teaching liberation from suffering. His dates are disputed. Older books put his birth around 563 BC, but many scholars now think he died around 405 BC, which would place it near 480 BC. Buddhism went on to spread across much of Asia.",
+  "sources": [
+    { "title": "Stanford Encyclopedia of Philosophy: Buddha", "url": "https://plato.stanford.edu/entries/buddha/", "gives": [-560, -405], "read": "page", "argued": true, "says": "Up until recently his dates were thought to be approximately 560–480 BCE, but many scholars now hold that he must have died around 405 BCE. ... He then devoted the remaining 45 years of his life to teaching others" },
+    { "title": "UNESCO World Heritage List: Lumbini, the Birthplace of the Lord Buddha", "url": "https://whc.unesco.org/en/list/666", "read": "page", "says": "in the famous gardens of Lumbini, which soon became a place of pilgrimage." },
+    { "title": "HISTORY: Buddhism: Symbols, Founder, Beliefs and Religion", "url": "https://www.history.com/topics/religion/buddhism", "read": "page", "says": "Buddhism eventually spread to Central and Southeast Asia, China, Korea, Japan" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: The Buddha", "url": "https://en.wikipedia.org/wiki/The_Buddha" }
+  ],
+  "checked": "2026-12-23"
+}

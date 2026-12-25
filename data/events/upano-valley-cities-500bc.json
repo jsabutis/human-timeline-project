@@ -1,0 +1,10 @@
+{
+  "year": -500,
+  "label": "Upano Valley Cities",
+  "tier": "minor",
+  "desc": "Garden cities grow in the Amazon foothills of Ecuador, with platforms, plazas, farm terraces and wide straight roads running for tens of kilometres. People lived there from around 500 BC until some time between 300 and 600 AD. A study using laser scanning described the network in 2024.",
+  "sources": [
+    { "title": "Science: Two thousand years of garden urbanism in the Upper Amazon (2024)", "url": "https://doi.org/10.1126/science.adi6317", "gives": [-500, 600], "read": "abstract", "says": "light detection and ranging (LIDAR) analysis have revealed an anthropized landscape with clusters of monumental platforms, plazas, and streets following a specific pattern intertwined with extensive agricultural drainages and terraces as well as wide straight roads running over great distances. Archaeological excavations date the occupation from around 500 BCE to between 300 and 600 CE." }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,12 @@
+{
+  "year": 1905,
+  "label": "Einstein's Relativity",
+  "tier": "major",
+  "desc": "In 1905 Albert Einstein publishes special relativity, which leads him to the equation E=mc². His general relativity, completed in November 1915, replaces Newton's force of gravity with the curvature of spacetime.",
+  "sources": [
+    { "title": "NobelPrize.org: Albert Einstein, Biographical", "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/", "gives": [1905], "read": "page", "says": "his more important works include Special Theory of Relativity (1905)" },
+    { "title": "American Institute of Physics: E=mc2", "url": "https://history.aip.org/exhibits/einstein/emc1.htm", "read": "page", "says": "when Einstein used his equations to study the motion of a body, they pointed him to a startling insight about the body's mass and energy. ... The deep connection Einstein discovered between energy and mass is expressed in the equation" },
+    { "title": "Stanford Encyclopedia of Philosophy: Early Philosophical Interpretations of General Relativity", "url": "https://plato.stanford.edu/entries/genrel-early/", "read": "page", "says": "late November 1915 when Einstein presented his completed gravitational theory to the Berlin Academy ... the idea of strength of gravitational force is replaced by that of degree of spacetime curvature." }
+  ],
+  "checked": "2026-12-23"
+}

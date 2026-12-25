@@ -1,0 +1,20 @@
+{
+  "name": "Trans-Saharan slave trade",
+  "kind": "forced",
+  "certainty": "approximate",
+  "desc": "Traders forced captives from the lands south of the Sahara to walk to markets in North Africa. The trade lasted well over a thousand years, from before the Arab conquest to the 1800s.",
+  "choice": "We follow the paper that dates the start to the Arab conquest in the 7th century, while another says the trade lasted from Roman times.",
+  "sources": [
+    { "title": "Scientific Reports: Understanding the genomic heterogeneity of North African Imazighen: from broad to microgeographical perspectives (2024)", "url": "https://doi.org/10.1038/s41598-024-60568-8", "gives": [null, 1900], "read": "full", "says": "the historical trans-Saharan slave trade, which lasted from the Roman times to the nineteenth century." },
+    { "title": "BMC Evolutionary Biology: The trans-Saharan slave trade - clues from interpolation analyses and high-resolution characterization of mitochondrial DNA lineages (2010)", "url": "https://doi.org/10.1186/1471-2148-10-138", "gives": [600, 700], "read": "full", "says": "the slave trade initiated by the Arab conquest of North Africa in the seventh century." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Trans-Saharan slave trade", "url": "https://en.wikipedia.org/wiki/Trans-Saharan_slave_trade" }
+  ],
+  "until": 1900,
+  "lines": [
+    [[-5, 14, 800], [-3, 17, 850], [-4, 24, 900], [-5, 34, 1000]],
+    [[9, 12.5, 900], [8.5, 18, 950], [10, 25.5, 1000], [13.2, 32.7, 1100]],
+    [[14, 13, 700], [13.5, 20, 740], [14.4, 26, 770], [13.2, 32.7, 800]]
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Chamorro",
+  "group": "southeast-asia",
+  "certainty": "approximate",
+  "desc": "People of Guam and the Mariana Islands, whose ancestors crossed more than 2,000 km of open sea some 3,500 years ago. About 1,000 years ago they began building houses on stone pillars called latte.",
+  "sources": [
+    { "title": "Proceedings of the National Academy of Sciences: Ancient DNA from Guam and the peopling of the Pacific (2020)", "url": "https://doi.org/10.1073/pnas.2022112118", "gives": [-1500, 2026], "read": "full", "says": "Humans reached the Mariana Islands in the western Pacific by ∼3,500 y ago ... They crossed more than 2,000 km of open ocean to get there ... how the ancestors of the present Mariana Islanders, the Chamorro, might be related to Polynesians. ... around ∼1 kya (28, 43), coinciding with the construction of stone-pillar houses in formal village arrangements (latte)" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Chamorro people", "url": "https://en.wikipedia.org/wiki/Chamorro_people" }
+  ],
+  "phases": [
+    { "from": -1500, "to": 2026, "sea": true, "shape": [[144, 13.4], [145, 16.4], [145.4, 19], [146.4, 18.8], [146.4, 15], [145, 12.8]] }
+  ]
+}

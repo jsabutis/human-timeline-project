@@ -1,0 +1,34 @@
+{
+  "year": 250,
+  "label": "Lord of Sipán",
+  "tier": "minor",
+  "desc": "A high ranking Moche man was buried about 250 AD at Sipán, in northern Peru, in a sealed tomb with a full royal regalia. Archaeologists led by Walter Alva found it in 1987, after looters struck the site.",
+  "sources": [
+    {
+      "title": "World Archaeology: Tombs of the Lords of Sipan (2009)",
+      "url": "http://www.world-archaeology.com/features/tombs-of-the-lords-of-sipan/",
+      "gives": [
+        250
+      ],
+      "read": "page",
+      "says": "Some days thereafter, the police raided again ... On 1 April 1987, Alva and Chero began work at Huaca Rajada. ... a tomb, about 5m by 5m, still sealed and in an unplundered context, carbon-dated to c.AD 250."
+    },
+    {
+      "title": "Sociology Mind: Topologies of the Tombs of the Señor de Sipán, Peru: Pope Leo XIV and Cultural Preservation (2025)",
+      "url": "https://doi.org/10.4236/sm.2025.153010",
+      "says": "at Huaca Rajada, Sipán and was discovered in 1987 within a pre-Incan complex of the ancient Moche culture.",
+      "read": "abstract"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Moche culture",
+      "url": "https://en.wikipedia.org/wiki/Moche_culture"
+    },
+    {
+      "title": "Wikipedia: Lord of Sipán",
+      "url": "https://en.wikipedia.org/wiki/Lord_of_Sip%C3%A1n"
+    }
+  ],
+  "checked": "2026-12-23"
+}

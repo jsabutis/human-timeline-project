@@ -1,0 +1,15 @@
+{
+  "year": -3658000,
+  "when": { "kind": "about", "method": "unstated", "certainty": "good" },
+  "label": "Laetoli footprints",
+  "tier": "minor",
+  "desc": "Footprints found in 1978 at Site G, Laetoli, Tanzania, pressed into a layer of volcanic ash about 3.66 million years ago. They are thought to be the tracks of three Australopithecus afarensis, the species of Lucy. In 2016 tracks of two more walkers, heading the same way, were reported from a new Site S.",
+  "remains": { "kind": "afarensis", "by": "context", "site": "Laetoli, Tanzania", "at": [35.4, -3], "found": 1978, "part": "Footprints in volcanic ash", "dated": "layer" },
+  "sources": [
+    { "title": "eLife: New footprints from Laetoli (Tanzania) provide evidence for marked body size variation in early hominins (2016)", "url": "https://doi.org/10.7554/elife.19568", "gives": [-3658000], "read": "full", "says": "Laetoli is a well-known palaeontological locality in northern Tanzania ... (3.66 million years old), discovered in 1978 at Site G ... hominin tracks unearthed in the new Site S at Laetoli and referred to two bipedal individuals (S1 and S2) moving on the same palaeosurface and in the same direction ... on a cemented ash layer produced by a volcanic eruption. These are thought to have been made by three members of the hominin species Australopithecus afarensis" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Laetoli", "url": "https://en.wikipedia.org/wiki/Laetoli" }
+  ],
+  "checked": "2026-12-24"
+}

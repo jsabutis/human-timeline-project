@@ -1,0 +1,17 @@
+{
+  "name": "Kerma",
+  "group": "north-africa",
+  "certainty": "approximate",
+  "desc": "A Nubian kingdom on the Nile in today’s Sudan, a rival of Egypt that the Egyptians called Kush. It was at its height between about 1750 and 1500 BC, and a great mudbrick temple, the Deffufa, stood at its capital.",
+  "sources": [
+    { "title": "American Journal of Biological Anthropology: Investigating mobility and pastoralism in Kerma-period communities upstream of the fourth cataract, Sudan (2023)", "url": "https://doi.org/10.1002/ajpa.24827", "gives": [-2500, -1100], "read": "abstract", "says": "The Kingdom of Kush in today's northern Sudan and southern Egypt (ancient Nubia) is often depicted as a secondary state relative to ancient Egypt. ... during the Kerma period (ca. 2500-1100 BCE). ... early communities engaged in a more mobile lifestyle than later groups" },
+    { "title": "University of Chicago ISAC: History of Ancient Nubia", "url": "https://oi.uchicago.edu/museum-exhibits/history-ancient-nubia", "read": "page", "says": "It is at Kerma where Nubia manifested itself into the one of the great empires of the second millennium BCE: the empire of Kerma" },
+    { "title": "Archaeology Magazine: A Nubian Kingdom Rises (2020)", "url": "https://archaeology.org/issues/september-october-2020/features/sudan-kerma-nubian-kingdom/", "read": "page", "says": "A 65-foot-tall mudbrick temple known as the Deffufa was constructed some 4,000 years ago ... date to between 1750 and 1500 B.C., when the city was at its height. ... an indigenous civilization in Nubia that could rival that of Egypt." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Kerma culture", "url": "https://en.wikipedia.org/wiki/Kerma_culture" }
+  ],
+  "phases": [
+    { "from": -2500, "to": -1501, "shape": [[30, 20.8], [31.2, 21], [31.6, 19.4], [34.4, 19.2], [34.2, 17.6], [32, 17.6], [30, 18.8]] }
+  ]
+}

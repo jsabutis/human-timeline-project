@@ -1,0 +1,18 @@
+{
+  "year": -47000,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "El Sidrón",
+  "tier": "minor",
+  "desc": "El Sidrón is a cave in Asturias, Spain, where the remains of 12 Neanderthals were found: six adults, three adolescents, two juveniles and one infant. They appear to be one social group that died at around the same time. DNA shows three maternal lineages, with the three adult men sharing one and the three adult women each carrying a different one. The bones are dated to about 49,000 years ago, though other methods gave ages of 39 to 45 thousand years.",
+  "remains": { "kind": "neanderthal", "by": "form", "site": "El Sidrón Cave, Asturias, Spain", "at": [-5.3, 43.4], "found": 1994, "part": "Bones of 12 people", "with": "Some Middle Paleolithic stone tools" },
+  "sources": [
+    { "title": "Journal of Human Evolution: New Neandertal wrist bones from El Sidrón, Spain, 1994 to 2009 (2018)", "url": "https://doi.org/10.1016/j.jhevol.2017.09.007", "gives": [-47000], "read": "abstract", "says": "Twenty-nine carpal bones of Homo neanderthalensis have been recovered from the site of El Sidrón (Asturias, Spain) during excavations between 1994 and 2009, alongside ∼2500 other Neandertal skeletal elements dated to ∼49,000 years ago." },
+    { "title": "PNAS: Genetic evidence for patrilocal mating behavior among Neandertal groups (2010)", "url": "https://doi.org/10.1073/pnas.1011553108", "read": "abstract", "says": "The remains of 12 Neandertal individuals have been found at the El Sidrón site (Asturias, Spain), consisting of six adults, three adolescents, two juveniles, and one infant. ... these individuals represent all or part of a contemporaneous social group of Neandertals, who died at around the same time ... the 12 individuals stem from three different maternal lineages ... although the three adult males carried the same mtDNA lineage, each of the three adult females carried different mtDNA lineages." },
+    { "title": "PNAS: Paleobiology and comparative morphology of a late Neandertal sample from El Sidrón, Asturias, Spain (2006)", "url": "https://doi.org/10.1073/pnas.0609662104", "read": "abstract", "says": "there is a moderate occurrence of Middle Paleolithic stone tools ... Morphologically, the El Sidrón humans show a large number of Neandertal lineage-derived features" },
+    { "title": "Archaeometry: Dating of the hominid (Homo neanderthalensis) remains accumulation from El Sidrón Cave (Piloña, Asturias, North Spain): an example of a multi-methodological approach to the dating of Upper Pleistocene sites (2010)", "url": "https://doi.org/10.1111/j.1475-4754.2009.00491.x", "read": "abstract", "says": "dates are grouped into two series: one between 35 and 40 ka and the other between 48 and 49 ka. Most ESR and AAR samples yielded concordant ages, ranging between 39 and 45 ka" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Sidrón Cave", "url": "https://en.wikipedia.org/wiki/Sidr%C3%B3n_Cave" }
+  ],
+  "checked": "2026-12-24"
+}

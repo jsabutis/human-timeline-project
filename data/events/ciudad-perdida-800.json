@@ -1,0 +1,34 @@
+{
+  "year": 800,
+  "label": "Ciudad Perdida",
+  "tier": "minor",
+  "desc": "A city of around 170 stone terraces carved into a mountain in the Sierra Nevada de Santa Marta of Colombia, built by the Tairona around 800 AD, though a later date of 1050 has also been given. Treasure hunters found it in 1972.",
+  "choice": "We follow the date of about 800 from Colombia's official travel site, because the 2022 conference paper that gives 1050 does not say how the city was dated.",
+  "sources": [
+    {
+      "title": "Marca Colombia: Lost city hike in Colombia",
+      "url": "https://www.colombia.co/en/colombia-travel/unique-places/everything-need-know-lost-city/",
+      "gives": [
+        800
+      ],
+      "read": "page",
+      "says": "consists of around 170 stone terraces carved into a mountain, with numerous small “plazas” and connecting “streets”. These are the remains of a city built in around 800 AD ... Ciudad Perdida was re-discovered in 1972 when treasure hunters found the steps leading to the city"
+    },
+    {
+      "title": "Expresión Gráfica Arquitectónica: Teyuna: La Ciudad Perdida Tairona. Dibujos y levantamientos como aporte gráfico a su estudio (2022)",
+      "url": "https://doi.org/10.31428/10317/11266",
+      "says": "Teyuna, es un yacimiento arqueológico prehispánico de la cultura Tairona, ubicado en la sierra nevada de Santa Marta, Colombia, datado en el 1050 d.C.",
+      "gives": [
+        1050
+      ],
+      "read": "abstract"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Ciudad Perdida",
+      "url": "https://en.wikipedia.org/wiki/Ciudad_Perdida"
+    }
+  ],
+  "checked": "2026-12-23"
+}

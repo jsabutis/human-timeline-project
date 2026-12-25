@@ -1,0 +1,15 @@
+{
+  "year": -800,
+  "label": "Paracas Culture",
+  "tier": "minor",
+  "desc": "A culture of the desert south coast of Peru from about 800 BC, lasting until the last centuries BC. Its separate communities were linked by trade and shared religion, and their fine embroidered textiles have survived about 2,000 years of burial. Paracas and the Nasca who followed them in the region are known for their geoglyphs.",
+  "sources": [
+    { "title": "Radiocarbon: A Chronology of the Pre-Columbian Paracas and Nasca Cultures in South Peru Based on AMS 14C Dating (2007)", "url": "https://doi.org/10.1017/s0033822200042466", "gives": [-800, null], "read": "abstract", "says": "The people of the Paracas and Nasca cultures, the creators of the famous geoglyphs, lived in the desert of the southern coast of Peru between about 800 BC and AD 650." },
+    { "title": "Radiocarbon: Reassessing the chronology of Topará emergence and Paracas decline on the Peruvian south coast: a Bayesian approach (2023)", "url": "https://doi.org/10.1017/rdc.2023.67", "read": "full", "says": "Independent Paracas communities were linked by economic relationships and a shared religious ideology ... By the Late Paracas phase (ca. 390–120 BC" },
+    { "title": "Cleveland Museum of Art: Tunic, Paracas style", "url": "https://www.clevelandart.org/art/1946.227", "read": "page", "says": "well preserved after approximately 2,000 years of burial—attest to the Paracas people’s considerable artistry." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Paracas culture", "url": "https://en.wikipedia.org/wiki/Paracas_culture" }
+  ],
+  "checked": "2026-12-23"
+}

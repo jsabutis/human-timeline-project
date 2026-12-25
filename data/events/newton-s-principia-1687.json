@@ -1,0 +1,10 @@
+{
+  "year": 1687,
+  "label": "Newton's Principia",
+  "tier": "major",
+  "desc": "Isaac Newton published the Principia in 1687, setting out his three laws of motion and a theory of universal gravity. It showed that the force holding the planets in orbit is of one kind with gravity on Earth.",
+  "sources": [
+    { "title": "Stanford Encyclopedia of Philosophy: Newton’s Principia", "url": "https://plato.stanford.edu/entries/newton-principia/", "gives": [1687], "read": "page", "says": "Its conclusion that the force retaining the planets in their orbits is one in kind with terrestrial gravity ... Newton's three laws of motion are indeed axioms ... Newton, Isaac, Philosophiae Naturalis Principia Mathematica (“Mathematical Principles of Natural Philosophy”), London, 1687" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,16 @@
+{
+  "year": -300,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "La Tolita Platinum",
+  "tier": "minor",
+  "desc": "Smiths of the Tumaco-La Tolita culture, on the Pacific coast of Ecuador and Colombia from about 300 BC to 600 AD, knew how to work platinum. One gold pendant is plated with platinum grains, sintered with a gold and silver alloy and hammered and heated onto the gold. The year shown here is our estimate.",
+  "estimate": true,
+  "sources": [
+    { "title": "Archaeometry: The technology of early platinum plating: a gold mask of the La Tolita culture, Ecuador (2002)", "url": "https://doi.org/10.1111/1475-4754.t01-1-00059", "read": "abstract", "says": "The plating layer was found to comprise a 25 µm thick foil of platinum grains sintered with a gold–silver alloy. ... The foil had been bonded on to the pre‐formed gold sheet by hammering and heating." },
+    { "title": "Colombia Médica: Facial paralysis in the ceramic of the Tumaco-Tolita pre-Columbian culture (300 BC to 600 AD) (2007)", "url": "https://doi.org/10.25100/cm.v38i1.479", "read": "full", "says": "The Tumaco-Tolita culture occupied the geo-historic region of the Pacific Colombo-Ecuadorian coast from 300 BC to -600 AD." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Platinum", "url": "https://en.wikipedia.org/wiki/Platinum" }
+  ],
+  "checked": "2026-12-23"
+}

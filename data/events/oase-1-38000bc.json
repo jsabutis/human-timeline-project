@@ -1,0 +1,15 @@
+{
+  "year": -38000,
+  "when": { "from": -40000, "to": -35000, "kind": "range", "method": "radiocarbon", "certainty": "good" },
+  "label": "Oase 1",
+  "tier": "minor",
+  "desc": "A lower jaw found in 2002 in the Peştera cu Oase cave in Romania belonged to a modern human who lived between about 37,000 and 42,000 years ago, by direct radiocarbon dating. Its DNA shows that this individual had a Neanderthal ancestor as recently as four to six generations back.",
+  "remains": { "kind": "sapiens", "by": "dna", "site": "Peştera cu Oase, Romania", "at": [21.8, 45], "found": 2002, "part": "A mandible, or lower jaw", "dated": "direct" },
+  "sources": [
+    { "title": "Nature: An early modern human from Romania with a recent Neanderthal ancestor (2015)", "url": "https://doi.org/10.1038/nature14558", "gives": [-40000, -35000], "read": "full", "says": "Here we analyse DNA from a 37,000-42,000-year-old modern human from Peştera cu Oase, Romania ... indicating that this individual had a Neanderthal ancestor as recently as four to six generations back ... We report genome-wide data from a modern human mandible, Oase 1, found in 2002 in the Peştera cu Oase, Romania. The age of this specimen has been estimated to ~37,000–42,000 years by direct radiocarbon dating" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Peștera cu Oase", "url": "https://en.wikipedia.org/wiki/Pe%C8%99tera_cu_Oase" }
+  ],
+  "checked": "2026-12-24"
+}

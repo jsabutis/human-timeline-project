@@ -1,0 +1,21 @@
+{
+  "name": "Atlantic slave trade",
+  "kind": "forced",
+  "certainty": "good",
+  "desc": "European and American traders forced about 12.5 million Africans onto ships bound for the Americas. Only about 10.7 million of them arrived, and those who lived were sold into slavery.",
+  "sources": [
+    { "title": "Nature Communications: Phylogeographic analysis reveals an ancient East African origin of human herpes simplex virus 2 dispersal out-of-Africa (2022)", "url": "https://doi.org/10.1038/s41467-022-33214-y", "gives": [1501, 1867], "read": "full", "says": "via the trans-Atlantic slave trade11 which was active between 1501–1867 CE12." },
+    { "title": "The American Journal of Human Genetics: Genetic Consequences of the Transatlantic Slave Trade in the Americas (2020)", "url": "https://doi.org/10.1016/j.ajhg.2020.06.012", "gives": [1500, 1900], "read": "full", "says": "According to historical records of transatlantic slavery, traders forcibly deported an estimated 12.5 million people from ports along the Atlantic coastline of Africa between the 16th and 19th centuries" },
+    { "title": "PLOS ONE: The Genomic Legacy of the Transatlantic Slave Trade in the Yungas Valley of Bolivia (2015)", "url": "https://doi.org/10.1371/journal.pone.0134129", "gives": [1501, 1866], "read": "full", "says": "The Transatlantic Slave Trade (TAST) resulted in about 10.7 million slaves arriving in the New World in the period 1501–1866" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Atlantic slave trade", "url": "https://en.wikipedia.org/wiki/Atlantic_slave_trade" }
+  ],
+  "until": 1867,
+  "lines": [
+    [[13, -8.8, 1530], [0, -14, 1545], [-20, -17, 1560], [-38.5, -13, 1575], [-43.2, -23, 1600]],
+    [[2, 6.2, 1526], [-10, 3, 1535], [-30, 9, 1560], [-59.5, 13.2, 1630], [-76.8, 17.9, 1660]],
+    [[-17.4, 14.7, 1526], [-35, 17, 1530], [-60, 18.5, 1535], [-69.9, 18.4, 1540]],
+    [[-17.4, 14.7, 1620], [-40, 24, 1650], [-65, 29, 1680], [-79.9, 32.7, 1700]]
+  ]
+}

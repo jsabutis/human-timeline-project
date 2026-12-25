@@ -1,0 +1,24 @@
+{
+  "year": 1000,
+  "label": "Sicán Gold",
+  "tier": "minor",
+  "desc": "A gold mask covered the face of the principal man in a Middle Sicán tomb on the north coast of Peru, and dates from about 1000 AD. A study published in 2021 found human blood and bird egg proteins in its red paint.",
+  "sources": [
+    {
+      "title": "Journal of Proteome Research: Human Blood and Bird Egg Proteins Identified in Red Paint Covering a 1000-Year-Old Gold Mask from Peru (2021)",
+      "url": "https://doi.org/10.1021/acs.jproteome.1c00472",
+      "says": "The mask covered the face of the principal male and dates from ca. 1000 AD ... Proteomics analysis by nanoLC-MS/MS identified unique peptides in the sample, which were matched to human blood and bird egg proteins",
+      "gives": [
+        1000
+      ],
+      "read": "abstract"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Sican culture",
+      "url": "https://en.wikipedia.org/wiki/Lambayeque_culture"
+    }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,36 @@
+{
+  "year": 570,
+  "when": {
+    "kind": "about",
+    "method": "written-record",
+    "certainty": "disputed"
+  },
+  "label": "Muhammad Born",
+  "tier": "minor",
+  "desc": "Muhammad is born in Mecca, in western Arabia, around 570, though historians have raised serious doubts about that traditional date. The revelations he reported receiving form the Quran, the Muslim holy book.",
+  "sources": [
+    {
+      "title": "Bulletin of the School of Oriental and African Studies: Abraha and Muhammad: some observations apropos of chronology and literary topoi in the early Arabic historical tradition (1987)",
+      "url": "https://doi.org/10.1017/S0041977X00049016",
+      "gives": [
+        570
+      ],
+      "read": "abstract",
+      "argued": true,
+      "says": "both the expedition of Abraha and the birth of Muhammad occurred in about A.D. 570. In has long been known that the chronological scheme commonly transmitted by the early Arabic sources for events of the latter half of the sixth century A.D. poses a number of major problems. These are sufficiently important to raise serious doubts about the reliability of the traditional chronological framework"
+    },
+    {
+      "title": "OpenStax World History: The Rise and Message of Islam",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/11-1-the-rise-and-message-of-islam",
+      "says": "Muhammad was told to recite the first revelations of a scripture that became the Muslim holy book, the Quran.",
+      "read": "page"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Muhammad",
+      "url": "https://en.wikipedia.org/wiki/Muhammad"
+    }
+  ],
+  "checked": "2026-12-23"
+}

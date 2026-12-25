@@ -1,0 +1,16 @@
+{
+  "year": -2398000,
+  "when": { "to": -2398000, "kind": "minimum", "method": "spin-resonance", "certainty": "approximate" },
+  "label": "Taung Child",
+  "tier": "minor",
+  "desc": "The skull of a three-year-old child, found in 1924 at the Buxton limeworks near Taung, South Africa. It belongs to Australopithecus africanus. A 2025 study dated fossil teeth from the deposit that held the skull and gave a minimum age of about 2.4 million years. The authors call the dating very challenging.",
+  "remains": { "kind": "africanus", "by": "form", "site": "Taung, South Africa", "at": [24.6, -27.6], "found": 1924, "part": "A child's skull", "dated": "layer" },
+  "sources": [
+    { "title": "Quaternary Geochronology: The challenges of direct dating of fossil teeth from the Australopithecus africanus, Taung Child type site, South Africa (2025)", "url": "https://doi.org/10.1016/j.quageo.2025.101696", "gives": [-2398000], "read": "abstract", "says": "Combined Uranium Series and Electron Spin Resonance Dating (US-ESR) dating on enamel fragments from five fossil teeth from the Hrdlička Pinnacle of the Australopithecus africanus Type Site at the Buxton-Norlim Limeworks, near Taung, South Africa ... make the dating very challenging ... The final age estimate for the PCS deposits, contemporary with the Taung skull, is a minimum of approximately 2.4 Ma, based on the EU model." },
+    { "title": "Smithsonian Human Origins: Taung Child", "url": "https://humanorigins.si.edu/evidence/human-fossils/fossils/taung-child", "read": "page", "says": "Site: Taung, Republic of South Africa Year of Discovery: 1924 ... Species: Australopithecus africanus ... When this 3-year-old child's skull was found in 1924" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Taung Child", "url": "https://en.wikipedia.org/wiki/Taung_Child" }
+  ],
+  "checked": "2026-12-24"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Mehrgarh",
+  "group": "south-asia",
+  "certainty": "approximate",
+  "desc": "One of the first farming villages of South Asia, in what is now Pakistan. Dates from tooth enamel put its start between 5200 and 4900 BC, some 3,000 years later than once thought.",
+  "choice": "The start follows 2025 tooth enamel dates, which give 5200 to 4900 BC for the first cemetery, and the end follows a paper in Water that dates Neolithic Mehrgarh from 7000 to 2500 BC.",
+  "sources": [
+    { "title": "Scientific Reports: New radiocarbon dates of human tooth enamel reveal a late appearance of farming life in the indus Valley (2025)", "url": "https://doi.org/10.1038/s41598-025-92621-5", "gives": [-5200, null], "read": "full", "says": "the aceramic Neolithic cemetery at Mehrgarh started between 5200 and 4900 BCE" },
+    { "title": "Water: Hydro-Technologies of Mehrgarh, Baluchistan and Indus Valley Civilizations, Punjab, Pakistan (ca. 7000 to 1500 BC) (2021)", "url": "https://doi.org/10.3390/w13202813", "gives": [null, -2500], "read": "full", "says": "The Neolithic Mehrgarh (ca. 7000–2500 BC) and Balochistan and Indus Valley civilizations" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Mehrgarh", "url": "https://en.wikipedia.org/wiki/Mehrgarh" }
+  ],
+  "phases": [
+    { "from": -5200, "to": -2500, "shape": [[66.6, 29.9], [67.8, 30.1], [68.4, 29.2], [68, 28.3], [67, 28.7]] }
+  ]
+}

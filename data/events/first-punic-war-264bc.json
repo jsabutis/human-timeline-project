@@ -1,0 +1,10 @@
+{
+  "year": -264,
+  "label": "First Punic War",
+  "tier": "minor",
+  "desc": "Rome and Carthage fight for almost a quarter of a century, from 264 to 241 BC, in the first of three Punic Wars. Rome ends up with Sicily and learns to wage war at sea on the way.",
+  "sources": [
+    { "title": "Livius: First Punic War", "url": "https://www.livius.org/articles/concept/first-punic-war/", "gives": [-264, -241], "read": "page", "says": "First Punic War (264-241 BCE): the first of three wars between the Roman Republic and the Carthaginian Empire, in which Rome conquered Sicily. ... it lasted almost a quarter of a century ... they had learned to wage war at sea" }
+  ],
+  "checked": "2026-12-23"
+}

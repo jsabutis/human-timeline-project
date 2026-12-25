@@ -1,0 +1,15 @@
+{
+  "year": 1789,
+  "label": "French Revolution",
+  "tier": "major",
+  "desc": "The Revolution that began in 1789 replaced the monarchy with a republic in 1792, and Louis XVI was executed in 1793. It set off a series of European wars and brought liberty, equality and fraternity together as a motto.",
+  "sources": [
+    { "title": "US Office of the Historian: The United States and the French Revolution", "url": "https://history.state.gov/milestones/1784-1800/french-rev", "gives": [1789, 1799], "read": "page", "says": "The French Revolution lasted from 1789 until 1799. The Revolution precipitated a series of European wars" },
+    { "title": "Élysée: Liberty, Equality, Fraternity", "url": "https://www.elysee.fr/en/french-presidency/liberty-equality-fraternity", "read": "page", "says": "it was not until the French Revolution that they were brought together as a tripartite motto." },
+    { "title": "HISTORY: French Revolution", "url": "https://www.history.com/topics/european-history/french-revolution", "read": "page", "says": "the Legislative Assembly was replaced by the National Convention, which proclaimed the abolition of the monarchy and the establishment of the French Republic. On January 21, 1793, it sent King Louis XVI, condemned to death for high treason and crimes against the state," }
+  ],
+  "reading": [
+    { "title": "Wikipedia: French Revolution", "url": "https://en.wikipedia.org/wiki/French_Revolution" }
+  ],
+  "checked": "2026-12-23"
+}

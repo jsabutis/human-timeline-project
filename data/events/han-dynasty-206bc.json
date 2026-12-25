@@ -1,0 +1,15 @@
+{
+  "year": -206,
+  "label": "Han Dynasty",
+  "tier": "major",
+  "desc": "The Han dynasty rules China from 206 BC to 220 AD. Under it China takes control of the trading routes across the middle of Asia, later known as the Silk Road, and paper is invented, a step credited to the court eunuch Cai Lun around 105 AD.",
+  "sources": [
+    { "title": "Asia for Educators, Columbia University: Timelines, China", "url": "https://afe.easia.columbia.edu/timelines/china_timeline.htm", "gives": [-206, 220], "read": "page", "says": "206 BCE-220 CE Han Dynasty" },
+    { "title": "Smithsonian National Museum of Asian Art: Han dynasty", "url": "https://asia-archive.si.edu/learn/for-educators/teaching-china-with-the-smithsonian/explore-by-dynasty/han-dynasty/", "gives": [-206, 220], "read": "page", "says": "Han dynasty, 206 BCE–220 CE ... China was now in control of the trading routes across the middle of Asia for the first time. These routes extended to the Mediterranean region and the Near East and were later known as the Silk Road." },
+    { "title": "HISTORY: Han Dynasty", "url": "https://www.history.com/articles/han-dynasty", "read": "page", "says": "Paper was invented in China during the Han Dynasty. ... Cai Lun, is credited with developing paper as around 105 A.D." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Han dynasty", "url": "https://en.wikipedia.org/wiki/Han_dynasty" }
+  ],
+  "checked": "2026-12-23"
+}

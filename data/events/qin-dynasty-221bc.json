@@ -1,0 +1,11 @@
+{
+  "year": -221,
+  "label": "Qin Dynasty",
+  "tier": "major",
+  "desc": "The state of Qin conquers its rivals and in 221 BC its ruler, Qin Shi Huang, becomes the first emperor of a unified China. He sets out to standardise weights, measures, coinage and writing. Earlier fortifications are joined into a defence line, the first Great Wall.",
+  "sources": [
+    { "title": "Smithsonian National Museum of Asian Art: Qin dynasty", "url": "https://asia-archive.si.edu/learn/for-educators/teaching-china-with-the-smithsonian/explore-by-dynasty/qin-dynasty/", "gives": [-221, -206], "read": "page", "says": "Qin dynasty, 221–206 BCE ... the state of Qin(chin) conquered all other states ... It was China’s first unified state ... Shihuangdi sought to standardize numerous aspects of Chinese life, including weights and measures, coinage, and the writing system." },
+    { "title": "UNESCO World Heritage List: The Great Wall", "url": "https://whc.unesco.org/en/list/438", "read": "page", "says": "In c. 220 B.C., under Qin Shi Huang, sections of earlier fortifications were joined together to form a united defence system against invasions from the north." }
+  ],
+  "checked": "2026-12-23"
+}

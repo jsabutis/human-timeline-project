@@ -1,0 +1,12 @@
+{
+  "year": -76300,
+  "when": { "from": -80400, "to": -72200, "kind": "range", "method": "unstated", "certainty": "good" },
+  "label": "Mtoto",
+  "tier": "minor",
+  "desc": "A partial skeleton of a child aged about two and a half to three years was found in the Middle Stone Age layers of Panga ya Saidi, a cave on the tropical upland coast of Kenya. The child lay in a pit in a flexed position. The remains date to 78,300 years ago, give or take 4,100, and the authors call the find the oldest known human burial in Africa. The authors judge the skeleton consistent with Homo sapiens.",
+  "remains": { "kind": "sapiens", "by": "form", "site": "Panga ya Saidi, Kenya", "at": [39.7, -3.7], "part": "A partial skeleton of a child aged about two and a half to three years" },
+  "sources": [
+    { "title": "Nature: Earliest known human burial in Africa (2021)", "url": "https://doi.org/10.1038/s41586-021-03457-8", "gives": [-80400, -72200], "read": "abstract", "says": "Human burials dated to the Middle Stone Age (MSA) are exceedingly rare in Africa ... a roughly 2.5- to 3.0-year-old child dating to 78.3 ± 4.1 thousand years ago, which was recovered in the MSA layers of Panga ya Saidi (PYS), a cave site in the tropical upland coast of Kenya ... Recent excavations have revealed a pit feature containing a child in a flexed position. ... making the PYS finding the oldest known human burial in Africa ... consistent with its assignment to Homo sapiens" }
+  ],
+  "checked": "2026-12-24"
+}

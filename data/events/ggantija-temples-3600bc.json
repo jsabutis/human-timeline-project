@@ -1,0 +1,14 @@
+{
+  "year": -3600,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Ggantija Temples",
+  "tier": "major",
+  "desc": "Two stone temples side by side on the island of Gozo, Malta, built in the Late Neolithic, between 3800 and 2000 BC. Their builders made much use of hard coralline limestone and kept a softer stone for doorways, altars and decoration.",
+  "sources": [
+    { "title": "Heritage Malta: Ġgantija Archaeological Park", "url": "https://heritagemalta.mt/explore/ggantija-archaeological-park/", "gives": [-3800, -2000], "read": "page", "says": "The site consists of two structures built in the Late Neolithic period between 3,800 and 2,000B.C. ... The hard-wearing Coralline Limestone is used extensively at Ġgantija, while the softer Globigerina Limestone is reserved for inner furnishings, such as doorways, altars and decorative slabs." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Ġgantija", "url": "https://en.wikipedia.org/wiki/%C4%A0gantija" }
+  ],
+  "checked": "2026-12-23"
+}

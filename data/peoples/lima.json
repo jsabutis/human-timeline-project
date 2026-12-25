@@ -1,0 +1,16 @@
+{
+  "name": "Lima",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "People of the valleys around today’s city of Lima, where their pyramid of small adobe bricks, Huaca Pucllana, still stands. A very strong El Niño may have struck them late in their history.",
+  "sources": [
+    { "title": "Cell: A Paleogenomic Reconstruction of the Deep Population History of the Andes (2020)", "url": "https://doi.org/10.1016/j.cell.2020.04.015", "gives": [1, 700], "read": "full", "says": "Its main pyramid is built of small adobe bricks. It is considered one of the major surviving sites of the Lima culture, an Early Intermediate Period culture dating to between 1950-1250 BP." },
+    { "title": "Ñawpa Pacha: Reassessing the Impact of El Niño at the end of the early intermediate period from the perspective of the Lima culture (2018)", "url": "https://doi.org/10.1080/00776297.2018.1511312", "read": "abstract", "says": "the social effects that a very strong El Niño event or events that occurred at the end of the Early Intermediate Period could have had on the Lima culture of the Central Coast of Peru" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Lima culture", "url": "https://en.wikipedia.org/wiki/Lima_culture" }
+  ],
+  "phases": [
+    { "from": 100, "to": 650, "shape": [[-77.7, -11.2], [-76.9, -11.2], [-76.4, -12], [-76.8, -12.5], [-77.3, -12]] }
+  ]
+}

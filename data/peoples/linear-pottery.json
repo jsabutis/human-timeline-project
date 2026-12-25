@@ -1,0 +1,16 @@
+{
+  "name": "Linear Pottery farmers",
+  "group": "central-europe",
+  "certainty": "good",
+  "desc": "The first farmers across much of central Europe, some of them living in long timber houses. Archaeologists name them after the patterns on their pottery.",
+  "sources": [
+    { "title": "Scientific Reports: Isotope analysis reveals mobility of the earliest cattle herds in northern Europe (2026)", "url": "https://doi.org/10.1038/s41598-026-66057-4", "gives": [-5500, -4900], "read": "abstract", "says": "the farming communities of the Linear Pottery culture (c. 5500 - 4900 BCE)." },
+    { "title": "Nutrients: A Healthier Smile in the Past? Dental Caries and Diet in Early Neolithic Farming Communities from Central Germany (2022)", "url": "https://doi.org/10.3390/nu14091831", "read": "full", "says": "Based on its characteristic ceramic ornamentation, the archaeological culture is referred to as linear pottery culture ... close to the remains of wooden longhouse structures." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Linear Pottery culture", "url": "https://en.wikipedia.org/wiki/Linear_Pottery_culture" }
+  ],
+  "phases": [
+    { "from": -5500, "to": -4900, "shape": [[3, 50.2], [6, 51.6], [11, 52.8], [19, 52.8], [24, 50.4], [28, 47.6], [24, 48], [18, 46.8], [14, 47.6], [8, 47.6], [4, 48.4]] }
+  ]
+}

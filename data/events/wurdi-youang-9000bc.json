@@ -1,0 +1,15 @@
+{
+  "year": -9000,
+  "when": { "kind": "unknown", "method": "unstated", "certainty": "approximate" },
+  "label": "Wurdi Youang",
+  "tier": "minor",
+  "desc": "An egg-shaped ring of about 100 basalt stones, some 50 metres across, near Little River in Victoria, Australia. Its stones appear to mark where the sun sets at the solstices and equinoxes. Some have suggested it could be 11,000 years old, but its age is unknown.",
+  "sources": [
+    { "title": "arXiv: Bridging the Gap through Australian Cultural Astronomy, by Hamacher and Norris (2011)", "url": "https://arxiv.org/pdf/1103.1928", "read": "full", "says": "Wurdi Youang is an egg–shaped stone arrangement in Victoria ... The stone arrangement is about 50 m in diameter ... The age and exact purpose of this arrangement are unknown, but the two independent lines of evidence for solar indications support an astronomical relationship. ... two sets of alignments that indicate the setting sun at solstice and equinox." },
+    { "title": "ABC News: How Aboriginal astronomy provides clues to ancient life (2016)", "url": "https://www.abc.net.au/news/2016-10-12/aboriginal-astronomy-provides-clues-to-ancient-life/7925024", "read": "page", "says": "Scientists studying the stone arrangement say it could date back more than 11,000 years" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Wurdi Youang", "url": "https://en.wikipedia.org/wiki/Wurdi_Youang" }
+  ],
+  "checked": "2026-12-23"
+}

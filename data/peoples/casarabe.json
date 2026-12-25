@@ -1,0 +1,15 @@
+{
+  "name": "Casarabe",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "Builders of low-density towns in the Bolivian Amazon, with causeways, canals and reservoirs. Laser scanning revealed two remarkably large sites, of 147 and 315 hectares, beneath the forest.",
+  "sources": [
+    { "title": "Nature: Lidar reveals pre-Hispanic low-density urbanism in the Bolivian Amazon (2022)", "url": "https://doi.org/10.1038/s41586-022-04780-4", "gives": [500, 1400], "read": "abstract", "says": "we present lidar data of sites belonging to the Casarabe culture (around AD 500 to AD 1400) ... causeways that stretch over several kilometres. Massive water-management infrastructure, composed of canals and reservoirs" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Llanos de Moxos (archaeology)", "url": "https://en.wikipedia.org/wiki/Llanos_de_Moxos_(archaeology)" }
+  ],
+  "phases": [
+    { "from": 500, "to": 1400, "shape": [[-65.2, -13.9], [-64.2, -13.8], [-63.7, -14.5], [-64.3, -15.2], [-65.1, -14.9]] }
+  ]
+}

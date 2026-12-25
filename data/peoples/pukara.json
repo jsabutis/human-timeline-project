@@ -1,0 +1,17 @@
+{
+  "name": "Pukara",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "A center north of Lake Titicaca that grew into a regional power after its rival Taraco burned in the first century AD. Its town, now Pucará, has a museum of its stone work.",
+  "estimate": true,
+  "sources": [
+    { "title": "PNAS: War and early state formation in the northern Titicaca Basin, Peru (2011)", "url": "https://doi.org/10.1073/pnas.1110176108", "read": "abstract", "says": "a high-status residential section of Taraco was burned in the first century A.D., after which economic activity in the area dramatically declined. Coincident with this massive fire at Taraco, Pukara adopted many of the characteristics of state societies and emerged as an expanding regional polity." },
+    { "title": "Museum Anthropology: Crafting, Community, and Collaboration: Reflections on the Ethnographic Sala Project at the Pukara Lithic Museum, Peru (2014)", "url": "https://doi.org/10.1111/muan.12057", "read": "abstract", "says": "The Museo Lítico Pukara (Pukara Lithic Museum) is an archaeological site museum in the small highland town of Pucará in the northwestern Lake Titicaca Basin of Peru." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Pukara culture", "url": "https://en.wikipedia.org/wiki/Pukara_culture" }
+  ],
+  "phases": [
+    { "from": -500, "to": 400, "shape": [[-71.4, -14.2], [-70, -14.2], [-69.2, -15.2], [-69.8, -15.9], [-70.8, -15.8], [-71.4, -15]] }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Mandan",
+  "group": "north-america",
+  "certainty": "approximate",
+  "desc": "Farmers and traders who lived in large villages of earth lodges on the upper Missouri River. Smallpox killed most of them in 1837 and 1838, and their descendants belong to the Mandan, Hidatsa and Arikara Nation.",
+  "choice": "The National Park Service says large villages stood on the Missouri by about 1450. We start earlier, following the MHA Nation’s account of the move north.",
+  "sources": [
+    { "title": "MHA Nation: History", "url": "https://www.mhanation.com/history", "gives": [900, 2026], "read": "page", "says": "One theory is the Mandan moved from the area of southern Minnesota and northern Iowa to the plains in South Dakota about 900 A.D., and slowly migrated north along the Missouri River to North Dakota about 1000 A.D." },
+    { "title": "U.S. National Park Service: Mandan", "url": "https://www.nps.gov/knri/learn/historyculture/mandan.htm", "gives": [null, 2026], "read": "page", "says": "the Mandan established numerous large villages along the Missouri river by around 1450 CE ... until an 1837 smallpox epidemic reduced the Mandan to as few as 125 individuals. ... Today, the Mandan are part of the Three Affiliated Tribes or Mandan, Hidatsa, and Arikara Nation." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Mandan", "url": "https://en.wikipedia.org/wiki/Mandan" }
+  ],
+  "phases": [
+    { "from": 1200, "to": 1844, "shape": [[-101.9, 47.6], [-100.6, 47.6], [-100, 46], [-100.1, 44.8], [-101, 44.8], [-101.4, 46.2]] },
+    { "from": 1845, "to": 2026, "shape": [[-103, 48.1], [-101.6, 48.1], [-101.4, 47.4], [-102.9, 47.4]] }
+  ]
+}

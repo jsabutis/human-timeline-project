@@ -1,0 +1,15 @@
+{
+  "year": -5400,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Eridu Founded",
+  "tier": "major",
+  "desc": "Settled about 5400 BC in what is now southern Iraq, Eridu grew into one of the largest towns of its age. Later Mesopotamian myth called it the first city, and its temple belonged to the god Enki.",
+  "sources": [
+    { "title": "Antiquity: Identifying the preserved network of irrigation canals in the Eridu region, southern Mesopotamia (2025)", "url": "https://doi.org/10.15184/aqy.2025.19", "gives": [-5500, -5000], "read": "full", "says": "was occupied from the Early Ubaid until the Neo Babylonian periods (late sixth to early first millennium BC)" },
+    { "title": "PLOS One: Morphodynamic Foundations of Sumer (2025)", "url": "https://doi.org/10.1371/journal.pone.0329084", "read": "full", "says": "One of the largest settlements, located in a depression protected by higher ground, was the temple-town of Eridu [51]. This “first city” of later mythology" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Eridu", "url": "https://en.wikipedia.org/wiki/Eridu" }
+  ],
+  "checked": "2026-12-23"
+}

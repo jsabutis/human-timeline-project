@@ -1,0 +1,17 @@
+{
+  "name": "Māori",
+  "group": "southeast-asia",
+  "certainty": "good",
+  "desc": "Polynesian voyagers reached Aotearoa New Zealand in the thirteenth or early fourteenth century. Their descendants are the Māori of today.",
+  "choice": "The start follows a 2022 radiocarbon study in PNAS, which puts the first settlement of the North Island between 1250 and 1275.",
+  "sources": [
+    { "title": "Proceedings of the National Academy of Sciences: A new chronology for the Māori settlement of Aotearoa (NZ) and the potential role of climate change in demographic developments (2022)", "url": "https://doi.org/10.1073/pnas.2207609119", "gives": [1250, 1275], "read": "abstract", "says": "We demonstrate that human settlement in the mid to late 13th century AD is unambiguous. We highlight initial (AD 1250 to 1275) settlement in the North Island." },
+    { "title": "PLOS One: Experiences of accessing primary care by those living with long Covid in New Zealand: A qualitative analysis (2025)", "url": "https://doi.org/10.1371/journal.pone.0324489", "gives": [null, 2026], "read": "full", "says": "This is particularly concerning for Māori and Pacific peoples, who already experience inequitable access to health care" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Māori people", "url": "https://en.wikipedia.org/wiki/M%C4%81ori_people" }
+  ],
+  "phases": [
+    { "from": 1250, "to": 2026, "shape": [[172, -33.8], [175.6, -35.6], [179.4, -37.4], [176, -42], [171.5, -45.6], [169, -47.8], [165.6, -46.4], [170, -42], [173, -39.6]] }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "year": -72000,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Toba Supervolcano",
+  "tier": "major",
+  "desc": "About 74,000 years ago the Toba volcano in Sumatra produced the largest eruption since the Pleistocene epoch began. One theory holds that a volcanic winter cut the human population to fewer than 10,000 people. It is disputed, because people in South Africa thrived through the eruption and lake records from East Africa show little change.",
+  "sources": [
+    { "title": "PNAS: Global climate disruption and regional climate shelters after the Toba supereruption (2021)", "url": "https://doi.org/10.1073/pnas.2013046118", "gives": [-72000], "read": "abstract", "says": "The Toba eruption ∼74,000 y ago was the largest volcanic eruption since the start of the Pleistocene" },
+    { "title": "Journal of Human Evolution: Subdecadal phytolith and charcoal records from Lake Malawi, East Africa imply minimal effects on human evolution from the ~74 ka Toba supereruption (2018)", "url": "https://doi.org/10.1016/j.jhevol.2017.11.005", "read": "abstract", "says": "the eruption caused a 6-year-long global volcanic winter and reduced the effective population of anatomically modern humans (AMH) to fewer than 10,000 individuals." },
+    { "title": "Nature: Humans thrived in South Africa through the Toba eruption about 74,000 years ago (2018)", "url": "https://doi.org/10.1038/nature25967", "read": "abstract", "says": "Humans in this region thrived through the Toba event and the ensuing full glacial conditions" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,14 @@
+{
+  "year": -9500,
+  "when": { "from": -9500, "to": -7000, "kind": "span", "method": "radiocarbon", "certainty": "approximate" },
+  "label": "Çayönü",
+  "tier": "minor",
+  "desc": "A village in southeastern Turkey that records the change from foraging to farming between about 9500 and 7000 BC. Its people cultivated plants and managed pigs, cattle, sheep and goats. They also made beads and inlays from copper and malachite.",
+  "sources": [
+    { "title": "Science Advances: A genomic snapshot of demographic and cultural dynamism in Upper Mesopotamia during the Neolithic Transition (2022)", "url": "https://doi.org/10.1126/sciadv.abo3609", "gives": [-9500, -7000], "read": "full", "says": "uninterrupted stratigraphy extending from the Pre-Pottery Neolithic A (PPNA) (c. 9500 cal BCE) to the final PPN (c. 7000 cal BCE) is unparalleled in the region. ... continuous plant management and cultivation ... animal management (pig, cattle, sheep, and goat) ... production of copper and malachite artifacts, including beads, inlays, etc." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Çayönü", "url": "https://en.wikipedia.org/wiki/%C3%87ay%C3%B6n%C3%BC" }
+  ],
+  "checked": "2026-12-23"
+}

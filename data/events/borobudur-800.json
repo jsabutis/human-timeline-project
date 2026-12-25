@@ -1,0 +1,14 @@
+{
+  "year": 800,
+  "label": "Borobudur",
+  "tier": "major",
+  "desc": "The largest Buddhist temple in the world, in Central Java, Indonesia, dating from the 8th and 9th centuries. Its walls carry 2,500 square metres of fine reliefs, and 72 openwork stupas around the upper platforms each hold a statue of the Buddha.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Borobudur Temple Compounds", "url": "https://whc.unesco.org/en/list/592", "gives": [700, 900], "read": "page", "says": "This famous Buddhist temple, dating from the 8th and 9th centuries, is located in central Java. It was built in three tiers: a pyramidal base with five concentric square terraces, the trunk of a cone with three circular platforms and, at the top, a monumental stupa. The walls and balustrades are decorated with fine low reliefs, covering a total surface area of 2,500 m2. Around the circular platforms are 72 openwork stupas, each containing a statue of the Buddha." },
+    { "title": "Issues in Language Studies: Language contestation at Borobudur Temple, the world’s largest Buddhist temple (2024)", "url": "https://doi.org/10.33736/ils.6178.2024", "read": "abstract", "says": "LANGUAGE CONTESTATION AT BOROBUDUR TEMPLE, THE WORLD’S LARGEST BUDDHIST TEMPLE" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Borobudur", "url": "https://en.wikipedia.org/wiki/Borobudur" }
+  ],
+  "checked": "2026-12-23"
+}

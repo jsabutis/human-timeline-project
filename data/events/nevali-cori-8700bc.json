@@ -1,0 +1,15 @@
+{
+  "year": -8700,
+  "when": { "from": -8700, "to": -7500, "kind": "span", "method": "radiocarbon", "certainty": "good" },
+  "label": "Nevali Çori",
+  "tier": "minor",
+  "desc": "An early Neolithic village in southeastern Turkey, occupied from about 8700 to 7500 BC and now under the waters of the Atatürk Dam reservoir. Excavators found large T-shaped standing stones, and these inspired the later work at nearby Göbekli Tepe.",
+  "sources": [
+    { "title": "Proceedings of the National Academy of Sciences: Isotopic and DNA analyses reveal multiscale PPNB mobility and migration across Southeastern Anatolia and the Southern Levant (2023)", "url": "https://doi.org/10.1073/pnas.2210611120", "gives": [-8700, -7500], "read": "full", "says": "subphases PPNB I (ca. 8700 to 8300 BC), PPNB II (ca. 8300 to 7900 BC) and PPNB III (ca. 7900 to 7500 BC)" },
+    { "title": "Archaeology Magazine: Discovering a New Neolithic World (2024)", "url": "https://archaeology.org/issues/march-april-2024/features/discovering-a-new-neolithic-world/", "read": "page", "says": "at the site of Nevalı Çori, which is now covered by the waters of the Atatürk Reservoir, researchers discovered a series of large T-shaped standing stones" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Nevalı Çori", "url": "https://en.wikipedia.org/wiki/Neval%C4%B1_%C3%87ori" }
+  ],
+  "checked": "2026-12-23"
+}

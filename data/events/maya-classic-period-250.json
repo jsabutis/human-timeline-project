@@ -1,0 +1,37 @@
+{
+  "year": 250,
+  "label": "Maya Classic Period",
+  "tier": "major",
+  "desc": "In the Classic period, from about 250 AD, Maya civilization grew to some 40 cities, including Tikal, Calakmul and Palenque, and excelled at writing, calendars and mathematics. Its city states fought one another, and most of the great stone cities were abandoned by 900.",
+  "sources": [
+    {
+      "title": "Nature Human Behaviour: Palaeoenvironmental, epigraphic and archaeological evidence of total warfare among the Classic Maya (2019)",
+      "url": "https://doi.org/10.1038/s41562-019-0671-x",
+      "gives": [
+        250,
+        950
+      ],
+      "read": "abstract",
+      "says": "Classic period (250-950 CE) Maya warfare has largely been viewed as ritualized and limited in scope"
+    },
+    {
+      "title": "UNESCO World Heritage List: Pre-Hispanic City and National Park of Palenque",
+      "url": "https://whc.unesco.org/en/list/411",
+      "says": "A prime example of a Mayan sanctuary of the classical period, Palenque was at its height between AD 500 and 700",
+      "read": "page"
+    },
+    {
+      "title": "HISTORY: Mayan Civilization",
+      "url": "https://www.history.com/topics/ancient-americas/maya",
+      "read": "page",
+      "says": "The Maya excelled at agriculture, pottery, writing, calendars and mathematics ... Most of the great stone cities of the Maya were abandoned by A.D. 900 ... Classic Maya civilization grew to some 40 cities, including Tikal, Uaxactún, Copán, Bonampak, Dos Pilas, Calakmul, Palenque"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Maya civilization",
+      "url": "https://en.wikipedia.org/wiki/Maya_civilization"
+    }
+  ],
+  "checked": "2026-12-23"
+}

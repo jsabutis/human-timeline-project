@@ -1,0 +1,13 @@
+{
+  "year": -86000,
+  "when": { "to": -86000, "kind": "minimum", "method": "uranium-series", "certainty": "approximate" },
+  "label": "Al Wusta finger bone",
+  "tier": "minor",
+  "desc": "A finger bone found at Al Wusta, in the Nefud desert of Saudi Arabia, was described as Homo sapiens. Uranium series dating of the bone itself gave a minimum age of about 88,000 years, and a model of the dates for the site gives about 95,000 to 86,000 years ago. The people used Middle Palaeolithic stone tools and came during a phase of increased rain, in association with a mostly African fauna.",
+  "remains": { "kind": "sapiens", "by": "form", "site": "Al Wusta, Nefud desert, Saudi Arabia", "part": "A finger bone", "dated": "direct", "with": "Middle Palaeolithic stone tools and a mostly African fauna" },
+  "sources": [
+    { "title": "Nature Ecology & Evolution: Homo sapiens in Arabia by 85,000 years ago (2018)", "url": "https://doi.org/10.1038/s41559-018-0518-2", "gives": [-93000, -84000], "read": "abstract", "says": "We describe the Al Wusta-1 (AW-1) intermediate phalanx from the site of Al Wusta in the Nefud desert, Saudi Arabia. ... H. sapiens using Middle Palaeolithic stone tools dispersed into Arabia during a phase of increased precipitation driven by orbital forcing, in association with a primarily African fauna. A Bayesian model incorporating independent chronometric age estimates indicates a chronology for Al Wusta of ~95-86 ka" },
+    { "title": "Nature Ecology & Evolution: Homo sapiens in Arabia by 85,000 years ago (2018), author copy in PubMed Central", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5935238/", "gives": [-86000], "read": "full", "says": "AW-1 is an intermediate manual phalanx, most likely from the 3rd ray ... AW-1 is more gracile than the robust intermediate phalanges of Neanderthals ... However, AW-1 is most similar to the median value or falls within the range of variation of recent and early H. sapiens for all shape ratios. ... U-series ages were produced for AW-1 itself (87.6 ± 2.5 ka) ... and the minimum age of ~88 ka obtained for AW-1" }
+  ],
+  "checked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Out of Africa",
+  "kind": "people",
+  "certainty": "disputed",
+  "desc": "Groups of modern humans left eastern Africa and spread east through southern Asia, in one model mainly along the coasts. Earlier groups had reached the Levant before them, and the dates and paths are still argued over.",
+  "sources": [
+    { "title": "Philosophical Transactions of the Royal Society B: Biological Sciences: The shaping of human diversity: filters, boundaries and transitions (2016)", "url": "https://doi.org/10.1098/rstb.2015.0241", "gives": [-68000, -48000], "read": "full", "says": "during a period of dispersals, 70-50 ka" },
+    { "title": "Proceedings of the National Academy of Sciences: Genetic and archaeological perspectives on the initial modern human colonization of southern Asia (2013)", "url": "https://doi.org/10.1073/pnas.1306043110", "gives": [-58000, -48000], "read": "abstract", "says": "These data support a coastally oriented dispersal of modern humans from eastern Africa to southern Asia ∼60-50 thousand years ago (ka)." },
+    { "title": "Nature Communications: Early presence of Homo sapiens in Southeast Asia by 86 to 68 kyr at Tam Pà Ling, Northern Laos (2023)", "url": "https://doi.org/10.1038/s41467-023-38715-y", "read": "full", "argued": true, "says": "The timing of the first arrival of Homo sapiens in East Asia from Africa and the degree to which they interbred with or replaced local archaic populations is controversial." },
+    { "title": "Science: The earliest modern humans outside Africa (2018)", "url": "https://doi.org/10.1126/science.aap8369", "read": "abstract", "says": "A maxilla and associated dentition recently discovered at Misliya Cave, Israel, was dated to 177,000 to 194,000 years ago, suggesting that members of the Homo sapiens clade left Africa earlier than previously thought." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Southern dispersal", "url": "https://en.wikipedia.org/wiki/Southern_dispersal" }
+  ],
+  "lines": [
+    [[38, 9, -68000], [43.3, 12.7, -64400], [48, 15.5, -62600], [56.5, 20, -60800], [57, 26.8, -59000], [66, 25.5, -57200], [73.5, 18, -55400], [79, 12, -53600], [88, 22, -52700], [96, 18, -51800], [101, 8, -50900], [107, -3, -50000]]
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Homo luzonensis",
+  "group": "southeast-asia",
+  "certainty": "approximate",
+  "desc": "A human species known from Callao Cave in northern Luzon, the Philippines, and named in 2019. A foot bone found there in 2007 dates to 67,000 years ago, and twelve more bones from at least three people lay in the same layer.",
+  "sources": [
+    { "title": "Nature: A new species of Homo from the Late Pleistocene of the Philippines (2019)", "url": "https://doi.org/10.1038/s41586-019-1067-9", "gives": [-65000, null], "read": "abstract", "says": "A hominin third metatarsal discovered in 2007 in Callao Cave (Northern Luzon, the Philippines) and dated to 67 thousand years ago provided the earliest direct evidence of a human presence in the Philippines. ... twelve additional hominin elements that represent at least three individuals that were found in the same stratigraphic layer of Callao Cave as the previously discovered metatarsal" },
+    { "title": "Journal of Human Evolution: New evidence for a 67,000-year-old human presence at Callao Cave, Luzon, Philippines (2010)", "url": "https://doi.org/10.1016/j.jhevol.2010.04.008", "read": "abstract", "says": "Direct dating of the specimen using U-series ablation has provided a minimum age estimate of 66.7+/-1ka, making it the oldest known human fossil in the Philippines." },
+    { "title": "Australian National University, School of Archaeology and Anthropology: New species of early human found in the Philippines", "url": "https://archanth.cass.anu.edu.au/news/new-species-early-human-found-philippines", "gives": [null, -48000], "read": "page", "says": "The new species, Homo luzonensis, is named after Luzon Island, where the more than 50,000 year old fossils were found during excavations at Callao Cave." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Homo luzonensis", "url": "https://en.wikipedia.org/wiki/Homo_luzonensis" }
+  ],
+  "phases": [
+    { "from": -65000, "to": -48000, "shape": [[120.2, 18.7], [121.4, 18.7], [122.4, 18.3], [122.4, 16.8], [121.8, 16], [120.8, 16], [120.2, 16.6]] }
+  ]
+}

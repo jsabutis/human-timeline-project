@@ -1,0 +1,15 @@
+{
+  "year": 1200,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "El Castillo, Tulum",
+  "tier": "minor",
+  "desc": "A temple pyramid at the Maya port of Tulum, on the Caribbean coast of Yucatán, Mexico. A 2025 study treats it as a lighthouse for the port. The year shown here is our estimate.",
+  "estimate": true,
+  "sources": [
+    { "title": "Revista LAC: Estratégias Projetuais advindas do Porto Mercadológico Maia de Tulum (2025)", "url": "https://doi.org/10.17271/a9cdzy31", "read": "abstract", "says": "Thus, the El Castillo lighthouse emerges as a case study. ... the technical capabilities of the El Castillo Market Port." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Tulum", "url": "https://en.wikipedia.org/wiki/Tulum" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,11 @@
+{
+  "year": 1991,
+  "label": "World Wide Web",
+  "tier": "major",
+  "desc": "The World Wide Web, invented by Tim Berners-Lee at CERN, becomes available across the internet in the summer of 1991. In 1993 CERN puts its software in the public domain, which lets the web flourish.",
+  "sources": [
+    { "title": "W3C: Longer Bio for Tim Berners-Lee", "url": "https://www.w3.org/People/Berners-Lee/Longer.html", "gives": [1991], "read": "page", "says": "the program \"WorldWideWeb\" first made available within CERN in December, and on the Internet at large in the summer of 1991." },
+    { "title": "CERN: The birth of the Web", "url": "https://home.cern/science/computing/the-birth-of-the-web", "read": "page", "says": "Tim Berners-Lee, a British scientist, invented the World Wide Web (WWW) in 1989, while working at CERN. ... On 30 April 1993, CERN put the World Wide Web software in the public domain. ... These actions allowed the web to flourish." }
+  ],
+  "checked": "2026-12-23"
+}

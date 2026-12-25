@@ -1,0 +1,16 @@
+{
+  "year": -8700,
+  "when": { "kind": "about", "method": "radiocarbon", "certainty": "good" },
+  "label": "The Storyteller (Spirit Cave Man)",
+  "tier": "minor",
+  "desc": "A man buried in Spirit Cave in western Nevada, whom the Fallon Paiute-Shoshone Tribe calls The Storyteller. Archaeologists excavated the remains in 1940, and radiocarbon dating indicated a date of 10,700 years ago. The tribe asked for them to be returned in 1997, and genomes read from the remains were the main factor in resolving the case. They were repatriated to the tribe for reburial.",
+  "remains": { "kind": "sapiens", "by": "dna", "site": "Spirit Cave, Nevada, United States", "found": 1940, "dated": "direct", "now": "Repatriated to the Fallon Paiute-Shoshone Tribe for reburial" },
+  "sources": [
+    { "title": "American Antiquity: Spirit Cave Resilience: How Do We Explain a 10,000-Year Continuity? (2025)", "url": "https://doi.org/10.1017/aaq.2024.85", "gives": [-8700], "read": "full", "says": "archaeologists excavated these remains in 1940. ... the Fallon Paiute-Shoshone Tribe filed a NAGPRA claim in 1997 requesting the repatriation of the Spirit Cave ancestor they call “The Storyteller.” ... Ervin Taylor of the University of California, Riverside, radiocarbon dated the Spirit Cave burials, the stunning results indicated a date of 10,700 years ago ... Generating multiple Spirit Cave and Lovelock Cave genomes ... The Storyteller was repatriated to FPST for respectful reburial" },
+    { "title": "PaleoAmerica: A Brief History and Perspective on Spirit Cave, Nevada (2018)", "url": "https://doi.org/10.1080/20555563.2017.1412211", "read": "abstract", "says": "In 1940, Sydney and Georgia Wheeler recovered a remarkable assemblage of human remains and associated funerary objects in a small alcove they named Spirit Cave. Located in western Nevada, the significance of Spirit Cave’s human burials would not become known until the 1990s ... provides insight into the primary factor that ultimately led to its resolution: DNA." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Spirit Cave mummy", "url": "https://en.wikipedia.org/wiki/Spirit_Cave_mummy" }
+  ],
+  "checked": "2026-12-24"
+}

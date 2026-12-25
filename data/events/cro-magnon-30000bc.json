@@ -1,0 +1,17 @@
+{
+  "year": -30000,
+  "when": { "from": -30716, "to": -29374, "kind": "range", "method": "radiocarbon", "certainty": "approximate" },
+  "label": "Cro-Magnon",
+  "tier": "minor",
+  "desc": "The Cro-Magnon rock shelter at Les Eyzies-de-Tayac in France gave up the skeletons of a multiple burial, found by chance in 1868. A pierced shell from the ornament found with them has a radiocarbon date of 31,324 to 32,666 calibrated years before the present, and the fossils are now placed in the Early Gravettian. They belong to early modern human groups.",
+  "remains": { "kind": "sapiens", "by": "form", "site": "Cro-Magnon rock shelter, Les Eyzies-de-Tayac, France", "at": [1, 44.9], "found": 1868, "part": "Skeletons from a multiple burial", "dated": "layer", "with": "A pierced shell (Littorina littorea) from an ornament" },
+  "sources": [
+    { "title": "Paléo: Attribution culturelle au Gravettien ancien des fossiles humains de l’abri Cro-Magnon (Les Eyzies-de-Tayac, Dordogne, France) (2013)", "url": "https://doi.org/10.4000/paleo.2563", "gives": [-30716, -29374], "read": "abstract", "says": "En 2002, la datation 14C par SMA d’un coquillage percé (Littorina littorea) associé aux squelettes découverts en 1868 dans l’abri Cro-Magnon conduisait à rajeunir ces fossiles ... Cette date, Beta 157439 : 27680 ± 270 BP (31 324-32 666 cal BP), est comprise dans un intervalle coïncidant soit avec une phase récente de l’Aurignacien soit avec le Gravettien ancien ... permet aujourd’hui d’asseoir solidement l’appartenance des fossiles de Cro-Magnon au Gravettien ancien" },
+    { "title": "Bulletins et mémoires de la société d’anthropologie de Paris: Les fossiles de Cro-Magnon (Les Eyzies-de-Tayac, Dordogne) (2002)", "url": "https://doi.org/10.4000/bmsap.459", "read": "abstract", "says": "Les squelettes de Cro-Magnon découverts fortuitement en 1868 près des Eyzies-de-Tayac (Dordogne) ... une des littorines (collection Lartet, MAN, Saint Germain-en-Laye) de la parure qui leur était associée ... la sépulture multiple de Cro-Magnon (Les Eyzies-de-Tayac, Dordogne)" },
+    { "title": "Journal of Human Evolution: A cranial injury from the earliest Gravettian at the Cro-Magnon rock shelter (Vézère Valley, Dordogne, southwest France) (2023)", "url": "https://doi.org/10.1016/j.jhevol.2023.103329", "read": "abstract", "says": "the early Upper Paleolithic human remains from the Cro-Magnon rock shelter ... interpersonal aggression in these early modern human groups" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Cro-Magnon rock shelter", "url": "https://en.wikipedia.org/wiki/Cro-Magnon_rock_shelter" }
+  ],
+  "checked": "2026-12-24"
+}

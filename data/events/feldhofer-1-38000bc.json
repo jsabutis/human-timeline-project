@@ -1,0 +1,17 @@
+{
+  "year": -38000,
+  "when": { "kind": "unknown", "method": "radiocarbon", "certainty": "approximate" },
+  "label": "Feldhofer 1 (Neanderthal 1)",
+  "tier": "minor",
+  "desc": "The type specimen of the Neanderthals was recovered in 1856 from the Neander Valley in Germany. It is the top of a skull and 15 bones from the rest of the body, and its discovery marked the beginning of human paleontology. The species name Homo neanderthalensis was taken from the Feldhofer Cave of the Neander Valley. Radiocarbon dates for the bones indicate an age of approximately 40,000 radiocarbon years, and a DNA sequence was determined from them in 1997.",
+  "remains": { "kind": "neanderthal", "by": "form", "site": "Neander Valley, Germany", "at": [7, 51.2], "found": 1856, "part": "A skull cap and 15 other bones", "dated": "direct" },
+  "sources": [
+    { "title": "PNAS: The Neandertal type site revisited: Interdisciplinary investigations of skeletal remains from the Neander Valley, Germany (2002)", "url": "https://doi.org/10.1073/pnas.192464099", "read": "abstract", "says": "The 1856 discovery of the Neandertal type specimen (Neandertal 1) in western Germany marked the beginning of human paleontology ... Radiocarbon dates for Neandertal 1, from which a mtDNA sequence was determined in 1997, and a second individual indicate an age of approximately 40,000 yr for both." },
+    { "title": "The International Encyclopedia of Biological Anthropology: Neandertal, type locality and specimen (2018)", "url": "https://doi.org/10.1002/9781118584538.ieba0531", "read": "abstract", "says": "The type specimen for Neandertals comprises a calotte (top of the skull) and 15 postcranial bones recovered from the Neander Valley (Neanderthal, now Neandertal), Germany in 1856. ... Three fragments were direct-dated by accelerator mass spectrometry (AMS) 14C to ca. 40 kya" },
+    { "title": "Smithsonian Human Origins: Homo neanderthalensis", "url": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-neanderthalensis", "read": "page", "says": "the oval shaped skull with a low, receding forehead and distinct browridges, the thick, strong bones. ... Geologist William King suggested the name Homo neanderthalensis ... after these fossils found in the Feldhofer Cave of the Neander Valley in Germany" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Neander Valley", "url": "https://en.wikipedia.org/wiki/Neander_Valley" }
+  ],
+  "checked": "2026-12-24"
+}

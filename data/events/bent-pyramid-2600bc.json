@@ -1,0 +1,15 @@
+{
+  "year": -2600,
+  "label": "Bent Pyramid",
+  "tier": "minor",
+  "desc": "Built for King Sneferu at Dahshur, about 2600 BC, and designed from the start to have smooth sides. Partway up, the angle flattens to 43 degrees, a change made because the steeper design was proving unstable.",
+  "sources": [
+    { "title": "Egyptian Ministry of Tourism and Antiquities: The Bent Pyramid", "url": "https://egymonuments.gov.eg/en/monuments/the-bent-pyramid/", "read": "page", "says": "the pyramid construction began at an angle of 55 degrees but had to be adjusted to 43 degrees due to an overload of blocks resulting in instability." },
+    { "title": "BBC History: Bent Pyramid of Dahshur", "url": "https://www.bbc.co.uk/history/ancient/egyptians/pyramid_gallery_05.shtml", "read": "page", "says": "His first was designed from the start as a true pyramid. But the 54 degrees angle proved too steep" },
+    { "title": "HISTORY: Egyptian Pyramids", "url": "https://www.history.com/articles/the-egyptian-pyramids", "gives": [-2613, -2589], "read": "page", "says": "built for the first king of the fourth dynasty, Sneferu (2613-2589 B.C.)" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Bent Pyramid", "url": "https://en.wikipedia.org/wiki/Bent_Pyramid" }
+  ],
+  "checked": "2026-12-23"
+}

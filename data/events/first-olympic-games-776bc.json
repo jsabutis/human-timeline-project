@@ -1,0 +1,15 @@
+{
+  "year": -776,
+  "label": "First Olympic Games",
+  "tier": "minor",
+  "desc": "The first written records of the Olympic Games at Olympia in Greece date to 776 BC, when a cook named Coroebus won the only event, a footrace. The games, held every four years in honour of Zeus, were probably older than that. A truce let athletes and spectators travel safely to them from city states that were often at war.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Archaeological Site of Olympia", "url": "https://whc.unesco.org/en/list/517", "gives": [-776, null], "read": "page", "says": "the Olympic Games, which were held in Olympia every four years beginning in 776 B.C." },
+    { "title": "HISTORY: The Olympic Games", "url": "https://www.history.com/topics/sports/olympic-games", "gives": [-776, null], "read": "page", "says": "The first written records of the ancient Olympic Games date to 776 B.C., when a cook named Coroebus won the only event ... However, it is generally believed that the Games had been going on for many years by that time. ... every four years, Greek city-states set aside their differences and laid down arms to compete in peaceful games established to honor Zeus." },
+    { "title": "International Olympic Committee: Olympic Truce", "url": "https://www.olympics.com/ioc/olympic-truce", "read": "page", "says": "to allow safe participation in the ancient Olympic Games for all athletes and spectators from these Greek city-states, which were otherwise almost constantly engaged in conflict with each other." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Ancient Olympic Games", "url": "https://en.wikipedia.org/wiki/Ancient_Olympic_Games" }
+  ],
+  "checked": "2026-12-23"
+}

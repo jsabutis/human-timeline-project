@@ -1,0 +1,14 @@
+{
+  "year": 1899,
+  "label": "Second Boer War",
+  "tier": "minor",
+  "desc": "Britain defeated the two Boer republics in a war that lasted from 1899 to 1902. About 28,000 Boers, mostly women and children, died in British concentration camps. Black Africans were held in separate camps, where at least 14,000 died, and one researcher puts the figure at 20,000 or more.",
+  "sources": [
+    { "title": "National Army Museum: Boer War", "url": "https://www.nam.ac.uk/explore/boer-war", "gives": [1899, 1902], "read": "page", "says": "Between 1899 and 1902, the British Army fought a bitter colonial war against the Boers in South Africa. ... The British also confined Boer families and black Africans in a network of concentration camps. ... In all, 28,000 Boers, mainly women and children," },
+    { "title": "South African History Online: Black concentration camps during the Anglo-Boer War", "url": "https://www.sahistory.org.za/article/black-concentration-camps-during-anglo-boer-war-2-1900-1902", "read": "page", "says": "The total Black deaths in camps are officially calculated at a minimum of 14 154 (more than 1 in 10), though G. Benneyworth estimates it as at least 20 000, after examining actual graveyards." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Second Boer War concentration camps", "url": "https://en.wikipedia.org/wiki/Second_Boer_War_concentration_camps" }
+  ],
+  "checked": "2026-12-23"
+}

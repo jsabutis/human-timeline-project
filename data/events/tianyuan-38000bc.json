@@ -1,0 +1,13 @@
+{
+  "year": -38000,
+  "when": { "from": -40000, "to": -37000, "kind": "range", "method": "radiocarbon", "certainty": "good" },
+  "label": "Tianyuan",
+  "tier": "minor",
+  "desc": "Thirty-four skeletal elements of one early modern human were found in Tianyuan Cave, near Zhoukoudian in China, in 2003. They were dated directly by radiocarbon to between about 42,000 and 39,000 years ago. His genome is closer to present-day and ancient Asians than to Europeans, and it shares more with some Native American groups in South America than with Native Americans elsewhere.",
+  "remains": { "kind": "sapiens", "by": "dna", "site": "Tianyuan Cave, Zhoukoudian, China", "at": [115.9, 39.7], "found": 2003, "part": "Thirty-four skeletal elements of one person", "dated": "direct" },
+  "sources": [
+    { "title": "PNAS: An early modern human from Tianyuan Cave, Zhoukoudian, China (2007)", "url": "https://doi.org/10.1073/pnas.0702169104", "gives": [-40000, -37000], "read": "abstract", "says": "Thirty-four elements of an early modern human (EMH) were found in Tianyuan Cave, Zhoukoudian, China in 2003. Dated to 42,000-39,000 calendrical years before present by using direct accelerator mass spectrometry radiocarbon" },
+    { "title": "Current Biology: 40,000-Year-Old Individual from Asia Provides Insight into Early Population Structure in Eurasia (2017)", "url": "https://doi.org/10.1016/j.cub.2017.09.030", "gives": [-38000], "read": "abstract", "says": "we generated genome-wide data from a 40,000-year-old individual from Tianyuan Cave, China ... We find that he is more related to present-day and ancient Asians than he is to Europeans ... We also find that the Tianyuan individual shares more alleles with some Native American groups in South America than with Native Americans elsewhere" }
+  ],
+  "checked": "2026-12-24"
+}

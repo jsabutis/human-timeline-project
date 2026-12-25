@@ -1,0 +1,31 @@
+{
+  "year": 1440,
+  "label": "Gutenberg's Press",
+  "tier": "major",
+  "desc": "About 1440 Johann Gutenberg was developing the printing press with movable metal type, and in the mid 1450s he and Johann Fust published a large Latin Bible in Mainz. The press made it possible for knowledge to reach every person who could read.",
+  "sources": [
+    {
+      "title": "Harry Ransom Center: The Gutenberg Bible",
+      "url": "https://www.hrc.utexas.edu/gutenberg-bible/",
+      "says": "In Mainz, Germany, in the mid-1450s, Johann Gutenberg and his partner Johann Fust published more than 150 large-format copies of the Bible in Latin. ... Gutenberg may have begun developing a new printing technology as early as the 1430s, and completion of the Bible demonstrated the viability of a press that used individual pieces of metal type",
+      "gives": [
+        1430,
+        1455
+      ],
+      "read": "page"
+    },
+    {
+      "title": "Library of Congress: The Gutenberg Bible",
+      "url": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html",
+      "read": "page",
+      "says": "Gutenberg’s invention of the mechanical printing press made it possible for the accumulated knowledge of the human race to become the common property of every person who knew how to read"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Printing press",
+      "url": "https://en.wikipedia.org/wiki/Printing_press"
+    }
+  ],
+  "checked": "2026-12-23"
+}

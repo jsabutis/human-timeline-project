@@ -1,0 +1,16 @@
+{
+  "name": "Sicán (Lambayeque)",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "People of the Lambayeque region on the north coast of Peru, known for a gold mask covered in red paint. The Chimú Empire succeeded them and took much of the coast.",
+  "sources": [
+    { "title": "Nature Communications: Ancient DNA and spatial modeling reveal a pre-Inca trans-Andean parrot trade (2026)", "url": "https://doi.org/10.1038/s41467-026-69167-9", "gives": [850, 1375], "read": "full", "says": "The Sicán culture (850–1375 CE) inhabited what is now the north coast of Peru (centered in modern-day Lambayeque region)." },
+    { "title": "Journal of Proteome Research: Human Blood and Bird Egg Proteins Identified in Red Paint Covering a 1000-Year-Old Gold Mask from Peru (2021)", "url": "https://doi.org/10.1021/acs.jproteome.1c00472", "read": "abstract", "says": "We analyzed a red paint sample from the surface of a gold mask excavated from a Middle Sicán elite tomb" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Sican culture", "url": "https://en.wikipedia.org/wiki/Sican_culture" }
+  ],
+  "phases": [
+    { "from": 850, "to": 1375, "shape": [[-80.9, -5.4], [-79.8, -5.2], [-79.1, -6.4], [-79.2, -7.2], [-79.9, -7.2], [-80.6, -6.2]] }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "year": 732,
+  "label": "Battle of Tours",
+  "tier": "minor",
+  "desc": "Charles Martel's Franks defeat a Muslim army somewhere between Tours and Poitiers in 732. The battle has long been seen as a crucial turning point between Islam and Christendom, though one historian doubted that a victory would have carried the Muslims far north at once.",
+  "sources": [
+    { "title": "Fordham Internet History Sourcebooks: Arabs, Franks, and the Battle of Tours, 732", "url": "https://sourcebooks.fordham.edu/source/732tours.asp", "gives": [732], "read": "page", "says": "The defeat of the Saracen invaders of Frankish lands at Tours (more properly Poitiers) in 732 A.D. was a turning point in history. It is not likely the Muslims, if victorious, would have penetrated, at least at once, far into the north, but they would surely have seized South Gaul" },
+    { "title": "The Encyclopedia of War: Tours/Poitiers, Battle of (732) (2011)", "url": "https://doi.org/10.1002/9781444338232.wbeow641", "gives": [732], "read": "abstract", "says": "The 732 Battle of Poitiers or Tours (actually fought somewhere between those two cities) has long been viewed as one of the most important of European history ... a crucial turning point in the long struggle between Islam and Christendom ... a significant milestone in the rise of the Franks" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Battle of Tours", "url": "https://en.wikipedia.org/wiki/Battle_of_Tours" }
+  ],
+  "checked": "2026-12-23"
+}

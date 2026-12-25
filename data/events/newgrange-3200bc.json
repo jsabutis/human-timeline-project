@@ -1,0 +1,15 @@
+{
+  "year": -3200,
+  "when": { "from": -3200, "to": -3000, "kind": "span", "method": "radiocarbon", "certainty": "good" },
+  "label": "Newgrange",
+  "tier": "minor",
+  "desc": "A passage tomb in Ireland, built about 3200 to 3000 BC. At the winter solstice the rising sun shines through an opening above the entrance and lights the inner chamber.",
+  "sources": [
+    { "title": "Antiquity: The ‘king’ of Newgrange? A critical analysis of a Neolithic petrous fragment from the passage tomb chamber (2025)", "url": "https://doi.org/10.15184/aqy.2025.63", "gives": [-3200, -3000], "read": "full", "says": "radiocarbon dates from excavations in the 1960s demonstrated its construction and primary use in the later Neolithic, c. 3200–3000 cal BC" },
+    { "title": "Heritage Ireland: Brú na Bóinne Visitor Centre: Newgrange, Knowth and Dowth", "url": "https://heritageireland.ie/visit/places-to-visit/bru-na-boinne-visitor-centre-newgrange-and-knowth/", "read": "page", "says": "During sunrise on the Winter Solstice mornings (18 – 22 December each year) a beam of sun light penetrates the roof-box and travels up to 19-metres (62 ft) along the passage, and illuminates the chamber." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Newgrange", "url": "https://en.wikipedia.org/wiki/Newgrange" }
+  ],
+  "checked": "2026-12-23"
+}

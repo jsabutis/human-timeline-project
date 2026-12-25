@@ -1,0 +1,16 @@
+{
+  "year": -43000,
+  "when": { "to": -43000, "kind": "minimum", "method": "genetic", "certainty": "approximate" },
+  "label": "Zlatý kůň",
+  "tier": "minor",
+  "desc": "A largely complete skull and other bones of one adult woman were found in 1950 in the Koněprusy cave system in Czechia. Radiocarbon dating gave unreliable results, but the length of the Neanderthal DNA segments in her genome points to an age of at least 45,000 years. She was a distant relative of two people found at Ranis in Germany, about 230 km away, and belonged to the same small, isolated population.",
+  "remains": { "kind": "sapiens", "by": "dna", "site": "Koněprusy cave system, Czechia", "at": [14.1, 49.9], "found": 1950, "part": "A largely complete skull and other bones" },
+  "sources": [
+    { "title": "Nature: Earliest modern human genomes constrain timing of Neanderthal admixture (2025)", "url": "https://doi.org/10.1038/s41586-024-08420-x", "gives": [-43000], "read": "full", "says": "We show that distant familial relationships link the Ranis and Zlatý kůň individuals and that they were part of the same small, isolated population ... Although direct radiocarbon dating yielded unreliable results for Zlatý kůň, the lengths of Neanderthal ancestry segments in the genome indicated an age of at least 45 kyr ... the Zlatý kůň individual from Czechia, about 230 km from Ranis in Germany. We inferred a fifth- or sixth-degree relationship of this individual to two Ranis individuals" },
+    { "title": "Nature Ecology & Evolution: A genome sequence from a modern human skull over 45,000 years old from Zlatý kůň in Czechia (2021)", "url": "https://doi.org/10.1038/s41559-021-01443-x", "read": "full", "says": "a largely complete ancient skull that was discovered alongside other skeletal elements in 1950 inside the Koněprusy cave system in present-day Czechia ... All skeletal elements were found to originate from one adult female individual" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Koněprusy Caves", "url": "https://en.wikipedia.org/wiki/Kon%C4%9Bprusy_Caves" }
+  ],
+  "checked": "2026-12-24"
+}

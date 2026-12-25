@@ -1,0 +1,10 @@
+{
+  "year": 1989,
+  "label": "Fall of Berlin Wall",
+  "tier": "major",
+  "desc": "In November 1989 East Germany opens its borders, and crowds bring down the Berlin Wall. Weeks later George H. W. Bush and Mikhail Gorbachev meet at Malta, where, as a Gorbachev aide put it, they buried the Cold War. By the end of 1990 Germany is one country again.",
+  "sources": [
+    { "title": "Office of the Historian: Fall of Communism in Eastern Europe, 1989", "url": "https://history.state.gov/milestones/1989-1992/fall-of-communism", "gives": [1989], "read": "page", "says": "On November 9, 1989, thousands of jubilant Germans brought down the most visible symbol of division at the heart of Europe ... By 1990, the former communist leaders were out of power, free elections were held, and Germany was whole again. ... Meeting in Malta on December 2, Bush and Gorbachev “buried the Cold War at the bottom of the Mediterranean” as one of Gorbachev’s staffers later described." }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,14 @@
+{
+  "year": -2510,
+  "label": "Pyramid of Menkaure",
+  "tier": "minor",
+  "desc": "The smallest of the three main pyramids at Giza, about 66 metres high, built for King Menkaure, grandson of Khufu, who ruled about 2532 to 2503 BC. It points ahead to the smaller pyramids of the following dynasties.",
+  "sources": [
+    { "title": "Egyptian Ministry of Tourism and Antiquities: Giza Plateau", "url": "https://egymonuments.gov.eg/en/archaeological-sites/giza/", "read": "page", "says": "The Great Pyramid of Giza was built for king Khufu (c.2589–2566 BC), and the other two for Khafre and Menkaure, his son and grandson." },
+    { "title": "HISTORY: Egyptian Pyramids", "url": "https://www.history.com/articles/the-egyptian-pyramids", "gives": [-2532, -2503], "read": "page", "says": "The southernmost pyramid at Giza was built for Khafre’s son Menkaure (2532-2503 B.C.). It is the shortest of the three pyramids (218 feet) and is a precursor of the smaller pyramids" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Pyramid of Menkaure", "url": "https://en.wikipedia.org/wiki/Pyramid_of_Menkaure" }
+  ],
+  "checked": "2026-12-23"
+}

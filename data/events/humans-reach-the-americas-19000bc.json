@@ -1,0 +1,13 @@
+{
+  "year": -19000,
+  "when": { "kind": "about", "method": "radiocarbon", "certainty": "disputed" },
+  "label": "Humans Reach the Americas",
+  "tier": "major",
+  "desc": "People from Asia reached the Americas during the Ice Age, most likely by way of Beringia, the land that joined Siberia to Alaska, though when and how are unresolved. Footprints at White Sands, New Mexico, date to about 23,000 to 21,000 years ago, an age that some have disputed.",
+  "sources": [
+    { "title": "Nature: Terminal Pleistocene Alaskan genome reveals first founding population of Native Americans (2018)", "url": "https://doi.org/10.1038/nature25173", "read": "abstract", "says": "Despite broad agreement that the Americas were initially populated via Beringia" },
+    { "title": "Science: Evidence of humans in North America during the Last Glacial Maximum (2021)", "url": "https://doi.org/10.1126/science.abg7586", "gives": [-21000, -19000], "read": "abstract", "says": "calibrated radiocarbon ages between ~23 and 21 thousand years ago." },
+    { "title": "Science: Independent age estimates resolve the controversy of ancient human footprints at White Sands (2023)", "url": "https://doi.org/10.1126/science.adh5007", "read": "abstract", "argued": true, "says": "These ages remain controversial because of potential old carbon reservoir effects that could compromise their accuracy." }
+  ],
+  "checked": "2026-12-23"
+}

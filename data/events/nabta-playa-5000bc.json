@@ -1,0 +1,15 @@
+{
+  "year": -5000,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Nabta Playa",
+  "tier": "minor",
+  "desc": "A site in the Nubian Desert of southern Egypt where cattle herders set up stone circles and lines of megaliths more than 7,000 years ago, near a seasonal lake. Their people revered cattle. Some of the stones are aligned to the compass points and the solstice, making this one of the earliest known astronomical arrangements.",
+  "sources": [
+    { "title": "Nature: Megaliths and Neolithic astronomy in southern Egypt, by Malville and others (1998)", "url": "https://doi.org/10.1038/33131", "read": "abstract", "says": "temporary lakes or playas were formed. ... We report the discovery of megalithic alignments and stone circles next to locations of Middle and Late Neolithic communities at Nabta ... the ceremonial complex of Nabta, which has alignments to cardinal and solstitial directions, was a very early megalithic expression of ideology and astronomy." },
+    { "title": "Astronomy: The world’s first astronomical site was built in Africa (2020)", "url": "https://www.astronomy.com/science/nabta-playa-the-worlds-first-astronomical-site-was-built-in-africa-and-is-older-than-stonehenge/", "gives": [-5000], "read": "page", "says": "It was built more than 7,000 years ago, making Nabta Playa the oldest stone circle in the world ... It was constructed by a cattle worshiping cult of nomadic people to mark the summer solstice" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Nabta Playa", "url": "https://en.wikipedia.org/wiki/Nabta_Playa" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,17 @@
+{
+  "year": -8000,
+  "when": { "from": -8614, "to": -7965, "kind": "range", "method": "radiocarbon", "certainty": "good" },
+  "label": "Cheddar Man",
+  "tier": "minor",
+  "desc": "Cheddar Man is a Mesolithic skeleton found in 1903 at Gough's Cave in Cheddar Gorge, Somerset. He was a man in his twenties, and his bones have been radiocarbon dated to around 10,000 years ago. His DNA shows that he belonged to the population usually called western European Mesolithic hunter-gatherers.",
+  "remains": { "kind": "sapiens", "by": "dna", "site": "Gough's Cave, Cheddar Gorge, England", "at": [-2.8, 51.3], "found": 1903, "part": "A skeleton", "dated": "direct", "now": "On loan from the Longleat Estate to the Natural History Museum, London, where it is on display" },
+  "sources": [
+    { "title": "Nature Ecology & Evolution: Dual ancestries and ecologies of the Late Glacial Palaeolithic in Britain (2022)", "url": "https://doi.org/10.1038/s41559-022-01883-z", "gives": [-8614, -7965], "read": "full", "says": "The site of Gough’s Cave is part of a large cave system situated in Cheddar Gorge in Somerset, southwest England ... Cheddar Man, an individual also recovered from Gough’s Cave and dating to 10,564–9,915 cal. bp (IntCal20, 9,100 ± 100 14C bp (OxA-814))" },
+    { "title": "Natural History Museum: Cheddar Man: Mesolithic Britain's blue-eyed boy", "url": "https://www.nhm.ac.uk/discover/cheddar-man-mesolithic-britain-blue-eyed-boy.html", "gives": [-8000], "read": "page", "says": "Ancient DNA from Cheddar Man, a Mesolithic skeleton discovered in 1903 at Gough's Cave in Cheddar Gorge, Somerset ... Cheddar Man lived around 10,000 years ago ... Cheddar Man was a Mesolithic hunter-gatherer (fully modern human) with dark skin and blue eyes. He was about 166 centimetres tall and died in his twenties ... Both the skeleton and facial reconstruction are on display. Cheddar Man skeleton is on loan to the Museum from the Longleat Estate." },
+    { "title": "Natural History Museum: Cheddar Man FAQ", "url": "https://www.nhm.ac.uk/our-science/our-work/origins-evolution-and-futures/human-adaptation-diet-disease/cheddar-man-faq.html", "read": "page", "says": "We found that Cheddar man belonged to the same population as these individuals – usually referred to as western European Mesolithic hunter-gatherers ... The bones of Cheddar Man have been radiocarbon dated twice, and on both occasions the results indicate that he died around 10,000 years ago" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Cheddar Man", "url": "https://en.wikipedia.org/wiki/Cheddar_Man" }
+  ],
+  "checked": "2026-12-24"
+}

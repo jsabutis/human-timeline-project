@@ -1,0 +1,17 @@
+{
+  "year": -499,
+  "label": "Greco-Persian Wars",
+  "tier": "major",
+  "desc": "Greek city states and the Persian Empire fight in the first half of the 5th century BC, beginning with the Ionian Revolt in 499 BC. The Greeks turn back two Persian invasions, winning at Marathon in 490 BC and at Salamis in 480 BC, although the Persians first win at Thermopylae. Victory at Plataea in 479 BC defeats the second invasion.",
+  "sources": [
+    { "title": "The Encyclopedia of Ancient History: Ionian Revolt (2012)", "url": "https://doi.org/10.1002/9781444338386.wbeah04145", "gives": [-499, null], "read": "abstract", "says": "A patchy but persistent revolt against Persian rule in the western provinces, which from autumn 499 to summer 493 bce forced the Great King to mount vigorous efforts to regain control." },
+    { "title": "The Encyclopedia of Ancient History: Persian Wars (2025)", "url": "https://doi.org/10.1002/9781444338386.wbeah55209", "read": "abstract", "says": "The traditional articulation distinguishes between a first war, waged in response to the Ionian Revolt, and a second, much larger invasion." },
+    { "title": "Livius: Marathon (490 BCE)", "url": "https://www.livius.org/articles/battle/marathon-490-bce/", "read": "page", "says": "famous clash between a Persian invasion force and an army of Athenians in 490 BCE." },
+    { "title": "Livius: Salamis (480 BCE)", "url": "https://www.livius.org/articles/battle/salamis-480-bce/", "read": "page", "says": "the Greek allies defeated the Persian navy. ... After the Persian victories at Artemisium and Thermopylae" },
+    { "title": "Livius: Plataea (479 BCE)", "url": "https://www.livius.org/articles/battle/plataea-479-bce/", "read": "page", "says": "decisive battle in the Persian War in which the Greeks overcame the Persian invaders." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Greco-Persian Wars", "url": "https://en.wikipedia.org/wiki/Greco-Persian_Wars" }
+  ],
+  "checked": "2026-12-23"
+}

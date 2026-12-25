@@ -1,0 +1,13 @@
+{
+  "year": -2613,
+  "label": "Meidum Pyramid",
+  "tier": "minor",
+  "desc": "Egypt's first smooth-sided pyramid, begun as a step pyramid and filled out under King Sneferu, who took the throne about 2613 BC. It partly collapsed at some point before 1550 BC, leaving a three stepped core standing in a mound of sand and rubble.",
+  "sources": [
+    { "title": "BBC History: Meidum Pyramid", "url": "https://www.bbc.co.uk/history/ancient/egyptians/pyramid_gallery_04.shtml", "gives": [-2613, null], "read": "page", "says": "King Snefru (the first king of the 4th Dynasty, who came to the throne around 2613 BC) built Egypt's first true, or straight-sided, pyramid. This started as a stepped pyramid ... we know that the pyramid had at least partially collapsed by the time of the New Kingdom (which started around 1550 BC)." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Meidum", "url": "https://en.wikipedia.org/wiki/Meidum" }
+  ],
+  "checked": "2026-12-23"
+}

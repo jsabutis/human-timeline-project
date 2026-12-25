@@ -1,0 +1,15 @@
+{
+  "year": -38000,
+  "when": { "from": -46000, "to": -30000, "kind": "range", "method": "layers", "certainty": "approximate" },
+  "label": "Xiahe 2",
+  "tier": "minor",
+  "desc": "Xiahe 2 is part of a rib found in Baishiya Karst Cave on the northeastern Tibetan Plateau and identified by mass spectrometry as a hominin rib. Analysis of its proteins assigns it to the Denisovan lineage. Its layer dates to approximately 48 to 32 thousand years ago.",
+  "remains": { "kind": "denisovan", "by": "protein", "site": "Baishiya Karst Cave, Tibetan Plateau, China", "at": [102.6, 35.4], "part": "Part of a rib", "dated": "layer" },
+  "sources": [
+    { "title": "Nature: Middle and Late Pleistocene Denisovan subsistence at Baishiya Karst Cave (2024)", "url": "https://doi.org/10.1038/s41586-024-07612-9", "gives": [-46000, -30000], "read": "full", "says": "Using zooarchaeology by mass spectrometry, we identify a new hominin rib specimen that dates to approximately 48-32 thousand years ago (layer 3). Shotgun proteomic analysis taxonomically assigns this specimen to the Denisovan lineage, ... Baishiya Karst Cave ... in Ganjia Basin on the northeastern Tibetan Plateau ... named this hominin specimen Xiahe 2 (field number, BSY-19-B896-1 ... belongs to the distal part of a rib ... were excavated in this cave in 2018 and 2019" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Baishiya Karst Cave", "url": "https://en.wikipedia.org/wiki/Baishiya_Karst_Cave" }
+  ],
+  "checked": "2026-12-24"
+}

@@ -1,0 +1,15 @@
+{
+  "year": -700,
+  "label": "Nubian Pyramids",
+  "tier": "minor",
+  "desc": "The rulers of Kush, in what is now Sudan, adopted the pyramid as a grave marker in the early first millennium BC. They and their families were buried at places such as El-Kurru, Nuri and Meroe until the middle of the 4th century AD. Some 255 pyramids survive, more than twice the number built in Egypt.",
+  "sources": [
+    { "title": "The Encyclopedia of Ancient History: Pyramids, Nubian (2021)", "url": "https://doi.org/10.1002/9781119399919.eahaa00455", "gives": [-1000, 350], "read": "abstract", "says": "the pyramid was adopted by local rulers once the country became independent in the early first millennium bce, spreading the tradition farther south where it flourished until the mid‐fourth century ce in the kingdoms of Napata and then Meroe." },
+    { "title": "UNESCO World Heritage List: Archaeological Sites of the Island of Meroe", "url": "https://whc.unesco.org/en/list/1336", "read": "page", "says": "the heartland of the Kingdom of Kush, a major power from the 8th century B.C. to the 4th century A.D. ... features, among other vestiges, pyramids, temples" },
+    { "title": "National Geographic: These mighty pyramids were built by one of Africa’s earliest civilizations", "url": "https://www.nationalgeographic.com/travel/article/sudan-archaeology-pyramdis-kush-nubia", "read": "page", "says": "Their building boom left behind some 255 pyramids—more than twice the number Egypt constructed next door. ... El-Kurru, a cemetery used by the royal family of the Kingdom of Kush. ... More royal tombs crop up in Nuri, further upstream. Its smaller and steeper 70-plus pyramids are now reduced to 20." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Nubian pyramids", "url": "https://en.wikipedia.org/wiki/Nubian_pyramids" }
+  ],
+  "checked": "2026-12-23"
+}

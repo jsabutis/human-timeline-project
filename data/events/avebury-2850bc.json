@@ -1,0 +1,15 @@
+{
+  "year": -2850,
+  "label": "Avebury",
+  "tier": "minor",
+  "desc": "A great Neolithic henge in Wiltshire, England, built and altered from about 2850 to 2200 BC. It holds the largest stone circle in the world, with two stone avenues leading away to other ceremonial sites. Part of Avebury village now stands inside it.",
+  "sources": [
+    { "title": "English Heritage: History of Avebury Henge and Stone Circles", "url": "https://www.english-heritage.org.uk/visit/places/avebury/history/", "gives": [-2850, -2200], "read": "page", "says": "built and altered over many centuries from about 2850 BC until about 2200 BC ... two avenues of stones were also built, linking the Great Henge with other ceremonial sites" },
+    { "title": "National Trust: Avebury", "url": "https://www.nationaltrust.org.uk/visit/wiltshire/avebury", "read": "page", "says": "The largest stone circle in the world with other monuments within it" },
+    { "title": "English Heritage: Avebury", "url": "https://www.english-heritage.org.uk/visit/places/avebury/", "read": "page", "says": "the henge survives as a huge circular bank and ditch, encircling an area that includes part of Avebury village." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Avebury", "url": "https://en.wikipedia.org/wiki/Avebury" }
+  ],
+  "checked": "2026-12-23"
+}

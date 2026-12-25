@@ -1,0 +1,17 @@
+{
+  "year": -284000,
+  "when": { "from": -333000, "to": -234000, "kind": "range", "method": "spin-resonance", "certainty": "good" },
+  "label": "Homo naledi",
+  "tier": "minor",
+  "desc": "Homo naledi is a species of early human described in 2015 from bones in the Dinaledi Chamber of the Rising Star cave system, South Africa. Fossils were first recognised there in October 2013 and represent at least 15 individuals. A 2017 study dated them to between 236,000 and 335,000 years ago, much younger than their archaic shape had suggested.",
+  "remains": { "kind": "naledi", "by": "form", "site": "Dinaledi Chamber, Rising Star Cave, South Africa", "at": [27.7, -26], "found": 2013, "part": "Bones of at least 15 people", "dated": "direct", "now": "Evolutionary Studies Institute, University of the Witwatersrand, South Africa" },
+  "sources": [
+    { "title": "eLife: The age of Homo naledi and associated sediments in the Rising Star Cave, South Africa (2017)", "url": "https://doi.org/10.7554/elife.24231", "gives": [-333000, -234000], "read": "abstract", "says": "This result has been confirmed independently by dating three H. naledi teeth with combined U-series and electron spin resonance (US-ESR) dating. ... we have constrained the depositional age of Homo naledi to a period between 236 ka and 335 ka. ... indicate a much younger age for the Homo naledi fossils than have previously been hypothesized based on their morphology" },
+    { "title": "eLife: Homo naledi, a new species of the genus Homo from the Dinaledi Chamber, South Africa (2015)", "url": "https://doi.org/10.7554/elife.09560", "read": "full", "says": "Homo naledi is a previously-unknown species of extinct hominin discovered within the Dinaledi Chamber of the Rising Star cave system, Cradle of Humankind, South Africa. ... Representing at least 15 individuals ... Fossil hominins were first recognized in the Dinaledi Chamber in the Rising Star cave system in October 2013. ... the Evolutionary Studies Institute at the University of the Witwatersrand where the material is curated" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Homo naledi", "url": "https://en.wikipedia.org/wiki/Homo_naledi" },
+    { "title": "Wikipedia: Rising Star Cave", "url": "https://en.wikipedia.org/wiki/Rising_Star_Cave" }
+  ],
+  "checked": "2026-12-24"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Yamnaya",
+  "group": "east-europe",
+  "certainty": "good",
+  "desc": "Herders of the steppe north of the Black and Caspian seas, who buried their dead under mounds. Their ancestry later spread far across Europe and Asia.",
+  "choice": "We follow the 2025 Nature study, which dates the first appearance across the steppes to about 3300 BC.",
+  "sources": [
+    { "title": "Nature: The genetic origin of the Indo-Europeans (2025)", "url": "https://doi.org/10.1038/s41586-024-08531-5", "gives": [-3300, null], "read": "full", "says": "The Yamnaya archaeological complex appeared around 3300 BC across the steppes north of the Black and Caspian Seas" },
+    { "title": "Science Advances: Horse genetics, archaeology, and the beginning of riding (2026)", "url": "https://doi.org/10.1126/sciadv.ady7336", "gives": [-3200, -2600], "read": "full", "says": "Yamnaya groups (∼3200–2600 BCE)" },
+    { "title": "Nature: Early contact between late farming and pastoralist societies in southeastern Europe (2023)", "url": "https://doi.org/10.1038/s41586-023-06334-8", "read": "full", "says": "Burial mounds, associated with the Yamnaya cultural complex, appear frequently" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Yamnaya culture", "url": "https://en.wikipedia.org/wiki/Yamnaya_culture" }
+  ],
+  "phases": [
+    { "from": -3300, "to": -2601, "shape": [[28, 46.6], [31, 49], [38, 50.6], [48, 53], [57, 52.6], [58, 49], [53, 46], [47, 45], [40, 45.4], [34, 45.4], [30, 45.4]] }
+  ]
+}

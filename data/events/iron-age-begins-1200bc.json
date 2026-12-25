@@ -1,0 +1,11 @@
+{
+  "year": -1200,
+  "label": "Iron Age Begins",
+  "tier": "minor",
+  "desc": "Iron tools and weapons begin to take the place of bronze. In the Near East and Mediterranean the Iron Age is counted from about 1200 BC, as several Bronze Age states collapsed, while other regions took up iron as late as 600 BC. Iron had already been smelted on a small scale for centuries.",
+  "sources": [
+    { "title": "HISTORY: Iron Age", "url": "https://www.history.com/articles/iron-age", "gives": [-1200, null], "read": "page", "says": "a period in human history that started between 1200 B.C. and 600 B.C., depending on the region ... The Iron Age began around 1200 B.C. in the Mediterranean region and Near East with the collapse of several prominent Bronze Age civilizations" },
+    { "title": "Journal of Archaeological Research: The innovation and adoption of iron in the ancient Near East (2019)", "url": "https://doi.org/10.1007/s10814-019-09129-6", "read": "abstract", "says": "Current evidence supports an Anatolian origin for extractive iron metallurgy on a limited scale sometime in the early 2nd millennium BC." }
+  ],
+  "checked": "2026-12-23"
+}

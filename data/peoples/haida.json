@@ -1,0 +1,17 @@
+{
+  "name": "Haida",
+  "group": "north-america",
+  "certainty": "approximate",
+  "desc": "Seafarers of Haida Gwaii, off British Columbia, known for carved totem poles, cedar boxes and canoes that could hold up to 40 people. People have lived on the islands for at least 12,500 years, and the Haida Nation still calls them home.",
+  "sources": [
+    { "title": "Parks Canada: Gwaii Haanas, culture and history", "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/culture", "read": "page", "says": "It is a place with over 12,500 years of human history." },
+    { "title": "UNESCO World Heritage List: SGang Gwaay", "url": "https://whc.unesco.org/en/list/157", "read": "page", "says": "The site commemorates the living culture of the Haida people" },
+    { "title": "The Canadian Encyclopedia: Haida", "url": "https://www.thecanadianencyclopedia.ca/en/article/haida-native-group", "gives": [-6000, 2026], "read": "page", "says": "Some Haida canoes could hold up to 40 people. ... Archaeological evidence confirms continual habitation on the islands for at least 6,000 to 8,000 years. ... The two main population centres are Old Masset on the north part of Graham Island ... carved on totem poles erected in front of houses and carved or painted on war canoes, cedar boxes" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Haida people", "url": "https://en.wikipedia.org/wiki/Haida_people" }
+  ],
+  "phases": [
+    { "from": -5500, "to": 2026, "sea": true, "shape": [[-133.6, 54.4], [-133, 55.4], [-131.6, 55.2], [-131.2, 53.6], [-130.7, 51.8], [-131.6, 51.8], [-133.4, 53.2]] }
+  ]
+}

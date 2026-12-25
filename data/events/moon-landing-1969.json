@@ -1,0 +1,11 @@
+{
+  "year": 1969,
+  "label": "Moon Landing",
+  "tier": "major",
+  "desc": "On 20 July 1969, Apollo 11 lands Neil Armstrong and Buzz Aldrin on the Moon, the first people to walk there. An estimated 650 million people watch on television.",
+  "sources": [
+    { "title": "NASA: Apollo 11 Mission Overview", "url": "https://www.nasa.gov/history/apollo-11-mission-overview/", "read": "page", "says": "An estimated 650 million people watched Armstrong’s televised image" },
+    { "title": "National Air and Space Museum: Apollo 11, The Moon Landing", "url": "https://airandspace.si.edu/explore/stories/apollo-11-moon-landing", "gives": [1969], "read": "page", "says": "On July 20, 1969, humans walked on the Moon for the first time. ... the Lunar Module Eagle, carrying Neil Armstrong and Buzz Aldrin landed on the Moon." }
+  ],
+  "checked": "2026-12-23"
+}

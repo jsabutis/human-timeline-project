@@ -1,0 +1,16 @@
+{
+  "year": 1853,
+  "label": "Crimean War",
+  "tier": "minor",
+  "desc": "Russia fought an alliance that came to include the Ottoman Empire, Britain and France, in a war that showed off new technology from the telegraph to photography. Florence Nightingale’s work set standards for modern nursing. Russia abolished serfdom in 1861, five years after its defeat.",
+  "sources": [
+    { "title": "National Army Museum: Crimean War", "url": "https://www.nam.ac.uk/explore/crimean-war", "gives": [1854, 1856], "read": "page", "says": "The Crimean War (1854-56) was fought by an alliance of Britain, France, Turkey and Sardinia against Russia. ... Their work in the Crimea set the standards for modern professional nursing." },
+    { "title": "PLOS ONE: Training of volunteer nurses during the Spanish Civil War (1936-1939): A historical study (2021)", "url": "https://doi.org/10.1371/journal.pone.0261787", "gives": [1853, 1856], "read": "full", "says": "Florence Nightingale’s leadership in medical and healthcare provision during the Crimean War (1853–1856) is a good example of this link" },
+    { "title": "Notes and Records: The Crimean War as a technological enterprise (2017)", "url": "https://doi.org/10.1098/rsnr.2016.0007", "read": "abstract", "says": "the Crimean War became a stage for the display of innovative technologies ranging from telegraphy to photography" },
+    { "title": "HISTORY: Russian Revolution", "url": "https://www.history.com/topics/russia/russian-revolution", "read": "page", "says": "In 1861, the Russian Empire finally abolished serfdom" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Crimean War", "url": "https://en.wikipedia.org/wiki/Crimean_War" }
+  ],
+  "checked": "2026-12-23"
+}

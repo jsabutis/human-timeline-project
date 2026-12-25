@@ -1,0 +1,12 @@
+{
+  "year": -98000,
+  "when": { "kind": "about", "method": "luminescence", "certainty": "approximate" },
+  "label": "Blombos Ochre Workshop",
+  "tier": "major",
+  "desc": "Two abalone shells at Blombos Cave, South Africa, held a liquid mixture rich in ochre, made about 100,000 years ago. The toolkit around them included ochre, bone, charcoal, grindstones and hammerstones. Nobody knows what the mixture was for, though decoration and skin protection are possibilities.",
+  "sources": [
+    { "title": "Science: A 100,000-Year-Old Ochre-Processing Workshop at Blombos Cave, South Africa (2011)", "url": "https://doi.org/10.1126/science.1211535", "gives": [-98000], "read": "abstract", "says": "a liquefied ochre-rich mixture was produced and stored in two Haliotis midae (abalone) shells 100,000 years ago. Ochre, bone, charcoal, grindstones, and hammerstones form a composite part of this production toolkit. The application of the mixture is unknown, but possibilities include decoration and skin protection." },
+    { "title": "ScienceDaily: 100,000 year old ochre toolkit and workshop discovered in South Africa (2011)", "url": "https://www.sciencedaily.com/releases/2011/10/111013141807.htm", "gives": [-98000], "read": "page", "says": "An ochre-rich mixture, possibly used for decoration, painting and skin protection 100,000 years ago, and stored in two abalone shells, was discovered at Blombos Cave in Cape Town, South Africa." }
+  ],
+  "checked": "2026-12-23"
+}

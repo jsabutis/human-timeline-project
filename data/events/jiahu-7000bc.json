@@ -1,0 +1,16 @@
+{
+  "year": -7000,
+  "when": { "from": -7000, "to": -5700, "kind": "span", "method": "radiocarbon", "certainty": "good" },
+  "label": "Jiahu",
+  "tier": "minor",
+  "desc": "A Neolithic village in Henan, China, occupied from about 7000 to 5700 BC. Its people grew rice and kept pigs. The flutes they made from crane wing bones are among the oldest playable musical instruments in the world.",
+  "sources": [
+    { "title": "Nature: Oldest playable musical instruments found at Jiahu early Neolithic site in China (1999)", "url": "https://doi.org/10.1038/43865", "gives": [-7000, -5700], "read": "abstract", "says": "Jiahu was occupied from 7000 BC to 5700 BC ... The flutes are made from the ulnae of the red-crowned crane" },
+    { "title": "BBC News: Ancient brew discovered in China (2004)", "url": "https://news.bbc.co.uk/2/hi/asia-pacific/4078947.stm", "read": "page", "says": "Jiahu has already yielded some of the earliest known pottery from China, ancient musical instruments, domesticated rice" },
+    { "title": "Journal of Archaeological Science: Early Neolithic pig domestication at Jiahu, Henan Province, China: clues from molar shape analyses using geometric morphometric approaches (2011)", "url": "https://doi.org/10.1016/j.jas.2010.07.024", "read": "abstract", "says": "Early Neolithic pig domestication at Jiahu, Henan Province, China" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Jiahu", "url": "https://en.wikipedia.org/wiki/Jiahu" }
+  ],
+  "checked": "2026-12-23"
+}

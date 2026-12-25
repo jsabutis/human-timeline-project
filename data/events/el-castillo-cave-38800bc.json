@@ -1,0 +1,12 @@
+{
+  "year": -38800,
+  "when": { "to": -38800, "kind": "minimum", "method": "uranium-series", "certainty": "good" },
+  "label": "El Castillo Cave",
+  "tier": "minor",
+  "desc": "A red disc painted in El Castillo cave in Cantabria, Spain, is at least 40,800 years old, which makes it some of the oldest dated cave art in Europe. The date was published in 2012 and comes from the calcite crust that formed over the paint.",
+  "sources": [
+    { "title": "Science: U-series dating of Paleolithic art in 11 caves in Spain (2012)", "url": "https://doi.org/10.1126/science.1219957", "gives": [-38800], "read": "abstract", "says": "with minimum ages of 40.8 thousand years for a red disk, 37.3 thousand years for a hand stencil" },
+    { "title": "Journal of Archaeological Method and Theory: Dialogues Across Time? Conceptualising the Temporal Relationships of Palimpsests in the Upper Palaeolithic Cave Art of El Castillo (Cantabria, Spain) (2025)", "url": "https://doi.org/10.1007/s10816-025-09717-5", "read": "full", "says": "dates derive from overlying calcite and represent minimum ages for the depictions." }
+  ],
+  "checked": "2026-12-23"
+}

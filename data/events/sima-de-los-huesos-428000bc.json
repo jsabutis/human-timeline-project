@@ -1,0 +1,18 @@
+{
+  "year": -428000,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Sima de los Huesos",
+  "tier": "minor",
+  "desc": "A site in the Sierra de Atapuerca, Spain, where its first human fossil was found in 1976. Systematic excavation began in 1984, and just over 7,000 fossils from at least 29 individuals have been recovered. The layer that held them is dated to around 430,000 years ago. DNA shows that these people were related to Neanderthals rather than to Denisovans.",
+  "remains": { "kind": "neanderthal", "by": "dna", "site": "Sima de los Huesos, Atapuerca, Spain", "at": [-3.5, 42.4], "found": 1976, "part": "Over 7,000 fossils of at least 29 people", "dated": "layer" },
+  "sources": [
+    { "title": "Science: Neandertal roots: Cranial and chronological evidence from Sima de los Huesos (2014)", "url": "https://doi.org/10.1126/science.1253958", "gives": [-428000], "read": "abstract", "says": "Seventeen Middle Pleistocene crania from the Sima de los Huesos site (Atapuerca, Spain) are analyzed, including seven new specimens. ... the hominin-bearing layer could be reassigned to a period around 430,000 years ago." },
+    { "title": "Nature: Nuclear DNA sequences from the Middle Pleistocene Sima de los Huesos hominins (2016)", "url": "https://doi.org/10.1038/nature17405", "read": "abstract", "says": "found in Sima de los Huesos in the Sierra de Atapuerca in Spain, has recently been dated to approximately 430,000 years ago. ... which show that the Sima de los Huesos hominins were related to Neanderthals rather than to Denisovans" },
+    { "title": "The Anatomical Record: How the Sima de los Huesos was won (2024)", "url": "https://doi.org/10.1002/ar.25509", "read": "abstract", "says": "Although the first discovery of a human fossil in the Sima de los Huesos took place in 1976, systematic excavations did not begin there until 1984. ... just over 7000 human fossils have been recovered ... The fossils correspond to a minimum of 29 individuals" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Sima de los Huesos hominins", "url": "https://en.wikipedia.org/wiki/Sima_de_los_Huesos_hominins" },
+    { "title": "Wikipedia: Atapuerca Mountains", "url": "https://en.wikipedia.org/wiki/Atapuerca_Mountains" }
+  ],
+  "checked": "2026-12-24"
+}

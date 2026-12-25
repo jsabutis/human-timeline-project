@@ -1,0 +1,37 @@
+{
+  "name": "human-timeline-project",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npm run events && vite",
+    "build": "npm run events && tsc && vite build",
+    "preview": "vite preview",
+    "events": "node scripts/events.mjs",
+    "sources-check": "node scripts/check-sources.mjs",
+    "bibliography": "node scripts/bibliography.mjs",
+    "papers-check": "node scripts/papers-check.mjs",
+    "map-data": "node scripts/build-map-data.mjs",
+    "map-layers": "node scripts/build-map-layers.mjs",
+    "map-check": "node scripts/check-map-data.mjs",
+    "moments-check": "node scripts/check-moments.mjs",
+    "page-check": "node scripts/check-map-page.mjs",
+    "share-image": "node scripts/share-image.mjs",
+    "research-check": "node scripts/check-research.mjs",
+    "gaps": "node scripts/gaps.mjs",
+    "release-check": "node scripts/check-release.mjs",
+    "rank-report": "node scripts/rank-report.mjs",
+    "test": "node --test scripts/source-rank.test.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "d3-geo": "^3.1.2",
+    "mapshaper": "^0.8.26",
+    "playwright": "^1.65.2",
+    "typescript": "~5.9.3",
+    "vite": "^8.0.1"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1"
+  }
+}

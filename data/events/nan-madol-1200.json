@@ -1,0 +1,15 @@
+{
+  "year": 1200,
+  "label": "Nan Madol",
+  "tier": "minor",
+  "desc": "More than 100 artificial islets off Pohnpei in Micronesia, built with walls of basalt and coral boulders, served as the ceremonial centre of the Saudeleur dynasty. Coral dating from a central tomb puts the start of monument building at 1180 to 1200 AD, though a 2024 study finds construction phases from the 10th to the 15th century.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Nan Madol", "url": "https://whc.unesco.org/en/list/1503", "gives": [1200, 1500], "read": "page", "says": "Nan Madol is a series of more than 100 islets off the south-east coast of Pohnpei that were constructed with walls of basalt and coral boulders. ... built between 1200 and 1500 CE. These ruins represent the ceremonial centre of the Saudeleur dynasty" },
+    { "title": "Quaternary Research: Earliest direct evidence of monument building at the archaeological site of Nan Madol (Pohnpei, Micronesia) identified using 230Th/U coral dating and geochemical sourcing of megalithic architectural stone (2016)", "url": "https://doi.org/10.1016/j.yqres.2016.08.002", "gives": [1180, 1200], "read": "full", "says": "to identify the beginning of monument building at Nan Madol in AD 1180" },
+    { "title": "PNAS Nexus: Links between climatic histories and the rise and fall of a Pacific chiefdom (2024)", "url": "https://doi.org/10.1093/pnasnexus/pgae399", "gives": [900, 1500], "read": "full", "says": "2 major construction phases spanning from the 10th to the 15th century CE can be discerned. The results show that the first phase of the site's construction, spanning the 10th-12th century, marked the dynasty's rise." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Ancient Apocalypse", "url": "https://en.wikipedia.org/wiki/Ancient_Apocalypse" }
+  ],
+  "checked": "2026-12-23"
+}

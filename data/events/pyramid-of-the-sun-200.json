@@ -1,0 +1,37 @@
+{
+  "year": 200,
+  "label": "Pyramid of the Sun",
+  "tier": "minor",
+  "desc": "The largest building at Teotihuacan was raised about 200 AD, and stands 66 metres high on a base of about 220 by 230 metres. It faces west, within a holy city about 50 kilometres north east of Mexico City.",
+  "sources": [
+    {
+      "title": "Latin American Antiquity: Inside the Sun Pyramid at Teotihuacan, Mexico: 2008 to 2011 Excavations and Preliminary Results (2013)",
+      "url": "https://doi.org/10.7183/1045-6635.24.4.403",
+      "gives": [
+        170,
+        310
+      ],
+      "read": "abstract",
+      "says": "the results of new ceramic and radiocarbon dates that transform our understanding about the construction of the ceremonial center, where the Sun Pyramid and the subterranean tunnel are dated to a later phase than previously thought, from A.D. 170—310 and A.D. 140—240, respectively."
+    },
+    {
+      "title": "UNESCO World Heritage List: Pre-Hispanic City of Teotihuacan",
+      "url": "https://whc.unesco.org/en/list/414",
+      "says": "situated some 50 km north-east of Mexico City. Built between the 1st and 7th centuries A.D., it is characterized by the vast size of its monuments, in particular, the Temple of Quetzalcoatl and the Pyramids of the Sun and the Moon",
+      "read": "page"
+    },
+    {
+      "title": "HISTORY: Teotihuacan",
+      "url": "https://www.history.com/topics/ancient-americas/teotihuacan",
+      "read": "page",
+      "says": "stands the largest structure in Teotihuacan, the Pyramid of the Sun. Facing west, the pyramid stands at 216 feet (66 meters) with a base measuring approximately 720 by 760 feet (220 by 230 meters)."
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Pyramid of the Sun",
+      "url": "https://en.wikipedia.org/wiki/Pyramid_of_the_Sun"
+    }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,14 @@
+{
+  "year": -2680,
+  "label": "Step Pyramid of Saqqara",
+  "tier": "major",
+  "desc": "Built at Saqqara about 2680 BC for King Djoser, this was the first pyramid made for a pharaoh's grave and the first Egyptian monument built wholly of dressed stone. Its architect was Djoser's vizier Imhotep, who was later worshipped as a god.",
+  "sources": [
+    { "title": "PLOS ONE: On the possible use of hydraulic force to assist with building the step pyramid of Saqqara (2024)", "url": "https://doi.org/10.1371/journal.pone.0306690", "gives": [-2680], "read": "full", "says": "The funerary complex of King Djoser, built at Saqqara in Egypt around 2680 B.C., is considered a significant milestone in monumental architecture. It is the first to disclose two crucial innovations: a pyramid shape for the pharaoh’s grave and the exclusive use of fully dressed stones for masonry. ... its architect, Vizier, and Great Priest of Ra, Imhotep, was deified by the New Kingdom." },
+    { "title": "Science: Radiocarbon-Based Chronology for Dynastic Egypt (2010)", "url": "https://doi.org/10.1126/science.1189395", "gives": [-2691, -2625], "read": "abstract", "says": "the reign of Djoser in the Old Kingdom started between 2691 and 2625 B.C.E." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Pyramid of Djoser", "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser" }
+  ],
+  "checked": "2026-12-23"
+}

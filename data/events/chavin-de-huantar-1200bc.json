@@ -1,0 +1,14 @@
+{
+  "year": -1200,
+  "label": "Chavín de Huántar",
+  "tier": "minor",
+  "desc": "A ceremonial centre in a high valley of the Peruvian Andes, in use from about 1200 to 400 BC, and one of the earliest and best known sites before Columbus. Its terraces and squares are ringed by buildings of dressed stone, and it gave its name to a culture that lasted from about 1500 to 300 BC. A 2025 study found evidence that psychoactive plants were used in rituals there.",
+  "sources": [
+    { "title": "PNAS: Pre-Hispanic ritual use of psychoactive plants at Chavín de Huántar, Peru (2025)", "url": "https://doi.org/10.1073/pnas.2425125122", "gives": [-1200, -400], "read": "abstract", "says": "At the Middle-Late Formative Period (ca. 1200-400 BCE) monumental center of Chavín de Huántar" },
+    { "title": "UNESCO World Heritage List: Chavin Archaeological Site", "url": "https://whc.unesco.org/en/list/330", "gives": [-1500, -300], "read": "page", "says": "The archaeological site of Chavin gave its name to the culture that developed between 1500 and 300 B.C. in this high valley of the Peruvian Andes. This former place of worship is one of the earliest and best-known pre-Columbian sites. ... the complex of terraces and squares, surrounded by structures of dressed stone" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Chavín de Huántar", "url": "https://en.wikipedia.org/wiki/Chav%C3%ADn_de_Huantar" }
+  ],
+  "checked": "2026-12-23"
+}

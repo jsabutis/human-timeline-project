@@ -1,0 +1,15 @@
+{
+  "year": 1917,
+  "label": "Russian Revolution",
+  "tier": "major",
+  "desc": "The Bolsheviks seize power in 1917, in what is called the October Revolution after the old Russian calendar, and set up the world's first communist state. The Soviet Union, formed in 1922, becomes one of the most powerful nations on Earth and lasts until 1991.",
+  "sources": [
+    { "title": "HISTORY: Russian Revolution", "url": "https://www.history.com/topics/russia/russian-revolution", "gives": [1917], "read": "page", "says": "On November 6 and 7, 1917 (or October 24 and 25 on the Julian calendar" },
+    { "title": "HISTORY: History of the Soviet Union", "url": "https://www.history.com/topics/russia/history-of-the-soviet-union", "read": "page", "says": "The world’s first Marxist-Communist state became one of the biggest and most powerful nations in the world, occupying nearly one-sixth of Earth’s land surface, before its fall and ultimate dissolution in 1991. ... A 1922 treaty between Russia, Ukraine, Belarus and Transcaucasia" },
+    { "title": "Cambridge University Press: The Bolsheviks take power, by Rex A. Wade (2017)", "url": "https://doi.org/10.1017/9781316417898.011", "gives": [1917], "read": "abstract", "says": "The Bolsheviks take power Rex A. Wade, George Mason University, Virginia Book: The Russian Revolution, 1917" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Soviet Union", "url": "https://en.wikipedia.org/wiki/Soviet_Union" }
+  ],
+  "checked": "2026-12-23"
+}

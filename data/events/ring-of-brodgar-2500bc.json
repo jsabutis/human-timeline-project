@@ -1,0 +1,14 @@
+{
+  "year": -2500,
+  "label": "Ring of Brodgar",
+  "tier": "minor",
+  "desc": "A henge and stone circle on Mainland Orkney, 104 metres across, that first held 60 stones. It has no scientific date, and the best estimate for the ring is 2600 to 2400 BC. It is part of the same World Heritage Site as Maeshowe and the Stones of Stenness.",
+  "sources": [
+    { "title": "Historic Environment Scotland: Ring of Brodgar, history and stories", "url": "https://www.historicenvironment.scot/visit-a-place/places/ring-of-brodgar-stone-circle-and-henge/history/", "gives": [-2600, -2400], "read": "page", "says": "our best guess is that the main ring was constructed sometime between 2600 and 2400 BC. ... Of the original 60 stones, 36 survive. They range between 2.1m to 4.7m tall. The stone circle has a diameter of 104m" },
+    { "title": "Historic Environment Scotland: Ring of Brodgar", "url": "https://www.historicenvironment.scot/visit-a-place/places/ring-of-brodgar-stone-circle-and-henge/", "read": "page", "says": "The Ring of Brodgar is part of the Heart of Neolithic Orkney World Heritage Site, which also includes Skara Brae, Maeshowe and the Stones of Stenness." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Ring of Brodgar", "url": "https://en.wikipedia.org/wiki/Ring_of_Brodgar" }
+  ],
+  "checked": "2026-12-23"
+}

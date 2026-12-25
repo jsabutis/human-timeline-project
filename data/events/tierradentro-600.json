@@ -1,0 +1,14 @@
+{
+  "year": 600,
+  "label": "Tierradentro",
+  "tier": "minor",
+  "desc": "Underground tombs in the Colombian Andes, dating from the 6th to the 10th century, with some burial chambers up to 12 metres wide. Many are painted with geometric, animal and human designs in red and black on white, and their decoration reproduces the homes of the period.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: National Archeological Park of Tierradentro", "url": "https://whc.unesco.org/en/list/743", "gives": [500, 1000], "read": "page", "says": "hypogea dating from the 6th to the 10th century. These huge underground tombs (some burial chambers are up to 12 m wide) are decorated with motifs that reproduce the internal decor of homes of the period." },
+    { "title": "UNESCO World Heritage: Advisory Body Evaluation, Tierradentro", "url": "https://whc.unesco.org/archive/advisory_body_evaluation/743.pdf", "read": "page", "says": "often decorated with geometrie, zoomorphic, and anthropomorphic linear designs, painted in red and black mineral pigments on a white background." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Tierradentro", "url": "https://en.wikipedia.org/wiki/Tierradentro" }
+  ],
+  "checked": "2026-12-23"
+}

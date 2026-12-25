@@ -1,0 +1,12 @@
+{
+  "year": 1861,
+  "label": "American Civil War",
+  "tier": "major",
+  "desc": "Fought over slavery and the Union, it cost about 698,000 lives by a 2024 census study, with other estimates from about 620,000 to 750,000. That is more than any other American war. It ended with the abolition of slavery in 1865.",
+  "sources": [
+    { "title": "PNAS: New estimates of US Civil War mortality from full-census records, by Barceló and others (2024)", "url": "https://doi.org/10.1073/pnas.2414919121", "gives": [1861, 1865], "read": "full", "says": "Our national estimate is 698,000 Civil War deaths. This is substantially higher than the conventional historical estimate of 618,000 but lower than the most recent estimate of around 750,000 deaths based on a 1% census sample. ... The Civil War (1861–1865) was the deadliest conflict in American history." },
+    { "title": "American Battlefield Trust: A Brief Overview of the American Civil War", "url": "https://www.battlefields.org/learn/articles/brief-overview-american-civil-war", "gives": [1861, 1865], "read": "page", "says": "the Civil War of 1861-1865 determined what kind of nation it would be. ... Northern victory in the war preserved the United States as one nation and ended the institution of slavery that had divided the country from its beginning. But these achievements came at the cost of 625,000 lives ... nearly as many American soldiers as died in all the other wars in which this country has fought combined." },
+    { "title": "US National Archives: 13th Amendment, Abolition of Slavery", "url": "https://www.archives.gov/milestone-documents/13th-amendment", "read": "page", "says": "Passed by Congress on January 31, 1865, and ratified on December 6, 1865, the 13th Amendment abolished slavery in the United States." }
+  ],
+  "checked": "2026-12-23"
+}

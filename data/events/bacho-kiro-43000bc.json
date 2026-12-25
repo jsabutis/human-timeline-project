@@ -1,0 +1,17 @@
+{
+  "year": -43000,
+  "when": { "from": -43980, "to": -40630, "kind": "range", "method": "radiocarbon", "certainty": "good" },
+  "label": "Bacho Kiro Cave",
+  "tier": "minor",
+  "desc": "Bacho Kiro Cave in Bulgaria holds the remains of early modern humans, a molar and four bone fragments, directly radiocarbon dated to between 45,930 and 42,580 calibrated years before the present. Genome data from three of these people show that each had a Neanderthal ancestor only a few generations back in their family history. They were found with an Initial Upper Palaeolithic artefact assemblage, in excavations that began in 2015.",
+  "remains": { "kind": "sapiens", "by": "dna", "site": "Bacho Kiro Cave, Bulgaria", "at": [25.4, 42.9], "found": 2015, "part": "A molar and four bone fragments", "dated": "direct", "with": "An Initial Upper Palaeolithic artefact assemblage" },
+  "sources": [
+    { "title": "Nature: Initial Upper Palaeolithic humans in Europe had recent Neanderthal ancestry (2021)", "url": "https://doi.org/10.1038/s41586-021-03335-3", "gives": [-43980, -40630], "read": "full", "says": "were found in association with an Initial Upper Palaeolithic artefact assemblage ... we find that all three individuals had Neanderthal ancestors a few generations back in their family history ... Five human specimens were recovered from Bacho Kiro Cave in recent excavations. They consist of a lower molar ... and four bone fragments ... They have been directly radiocarbon-dated to between 45,930 and 42,580 calibrated years before present (cal. BP)" },
+    { "title": "Nature: Initial Upper Palaeolithic Homo sapiens from Bacho Kiro Cave, Bulgaria (2020)", "url": "https://doi.org/10.1038/s41586-020-2259-z", "read": "abstract", "says": "Morphological analysis of a tooth and mitochondrial DNA from several hominin bone fragments, identified through proteomic screening, assign these finds to H. sapiens" },
+    { "title": "Nature Ecology & Evolution: A 14C chronology for the Middle to Upper Palaeolithic transition at Bacho Kiro Cave, Bulgaria (2020), accepted manuscript", "url": "https://cris.unibo.it/bitstream/11585/770560/7/post-print.pdf", "read": "full", "says": "In 2015, the National Archaeological Institute with Museum (NAIM-BAS, Sofia) and the Department of ... Bones were selected for radiocarbon dating from finds excavated during the 2015-2017 field seasons" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Bacho Kiro Cave", "url": "https://en.wikipedia.org/wiki/Bacho_Kiro_Cave" }
+  ],
+  "checked": "2026-12-24"
+}

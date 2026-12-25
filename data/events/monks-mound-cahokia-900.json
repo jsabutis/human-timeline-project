@@ -1,0 +1,33 @@
+{
+  "year": 900,
+  "when": {
+    "kind": "about",
+    "method": "unstated",
+    "certainty": "approximate"
+  },
+  "label": "Monks Mound, Cahokia",
+  "tier": "minor",
+  "desc": "The central earthwork of Cahokia, a Mississippian city near present-day St. Louis, and the largest prehistoric earthwork in the Americas. It covers over 5 hectares and stands 30 metres high.",
+  "estimate": true,
+  "sources": [
+    {
+      "title": "Journal of Field Archaeology: Building Monks Mound, Cahokia, Illinois, a.d. 800 to 1400 (2012)",
+      "url": "https://doi.org/10.1179/0093469012z.00000000027",
+      "read": "abstract",
+      "says": "Cahokia (a.d. 800–1400) ... Monks Mound occupies the center of Cahokia and provides both a modern and ancient focal point for the site."
+    },
+    {
+      "title": "UNESCO World Heritage List: Cahokia Mounds State Historic Site",
+      "url": "https://whc.unesco.org/en/list/198",
+      "says": "Primary features at the site include Monks Mound, the largest prehistoric earthwork in the Americas, covering over 5 ha and standing 30 m high.",
+      "read": "page"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Monks Mound",
+      "url": "https://en.wikipedia.org/wiki/Monks_Mound"
+    }
+  ],
+  "checked": "2026-12-23"
+}

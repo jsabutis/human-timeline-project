@@ -1,0 +1,14 @@
+{
+  "year": 2022,
+  "label": "Russia Invades Ukraine",
+  "tier": "major",
+  "desc": "Russia launches a full-scale invasion of Ukraine on 24 February 2022, starting the largest ground war in Europe since the Second World War. It sets off a global energy crisis that also worsens a food crisis.",
+  "sources": [
+    { "title": "International Energy Agency: 2022 Energy Crisis", "url": "https://www.iea.org/topics/global-energy-crisis", "gives": [2022], "read": "page", "says": "the situation escalated dramatically into a full-blown global energy crisis following Russia’s invasion of Ukraine in February 2022. ... How the energy crisis is exacerbating the food crisis" },
+    { "title": "HISTORY: Russia invades Ukraine", "url": "https://www.history.com/this-day-in-history/february-24/russia-invades-ukraine", "gives": [2022], "read": "page", "says": "President Vladimir Putin of Russia launches a full-scale invasion of Ukraine ... evolved into the largest ground war in Europe since World War II. Early on the morning of February 24, 2022," }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Russo-Ukrainian war (2022 to present)", "url": "https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,16 @@
+{
+  "year": -3900,
+  "when": { "from": -3900, "to": -1400, "kind": "span", "method": "unstated", "certainty": "good" },
+  "label": "Valdivia Culture",
+  "tier": "minor",
+  "desc": "A village culture on the coast of Ecuador from about 3900 to 1400 BC, whose people grew and ate maize. Their pottery was long held to be the earliest in South America. Cacao found at their sites points to early contact with the Peruvian Amazon.",
+  "sources": [
+    { "title": "Scientific Reports: A revisited history of cacao domestication in pre-Columbian times revealed by archaeogenomic approaches (2024)", "url": "https://doi.org/10.1038/s41598-024-53010-6", "gives": [-3900, -1400], "read": "full", "says": "Valdivia 3900–1400 BC ... In samples from the Valdivia culture sites, dating to Phase III (2950-2600 BC), the presence of T. cacao genotypes originating from the Peruvian Marañon and Nanay groups suggests that people in this region had early long-standing contacts with the Peruvian Amazon." },
+    { "title": "Radiocarbon: Insights into the Earliest Formative Period of Coastal Ecuador: New Evidence and Radiocarbon Dates from the Real Alto Site (2016)", "url": "https://doi.org/10.1017/rdc.2015.23", "read": "abstract", "says": "Since the late 1950s, the earliest pottery has been attributed to the materials of the Early Formative Valdivia culture (5600–3500 BP), coastal Ecuador." },
+    { "title": "Proceedings of the National Academy of Sciences: Directly dated starch residues document early formative maize (Zea mays L.) in tropical Ecuador (2008)", "url": "https://doi.org/10.1073/pnas.0800894105", "read": "abstract", "says": "from an archaeological site in southwestern Ecuador constituting a small Early Formative village. ... maize was present, cultivated, and consumed here in domestic contexts by at least 5300" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Valdivia culture", "url": "https://en.wikipedia.org/wiki/Valdivia_culture" }
+  ],
+  "checked": "2026-12-23"
+}

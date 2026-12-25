@@ -1,0 +1,17 @@
+{
+  "name": "Poverty Point",
+  "group": "north-america",
+  "certainty": "good",
+  "desc": "Hunters, fishers and gatherers who built great earth ridges and mounds in Louisiana. Some of the stone they worked came from nearly 700 miles away.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Monumental Earthworks of Poverty Point", "url": "https://whc.unesco.org/en/list/1435", "gives": [-1750, -1150], "read": "page", "says": "It was created and used for residential and ceremonial purposes by a society of hunter fisher-gatherers between 3700 and 3100 BP." },
+    { "title": "Geoarchaeology: Building Mound A at Poverty Point, Louisiana: Monumental Public Architecture, Ritual Practice, and Implications for Hunter-Gatherer Complexity (2012)", "url": "https://doi.org/10.1002/gea.21430", "read": "abstract", "says": "The massive size and rapid construction of Mound A at Poverty Point (ca. 3261 cal. yr B.P.) in northeast Louisiana" },
+    { "title": "64 Parishes: Poverty Point", "url": "https://64parishes.org/entry/poverty-point", "read": "page", "says": "were apparently brought in from sources nearly 700 miles away" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Poverty Point", "url": "https://en.wikipedia.org/wiki/Poverty_Point" }
+  ],
+  "phases": [
+    { "from": -1700, "to": -1150, "shape": [[-92.3, 33.8], [-90.6, 34.2], [-89.6, 32.4], [-89.3, 29.9], [-91.8, 29.4], [-93, 31.2]] }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Kintampo",
+  "group": "west-africa",
+  "certainty": "approximate",
+  "desc": "People of Ghana who lived as both foragers and farmers, growing cowpea, pearl millet and oil palm. They may have been driven south from the Sahel as it grew drier.",
+  "sources": [
+    { "title": "Antiquity: Early domesticated cowpea (Vigna unguiculata) from Central Ghana (2007)", "url": "https://doi.org/10.1017/s0003598x00095661", "gives": [-2000, -1000], "read": "abstract", "says": "the subsistence strategies of the Kintampo people of the second millennium BCE. Perhaps driven southwards from the Sahel by aridification, the Kintampo operated as both foragers and farmers, cultivating selected plants of the West African tropics, notably cowpea, pearl millet and oil palm." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Kintampo Complex", "url": "https://en.wikipedia.org/wiki/Kintampo_Complex" }
+  ],
+  "phases": [
+    { "from": -2000, "to": -1400, "shape": [[-3.4, 9.6], [-0.4, 10.7], [0.9, 8.6], [0.4, 6.2], [-1.8, 6], [-3.4, 7.4]] }
+  ]
+}

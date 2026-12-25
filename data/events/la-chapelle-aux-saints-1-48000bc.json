@@ -1,0 +1,17 @@
+{
+  "year": -48000,
+  "when": { "from": -58000, "to": -42000, "kind": "range", "method": "spin-resonance", "certainty": "approximate" },
+  "label": "La Chapelle-aux-Saints 1",
+  "tier": "minor",
+  "desc": "A partial skeleton of an old male Neanderthal was discovered in 1908 in a pit in the Bouffia Bonneval cave near La Chapelle-aux-Saints in south-western France. A later field study found evidence that supports an intentional burial, although the question remains debated. The old picture of Neanderthals as not fully upright was based on this skeleton, and later work showed that view was mistaken.",
+  "remains": { "kind": "neanderthal", "by": "form", "site": "Bouffia Bonneval cave, La Chapelle-aux-Saints, France", "found": 1908, "part": "A partial skeleton of an old man" },
+  "sources": [
+    { "title": "Scientific Reports: Possible vertebral brucellosis infection in a Neanderthal (2021)", "url": "https://doi.org/10.1038/s41598-021-99289-7", "gives": [-58000, -42000], "read": "full", "says": "The La Chapelle-aux-Saints 1 burial of an old male Neanderthal was discovered in 1908 in a pit in the Bouffia Bonneval cave near the village of La Chapelle-aux-Saints in south-western France ... Electron spin resonance (ESR) dating suggested a geological age of 47 ka ± 3 ka BP (early U-uptake model) or 56 ka ± 4 ka BP (linear U-uptake model)" },
+    { "title": "PNAS: Evidence supporting an intentional Neandertal burial at La Chapelle-aux-Saints (2013)", "url": "https://doi.org/10.1073/pnas.1316780110", "read": "abstract", "says": "However, the intentionality of the burial remains an issue of some debate. ... These multiple lines of evidence support the hypothesis of an intentional burial." },
+    { "title": "American Journal of Physical Anthropology: Pathology and the posture of the La Chapelle-aux-Saints Neandertal (1985)", "url": "https://doi.org/10.1002/ajpa.1330670105", "read": "abstract", "says": "The depiction of the Neandertals as incompletely erect was based primarily on Boule's (1911, 1912a, 1913) analysis of the La Chapelle-aux-Saints 1 partial skeleton. ... were responsible for his mistaken view of Neandertal posture." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: La Chapelle-aux-Saints", "url": "https://en.wikipedia.org/wiki/La_Chapelle-aux-Saints" }
+  ],
+  "checked": "2026-12-24"
+}

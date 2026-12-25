@@ -1,0 +1,14 @@
+{
+  "year": 80,
+  "label": "Colosseum",
+  "tier": "minor",
+  "desc": "The Flavian Amphitheatre in Rome, opened in 80 AD under Titus with 100 days of games, seated more than 50,000 people. It was used for gladiator fights and animal hunts, and possibly for mock sea battles. It is the largest amphitheatre in the world.",
+  "sources": [
+    { "title": "Parco archeologico del Colosseo: The Colosseum", "url": "https://colosseo.it/en/area/the-colosseum/", "gives": [1, 100], "read": "page", "says": "It was built in the 1st century CE at the behest of the emperors of the Flavian dynasty. Until the end of the ancient period, it was used to present spectacles of great popular appeal, such as animal hunts and gladiatorial games. ... It is the largest amphitheatre in the world" },
+    { "title": "HISTORY: Colosseum", "url": "https://www.history.com/topics/ancient-rome/colosseum", "gives": [80], "read": "page", "says": "In A.D. 80, Vespasian’s son Titus opened the Colosseum—officially known as the Flavian Amphitheater—with 100 days of games ... the Colosseum had seating for more than 50,000 spectators ... possibly even larger combats such as mock naval engagements" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Colosseum", "url": "https://en.wikipedia.org/wiki/Colosseum" }
+  ],
+  "checked": "2026-12-23"
+}

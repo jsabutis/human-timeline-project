@@ -1,0 +1,18 @@
+{
+  "name": "Kingdom of Benin",
+  "group": "west-africa",
+  "certainty": "approximate",
+  "desc": "The Edo kingdom of southern Nigeria, famous for its brass Benin Bronzes. Much of the brass came from German made rings traded by Europeans, and British forces took Benin City in 1897.",
+  "sources": [
+    { "title": "The Journal of African History: Archaeology in Benin (1972)", "url": "https://doi.org/10.1017/s0021853700000244", "gives": [1200, null], "read": "abstract", "says": "The sequence suggested by the evidence extends from about the thirteenth century A.D. to the present time" },
+    { "title": "The Journal of African History: The fall of benin: A Reassessment (1970)", "url": "https://doi.org/10.1017/s0021853700010215", "gives": [null, 1897], "read": "abstract", "says": "This situation precipitated the events which culminated in the capture of Benin City by British forces in February 1897." },
+    { "title": "History in Africa: The Origins of the Benin Kingship in the Works of Jacob Egharevba (1995)", "url": "https://doi.org/10.2307/3171912", "read": "abstract", "says": "These Ogiso rulers are assumed to have been replaced between the eleventh and thirteenth centuries by kings of the later Oba dynasty" },
+    { "title": "PLOS ONE: German brass for Benin Bronzes: Geochemical analysis insights into the early Atlantic trade (2023)", "url": "https://doi.org/10.1371/journal.pone.0283415", "read": "full", "says": "identifies Germany as the principal source of the manillas used in the West African trade between the 15th and 18th centuries" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Kingdom of Benin", "url": "https://en.wikipedia.org/wiki/Kingdom_of_Benin" }
+  ],
+  "phases": [
+    { "from": 1200, "to": 1897, "shape": [[4.4, 7], [5.8, 7.4], [6.6, 6.8], [6.4, 5.8], [5.4, 5.4], [4.6, 6.2]] }
+  ]
+}

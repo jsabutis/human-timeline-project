@@ -1,0 +1,15 @@
+{
+  "year": 1453,
+  "label": "Fall of Constantinople",
+  "tier": "major",
+  "desc": "Ottoman forces under Mehmed II took the city on 29 May 1453 after a 53 day siege, ending the Byzantine Empire, the eastern survivor of Rome. Many Byzantine scholars fled to Italy, adding to a Renaissance that was already under way.",
+  "sources": [
+    { "title": "HISTORY: Byzantine Empire", "url": "https://www.history.com/topics/middle-ages/byzantine-empire", "gives": [1453], "read": "page", "says": "On May 29, 1453, after an Ottoman army stormed Constantinople, Mehmed triumphantly entered the Hagia Sophia ... as scholars of the Renaissance sought help from Byzantine scholars in translating Greek pagan and Christian writings. (This process would continue after 1453," },
+    { "title": "Edward Gibbon: The History of the Decline and Fall of the Roman Empire, volume 6", "url": "https://www.gutenberg.org/cache/epub/895/pg895.txt", "read": "page", "says": "It was thus, after a siege of fifty-three days, that Constantinople, which had defied the power of Chosroes, the Chagan, and the caliphs, was irretrievably subdued by the arms of Mahomet the Second." },
+    { "title": "Oxford University Press: 1453, by Anthony Kaldellis (2026)", "url": "https://doi.org/10.1093/oso/9780197827505.001.0001", "gives": [1453], "read": "abstract", "says": "the siege of Constantinople in 1453, an event that marked the end of the Roman empire." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Fall of Constantinople", "url": "https://en.wikipedia.org/wiki/Fall_of_Constantinople" }
+  ],
+  "checked": "2026-12-23"
+}

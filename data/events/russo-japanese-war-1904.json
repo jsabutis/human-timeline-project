@@ -1,0 +1,14 @@
+{
+  "year": 1904,
+  "label": "Russo-Japanese War",
+  "tier": "minor",
+  "desc": "Japan defeats Russia in a war fought on land and sea, and the peace is made at Portsmouth in 1905. The result changes the balance of power in Asia and helps to set the stage for the First World War.",
+  "sources": [
+    { "title": "Office of the Historian: The Treaty of Portsmouth and the Russo-Japanese War", "url": "https://history.state.gov/milestones/1899-1913/portsmouth-treaty", "gives": [1904, 1905], "read": "page", "says": "The Treaty of Portsmouth and the Russo-Japanese War, 1904–1905 ... In 1904, the Japanese attacked the Russian fleet at Port Arthur before the formal declaration of war was received in Moscow" },
+    { "title": "HISTORY: Russo-Japanese War", "url": "https://www.history.com/topics/asian-history/russo-japanese-war", "read": "page", "says": "The brutal conflict in the western Pacific, which was resolved with the Treaty of Portsmouth, changed the balance of power in Asia and helped to set the stage for World War I." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Russo-Japanese War", "url": "https://en.wikipedia.org/wiki/Russo-Japanese_War" }
+  ],
+  "checked": "2026-12-23"
+}

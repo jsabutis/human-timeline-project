@@ -1,0 +1,13 @@
+{
+  "year": 634,
+  "label": "Arab Conquests Begin",
+  "tier": "major",
+  "desc": "After the death of Muhammad in 632, Arab Muslim armies set out in 634 to conquer much of the Persian and Byzantine world. By the early 8th century their conquests reach from Spain and Portugal in the west to the Indus valley in the east.",
+  "sources": [
+    { "title": "OpenStax World History: The Arab-Islamic Conquests", "url": "https://openstax.org/books/world-history-volume-1/pages/11-2-the-arab-islamic-conquests-and-the-first-islamic-states", "gives": [634, null], "read": "page", "says": "When Muhammad died in 632 CE ... starting in 634 and continuing into the early eighth century, they found enormous success conquering much of the territory around the Mediterranean basin and central Asia, going as far west as Spain and Portugal and all the way to the Indus River valley in the east." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Early Muslim conquests", "url": "https://en.wikipedia.org/wiki/Early_Muslim_conquests" }
+  ],
+  "checked": "2026-12-23"
+}

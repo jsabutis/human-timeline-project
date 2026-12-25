@@ -1,0 +1,17 @@
+{
+  "name": "Dʿmt",
+  "group": "south-africa",
+  "certainty": "approximate",
+  "desc": "An early kingdom of northern Ethiopia and Eritrea, before the rise of Aksum. In the same age, Sabaeans from Yemen were building a trade network across the Horn of Africa.",
+  "estimate": true,
+  "sources": [
+    { "title": "Journal of Field Archaeology: The Pre-Aksumite and Aksumite Settlement of NE Tigrai, Ethiopia (2008)", "url": "https://doi.org/10.1179/009346908791071268", "read": "abstract", "says": "the settlement history of the Pre-Aksumite and Aksumite kingdoms (800 B.C.–A.D. 700) of northern Ethiopia. ... Cultural links to Eritrea" },
+    { "title": "Arabian Archaeology and Epigraphy: Sabaeans on the Somali coast (2021)", "url": "https://doi.org/10.1111/aae.12202", "read": "abstract", "says": "Sabaeans presumably from Maʾrib in Yemen ... more broadly on Sabaean endeavours to establish an ambitious trade network in the first half of the first millennium BCE" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Dʿmt", "url": "https://en.wikipedia.org/wiki/D%CA%BFmt" }
+  ],
+  "phases": [
+    { "from": -800, "to": -400, "shape": [[38, 14.9], [38.9, 15.6], [39.8, 14.8], [39.8, 13.6], [38.6, 13.6]] }
+  ]
+}

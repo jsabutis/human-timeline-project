@@ -1,0 +1,15 @@
+{
+  "year": 50,
+  "label": "Funan Kingdom",
+  "tier": "minor",
+  "desc": "A kingdom in the Mekong Delta, known as Funan in ancient Chinese texts and linked with the Oc Eo culture of the 1st to 8th centuries. Its port city of Oc Eo stood on a network of canals and traded by sea with distant regions. It is one of the best documented early states in Southeast Asia.",
+  "sources": [
+    { "title": "Ancient Civilizations and Cultural Resources: Archaeology of the Oc Eo Culture (Southern Vietnam): Exploration, Research, and Achievements (2023)", "url": "https://doi.org/10.24517/0002000348", "read": "abstract", "says": "an ancient civilization that once existed in the Mekong Delta region during the early Common Era, also referred to as Funan in ancient Chinese texts." },
+    { "title": "The Russian Journal of Vietnamese Studies: Memory of Oc Eo ancient city and Funan Kingdom in light of recent archaeological discoveries (2023)", "url": "https://doi.org/10.54631/vs.2023.71-321707", "gives": [1, 800], "read": "abstract", "says": "Oc Eo is a well-known archaeological culture in southern Vietnam, associated with the history of the Kingdom of Funan ... formation and brilliant development of the Oc Eo culture from the first century CE to the eighth century CE ... developed maritime trade, connecting many regions of the globe" },
+    { "title": "The Oxford Handbook of Early Southeast Asia: Mainland Southeast Asia’s Earliest Kingdoms and the Case of “Funan” (2022)", "url": "https://doi.org/10.1093/oxfordhb/9780199355358.013.10", "read": "abstract", "says": "as one of Southeast Asia’s best documented early states. Funan as a complex polity and its new urban forms emerged before “Indianization”" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Funan", "url": "https://en.wikipedia.org/wiki/Funan" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,16 @@
+{
+  "year": -13000,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Taforalt",
+  "tier": "minor",
+  "desc": "Grotte des Pigeons at Taforalt, in north-east Morocco, is well known for a large assemblage of Iberomaurusian skeletons, possibly a prehistoric cemetery. Genomic data from seven of the people, about 15,000 years old, show a genetic affinity with early Holocene Near Easterners, best represented by Levantine Natufians. The Taforalt individuals derive one-third of their ancestry from sub-Saharan Africans.",
+  "remains": { "kind": "sapiens", "by": "dna", "site": "Taforalt, Morocco", "at": [-2.4, 34.8], "part": "A large assemblage of skeletons, seven of them with genomic data" },
+  "sources": [
+    { "title": "Science: Pleistocene North African genomes link Near Eastern and sub-Saharan African human populations (2018)", "url": "https://doi.org/10.1126/science.aar8380", "gives": [-13000], "read": "abstract", "says": "We present genomic data from seven 15,000-year-old modern humans, attributed to the Iberomaurusian culture, from Morocco. We find a genetic affinity with early Holocene Near Easterners, best represented by Levantine Natufians, suggesting a pre-agricultural connection between Africa and the Near East. ... The Taforalt individuals derive one-third of their ancestry from sub-Saharan Africans" },
+    { "title": "Journal of Human Evolution: Iberomaurusian funerary behaviour, evidence from Grotte des Pigeons, Taforalt, Morocco (2012)", "url": "https://doi.org/10.1016/j.jhevol.2011.11.003", "read": "abstract", "says": "Grotte des Pigeons at Taforalt, north-east Morocco, is well known for a large assemblage of Iberomaurusian (Epipalaeolithic) skeletons, possibly representing the earliest and most extensively used prehistoric cemetery in North Africa." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Taforalt", "url": "https://en.wikipedia.org/wiki/Taforalt" }
+  ],
+  "checked": "2026-12-24"
+}

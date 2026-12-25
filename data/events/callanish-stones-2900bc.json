@@ -1,0 +1,11 @@
+{
+  "year": -2900,
+  "label": "Callanish Stones",
+  "tier": "minor",
+  "desc": "A cross-shaped setting of standing stones on the Isle of Lewis, Scotland, raised between about 2900 and 2600 BC. A stone 4.8 metres tall stands at its heart and an avenue runs north. One explanation is that it was used to watch the moon, which every 18.6 years skims low over the southern hills.",
+  "sources": [
+    { "title": "Historic Environment Scotland: Calanais Standing Stones, history", "url": "https://www.historicenvironment.scot/visit-a-place/places/calanais-standing-stones/history/", "gives": [-2900, -2600], "read": "page", "says": "The Calanais Standing Stones were erected between 2900 and 2600 BC ... A 4.8m tall monolith stands at the heart of the monument while lines of smaller stones radiate out to the east, west and south. An 83m long avenue runs to the north." },
+    { "title": "Historic Environment Scotland: Calanais Standing Stones", "url": "https://www.historicenvironment.scot/visit-a-place/places/calanais-standing-stones/", "read": "page", "says": "every 18.6 years, the moon skims especially low over the southern hills." }
+  ],
+  "checked": "2026-12-23"
+}

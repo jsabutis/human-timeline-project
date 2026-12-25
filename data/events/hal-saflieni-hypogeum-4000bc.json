@@ -1,0 +1,15 @@
+{
+  "year": -4000,
+  "when": { "from": -4000, "to": -1500, "kind": "span", "method": "unstated", "certainty": "approximate" },
+  "label": "Hal Saflieni Hypogeum",
+  "tier": "minor",
+  "desc": "A burial complex cut entirely underground into soft limestone at Paola, Malta, in use from about 4000 BC. It has three levels, and its deepest room lies 10.6 metres below the road. An early excavator estimated that 6,000 to 7,000 people had been buried there.",
+  "sources": [
+    { "title": "Heritage Malta: Ħal Saflieni Hypogeum", "url": "https://heritagemalta.mt/explore/hal-saflieni-hypogeum/", "gives": [-4000, -1500], "read": "page", "says": "It was in use between 4000 BC and 1500BC. ... halls, chambers and passages hewn out of globigerina limestone. The complex is dug in three levels ... The deepest room in the lower level has four side niches and lies 10.6 metres under road level." },
+    { "title": "Scientific American: The Death Cults of Prehistoric Malta (2005)", "url": "https://www.scientificamerican.com/article/the-death-cults-of-prehistoric-malt-2005-01/", "read": "page", "says": "Zammit estimated that a fantastic number of individuals--between 6,000 and 7,000--had been buried" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Ħal Saflieni Hypogeum", "url": "https://en.wikipedia.org/wiki/%C4%A6al_Saflieni_Hypogeum" }
+  ],
+  "checked": "2026-12-23"
+}

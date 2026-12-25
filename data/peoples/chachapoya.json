@@ -1,0 +1,15 @@
+{
+  "name": "Chachapoya",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "Cloud forest people of northern Peru, whose political center is commonly thought to be the walled town of Kuélap. The Inca subjugated them around 1460 to 1470.",
+  "sources": [
+    { "title": "Nature Communications: Ancient DNA and spatial modeling reveal a pre-Inca trans-Andean parrot trade (2026)", "url": "https://doi.org/10.1038/s41467-026-69167-9", "gives": [900, 1535], "read": "full", "says": "the Chachapoyas culture that was subjugated by the Incas around 1460–70 CE ... The monumental walled settlement of Kuélap is commonly considered to be the population and political center of the Chachapoyas culture of the Late Intermediate (900–1470 CE) and Late Horizon (1470–1535 CE) periods" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Chachapoya culture", "url": "https://en.wikipedia.org/wiki/Chachapoya_culture" }
+  ],
+  "phases": [
+    { "from": 900, "to": 1475, "shape": [[-78.4, -5.6], [-77.6, -5.8], [-76.9, -7.4], [-76.8, -8.4], [-77.4, -8.3], [-78.2, -6.9]] }
+  ]
+}

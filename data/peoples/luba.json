@@ -1,0 +1,15 @@
+{
+  "name": "Luba",
+  "group": "south-africa",
+  "certainty": "approximate",
+  "desc": "A kingdom of the upper Congo in the southeast of today’s DR Congo. Graves in the Upemba Depression show ranked societies there before it took in the area from about the 1300s.",
+  "sources": [
+    { "title": "The Encyclopedia of Ancient History: Upemba Depression (2021)", "url": "https://doi.org/10.1002/9781119399919.eahaa00629", "gives": [1300, 1900], "read": "abstract", "says": "The development of a hierarchical organization of society is displayed by elite burials ... Around the fourteenth century, the Kisalian culture was replaced by the Kabambian. ... Material culture suggests that the Upemba Depression was progressively integrated in the Luba kingdom during this period until its full integration in the nineteenth century." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Luba Empire", "url": "https://en.wikipedia.org/wiki/Luba_Empire" }
+  ],
+  "phases": [
+    { "from": 1400, "to": 1889, "shape": [[23.8, -6], [27, -5.6], [28.6, -7.6], [27.6, -9.6], [25.4, -9.8], [23.8, -8.2]] }
+  ]
+}

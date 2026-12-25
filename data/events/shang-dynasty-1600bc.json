@@ -1,0 +1,15 @@
+{
+  "year": -1600,
+  "label": "Shang Dynasty",
+  "tier": "major",
+  "desc": "China's first dynasty known from written records, dated to about 1600 to 1046 BC. Its late capital at Yin, near Anyang, has yielded royal tombs, palaces and oracle bones. Chinese characters first appear in this age, inscribed on cattle bone and tortoise shell.",
+  "sources": [
+    { "title": "HISTORY: Shang Dynasty", "url": "https://www.history.com/topics/ancient-china/shang-dynasty", "gives": [-1600, -1046], "read": "page", "says": "The Shang Dynasty is the earliest ruling dynasty of China to be established in recorded history, though other dynasties predated it. The Shang ruled from 1600 to 1046 B.C. ... The language of the Shang Dynasty is an early form of modern Chinese. Chinese characters first appeared during the Shang Dynasty inscribed on cattle bone and tortoise shells. ... oracle bones found in Anyang" },
+    { "title": "UNESCO World Heritage List: Yin Xu", "url": "https://whc.unesco.org/en/list/1114", "read": "page", "says": "an ancient capital city of the late Shang Dynasty (1300 - 1046 BC). ... A number of royal tombs and palaces, prototypes of later Chinese architecture, have been unearthed on the site" },
+    { "title": "Journal of East Asian Archaeology: The Xia-Shang-Zhou Chronology Project: Methodology and Results, by Li Xueqin (2002)", "url": "https://doi.org/10.1163/156852302322454585", "gives": [-1600, null], "read": "abstract", "says": "the beginning of Xia and that of Shang are dated to ca. 2070 BC and ca. 1600 BC respectively" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Oracle bone", "url": "https://en.wikipedia.org/wiki/Oracle_bone" }
+  ],
+  "checked": "2026-12-23"
+}

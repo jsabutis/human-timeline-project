@@ -1,0 +1,15 @@
+{
+  "year": 320,
+  "label": "Gupta Empire",
+  "tier": "major",
+  "desc": "The Guptas dominate North India from about 320 to 500, at the start of what is called the classical period. In 499 the astronomer Aryabhata gives a close value for the circumference of the Earth. By about 650 Indian mathematicians are using zero as a number.",
+  "sources": [
+    { "title": "Asia for Educators, Columbia University: Timelines, South Asia", "url": "https://afe.easia.columbia.edu/timelines/southasia_timeline.htm", "gives": [320, 500], "read": "page", "says": "320-500 CE Gupta Empire Guptas dominate North India at beginning of ‘classical’ period." },
+    { "title": "MacTutor, University of St Andrews: Aryabhata", "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Aryabhata_I/", "read": "page", "says": "which he finished in 499 ... this gives the circumference as 24 835 miles, which is an excellent approximation" },
+    { "title": "MacTutor, University of St Andrews: A history of zero", "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/", "read": "page", "says": "What is certain is that by around 650AD the use of zero as a number came into Indian mathematics." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Gupta Empire", "url": "https://en.wikipedia.org/wiki/Gupta_Empire" }
+  ],
+  "checked": "2026-12-23"
+}

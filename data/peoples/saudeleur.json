@@ -1,0 +1,16 @@
+{
+  "name": "Saudeleur (Nan Madol)",
+  "group": "southeast-asia",
+  "certainty": "approximate",
+  "desc": "Rulers of the island of Pohnpei, whose capital was a group of more than 100 stone and coral islets. Dated corals show building from the 900s to the 1400s, and oral histories say their heavy demands led to their overthrow.",
+  "sources": [
+    { "title": "PNAS Nexus: Links between climatic histories and the rise and fall of a Pacific chiefdom (2024)", "url": "https://doi.org/10.1093/pnasnexus/pgae399", "gives": [900, 1500], "read": "full", "says": "2 major construction phases spanning from the 10th to the 15th century CE can be discerned. ... Oral histories point to the high demands of the Saudeleur as the main cause for their overthrow" },
+    { "title": "UNESCO World Heritage List: Nan Madol: Ceremonial Centre of Eastern Micronesia", "url": "https://whc.unesco.org/en/list/1503", "read": "page", "says": "Nan Madol is a series of more than 100 islets off the south-east coast of Pohnpei that were constructed with walls of basalt and coral boulders." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Nan Madol", "url": "https://en.wikipedia.org/wiki/Nan_Madol" }
+  ],
+  "phases": [
+    { "from": 950, "to": 1500, "sea": true, "shape": [[157.4, 7.3], [158.2, 7.7], [159, 7.2], [158.8, 6.4], [157.8, 6.3]] }
+  ]
+}

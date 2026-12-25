@@ -1,0 +1,17 @@
+{
+  "year": 1803,
+  "label": "Napoleonic Wars",
+  "tier": "major",
+  "desc": "The wars of Napoleon, from 1803 to 1815, set France against a series of coalitions of European nations. His legal code still underlies French civil law, and the Congress of Vienna settled the borders of Europe after his defeat.",
+  "sources": [
+    { "title": "National Army Museum: Battle of Waterloo", "url": "https://www.nam.ac.uk/explore/battle-waterloo", "read": "page", "says": "it concluded a war that had raged for 23 years, ended French attempts to dominate Europe, and destroyed Napoleon’s imperial power forever." },
+    { "title": "US Office of the Historian: Napoleonic Wars and the United States", "url": "https://history.state.gov/milestones/1801-1829/napoleonic-wars", "gives": [1803, 1815], "read": "page", "says": "Napoleonic Wars and the United States, 1803–1815 ... Britain declared war on France in 1803, and would remain at war for over a decade." },
+    { "title": "HISTORY: Napoleon Bonaparte", "url": "https://www.history.com/topics/european-history/napoleon", "gives": [1803, 1815], "read": "page", "says": "One of his most significant accomplishments was the Napoleonic Code, which streamlined the French legal system and continues to form the foundation of French civil law to this day. ... From 1803 to 1815, France was engaged in the Napoleonic Wars, a series of major conflicts with various coalitions of European nations." },
+    { "title": "Encyclopædia Britannica 1911: Vienna, Congress of", "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Vienna,_Congress_of", "read": "page", "says": "Castlereagh had left Vienna with the hope that the powers would solemnly guarantee their territorial settlement" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Napoleonic Wars casualties", "url": "https://en.wikipedia.org/wiki/Napoleonic_Wars_casualties" },
+    { "title": "Wikipedia: Napoleonic Wars", "url": "https://en.wikipedia.org/wiki/Napoleonic_Wars" }
+  ],
+  "checked": "2026-12-23"
+}

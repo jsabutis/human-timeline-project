@@ -1,0 +1,17 @@
+{
+  "year": -34200,
+  "when": { "from": -37500, "to": -30900, "kind": "range", "method": "luminescence", "certainty": "good" },
+  "label": "Hofmeyr skull",
+  "tier": "minor",
+  "desc": "A skull found in 1952 near Hofmeyr, in the Eastern Cape of South Africa, was dated to about 36,000 years ago with a combination of optically stimulated luminescence and uranium series methods. It is modern in overall shape with some archaic features, and it resembles Upper Palaeolithic people of Eurasia more than recent people living nearby. The Max Planck Society says it supports genetic evidence that modern humans originated in sub-Saharan Africa.",
+  "remains": { "kind": "sapiens", "by": "form", "site": "Hofmeyr, South Africa", "at": [26, -31.6], "found": 1952, "part": "A skull" },
+  "sources": [
+    { "title": "Science: Late Pleistocene Human Skull from Hofmeyr, South Africa, and Modern Human Origins (2007)", "url": "https://doi.org/10.1126/science.1136294", "gives": [-37500, -30900], "read": "abstract", "says": "We have dated a skull from Hofmeyr, South Africa, to 36.2 +/- 3.3 thousand years ago through a combination of optically stimulated luminescence and uranium-series dating methods. The skull is morphologically modern overall but displays some archaic features. Its strongest morphometric affinities are with Upper Paleolithic (UP) Eurasians rather than recent, geographically proximate people." },
+    { "title": "Smithsonian Human Origins Program: Hofmeyr", "url": "https://humanorigins.si.edu/evidence/human-fossils/fossils/hofmeyr", "read": "page", "says": "Site: Hofmeyr, Republic of South Africa Year of Discovery: 1952 ... Species: Homo sapiens" },
+    { "title": "Max Planck Society: Hofmeyr-Skull supports the Out of Africa-Theory (2007)", "url": "https://www.mpg.de/research/hofmeyr-skull-supports-out-of-africa-theory", "read": "page", "says": "A human skull discovered over fifty years ago near the town of Hofmeyr, in the Eastern Cape Province of South Africa, is one such fossil. ... This skull provides critical corroboration of genetic evidence indicating that modern humans originated in sub-Saharan Africa and migrated about this time to colonize the Old World." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Hofmeyr Skull", "url": "https://en.wikipedia.org/wiki/Hofmeyr_Skull" }
+  ],
+  "checked": "2026-12-24"
+}

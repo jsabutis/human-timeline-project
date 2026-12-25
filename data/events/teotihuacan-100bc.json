@@ -1,0 +1,15 @@
+{
+  "year": -100,
+  "label": "Teotihuacan",
+  "tier": "major",
+  "desc": "A city about 50 km north east of modern Mexico City that grows from almost nothing into a large town of at least 20,000 people by about 1 BC. At its peak it may have held as many as 200,000. The Pyramids of the Sun and Moon date from its great building age, and its Avenue of the Dead runs for 2.4 km.",
+  "sources": [
+    { "title": "Ancient Teotihuacan, Cambridge University Press: Teotihuacan Takes Off, 100 to 1 BCE (2015)", "url": "https://doi.org/10.1017/cbo9781139046817.004", "gives": [-100, null], "read": "abstract", "says": "Teotihuacan Takes Off: 100–1 BCE ... it was during the Patlachique phase that, in one or two centuries, Teotihuacan grew from almost nothing to become a large city. ... By the end of this phase, the population was likely at least 20,000." },
+    { "title": "UNESCO World Heritage List: Pre-Hispanic City of Teotihuacan", "url": "https://whc.unesco.org/en/list/414", "read": "page", "says": "situated some 50 km north-east of Mexico City. Built between the 1st and 7th centuries A.D., it is characterized by the vast size of its monuments, in particular, the Temple of Quetzalcoatl and the Pyramids of the Sun and the Moon" },
+    { "title": "HISTORY: Teotihuacan", "url": "https://www.history.com/topics/ancient-history/teotihuacan", "read": "page", "says": "The Avenue of the Dead is a 130-foot- (40-meter-) wide, 1.5-mile- (2.4-km-) long road ... It’s thought that the city reached its peak around 100 years later, with a population as high as 200,000 people." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Teotihuacan", "url": "https://en.wikipedia.org/wiki/Teotihuacan" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Lapita",
+  "group": "southeast-asia",
+  "certainty": "approximate",
+  "desc": "Seafarers with stamped pottery who were the first people to reach Remote Oceania. An early Lapita related population is among the ancestors of the Polynesians.",
+  "sources": [
+    { "title": "Nature: Genomic insights into the peopling of the Southwest Pacific (2016)", "url": "https://doi.org/10.1038/nature19844", "gives": [-1500, -550], "read": "full", "says": "The first humans to reach Remote Oceania—a term we use to refer to the region unoccupied prior to ~3,000 BP beyond the main Solomon Islands and in this case excluding Micronesia—were associated with the Lapita culture that spans 3,450-3,250 to 2,700-2,500 BP. ... the ancient individuals from Vanuatu and Tonga descend from an ancestral (presumably Lapita) population that separated earlier from the population that is the primary component in present-day Polynesians" },
+    { "title": "PLOS ONE: The importance of shell: Redating of the To’aga site (Ofu Island, Manu'a) and a revised chronology for the Lapita to Polynesian Plainware transition in Tonga and Sāmoa (2019)", "url": "https://doi.org/10.1371/journal.pone.0211990", "read": "full", "says": "sites with dentate-stamped ceramic pottery that are found from southern Island Melanesia through to Western Polynesia" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Lapita culture", "url": "https://en.wikipedia.org/wiki/Lapita_culture" }
+  ],
+  "phases": [
+    { "from": -1500, "to": -1101, "sea": true, "shape": [[146, -1.4], [151, -2], [154.6, -5], [152, -6.8], [147, -5.8]] },
+    { "from": -1100, "to": -550, "sea": true, "shape": [[146, -1.4], [153, -2.4], [163, -9], [171, -13], [-178, -13], [-170, -12.6], [-171, -16], [-174, -22], [177, -20], [166, -23.4], [161, -18], [157, -11], [147, -6]] }
+  ]
+}

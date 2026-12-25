@@ -1,0 +1,17 @@
+{
+  "name": "Mississippians (Cahokia)",
+  "group": "north-america",
+  "certainty": "approximate",
+  "desc": "Mound building farming peoples of the central Mississippi and lower Ohio valleys. Their largest town was Cahokia, near St. Louis, where Monks Mound still stands 30 meters high.",
+  "sources": [
+    { "title": "Scientific Reports: Midcontinental Native American population dynamics and late Holocene hydroclimate extremes (2017)", "url": "https://doi.org/10.1038/srep41628", "read": "full", "says": "Native American populations associated with Mississippian and related archaeological cultures of the Ohio River Valley (i.e., Fort Ancient and Monongahela) between 1000–1450 CE" },
+    { "title": "Scientific Reports: Severe Little Ice Age drought in the midcontinental United States during the Mississippian abandonment of Cahokia (2021)", "url": "https://doi.org/10.1038/s41598-021-92900-x", "gives": [1050, 1450], "read": "full", "says": "Between 1050 and 1450 CE, pre-Columbian (pre-1492 CE) Native American agriculturalists, collectively referred to as the Mississippians, developed and occupied an extensive network of settlements with large earthen mounds and plazas across the central Mississippi and lower Ohio River valleys" },
+    { "title": "UNESCO World Heritage List: Cahokia Mounds State Historic Site", "url": "https://whc.unesco.org/en/list/198", "gives": [800, 1400], "read": "page", "says": "It was occupied primarily during the Mississippian period (800 to 1400), when it covered nearly 1,600 ha ... Monks Mound, the largest prehistoric earthwork in the Americas, covering over 5 ha and standing 30 m high." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Cahokia", "url": "https://en.wikipedia.org/wiki/Cahokia" }
+  ],
+  "phases": [
+    { "from": 1050, "to": 1400, "shape": [[-92, 40.6], [-88, 41], [-86, 37.8], [-83, 35.6], [-81.2, 33.2], [-83.6, 31], [-88.4, 30.4], [-92, 31.4], [-94.8, 34.4], [-92.2, 37.6]] }
+  ]
+}

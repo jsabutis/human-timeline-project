@@ -1,0 +1,15 @@
+{
+  "name": "Upano Valley towns",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "Garden cities in the Amazon foothills of Ecuador, with platforms, plazas and long straight roads. Laser scanning helped show their extent in a study published in 2024.",
+  "sources": [
+    { "title": "Science: Two thousand years of garden urbanism in the Upper Amazon (2024)", "url": "https://doi.org/10.1126/science.adi6317", "gives": [-500, 600], "read": "abstract", "says": "clusters of monumental platforms, plazas, and streets following a specific pattern intertwined with extensive agricultural drainages and terraces as well as wide straight roads running over great distances. Archaeological excavations date the occupation from around 500 BCE to between 300 and 600 CE." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Upano Valley sites", "url": "https://en.wikipedia.org/wiki/Upano_Valley_sites" }
+  ],
+  "phases": [
+    { "from": -500, "to": 600, "shape": [[-78.4, -1.7], [-77.8, -1.7], [-77.7, -2.6], [-78.2, -2.7]] }
+  ]
+}

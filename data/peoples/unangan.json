@@ -1,0 +1,16 @@
+{
+  "name": "Unangan (Aleut)",
+  "group": "north-america",
+  "certainty": "approximate",
+  "desc": "Seafaring hunters of the Aleutian Islands in Alaska, where they and their ancestors have lived for more than 9,000 years. Their own name is Unangan, also written Unangax̂.",
+  "sources": [
+    { "title": "Scientific Reports: Polar bears and expanding sea ice in the Mid Holocene Aleutian Islands, Alaska (2025)", "url": "https://doi.org/10.1038/s41598-025-88996-0", "gives": [-7000, 2026], "read": "full", "says": "Alaska’s Aleutian Islands are described as a temperate maritime environment, where the Unangax̂ (Aleut) and their ancestors have lived for more than 9,000 years." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Aleuts", "url": "https://en.wikipedia.org/wiki/Aleut_people" }
+  ],
+  "phases": [
+    { "from": -7000, "to": -501, "sea": true, "shape": [[-171, 53.6], [-165, 54.9], [-160, 56], [-159, 55], [-164, 53.6], [-170, 52.2]] },
+    { "from": -500, "to": 2026, "sea": true, "shape": [[172, 53.4], [179, 52.4], [-174, 52.9], [-165, 54.9], [-160, 56], [-159, 55], [-164, 53.6], [-174, 51.5], [179, 50.9], [172, 52.2]] }
+  ]
+}

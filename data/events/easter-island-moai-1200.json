@@ -1,0 +1,15 @@
+{
+  "year": 1200,
+  "label": "Easter Island Moai",
+  "tier": "minor",
+  "desc": "Polynesian settlers reached Rapa Nui (Easter Island) about 1200 AD and soon began to carve the moai, nearly 900 giant stone statues averaging 4 metres high. The island was long held up as a society that destroyed itself, but a 2024 study of ancient genomes rejected a severe population crash in the 1600s. It also found that the islanders’ ancestors had mixed with Native Americans by about 1250 to 1430.",
+  "sources": [
+    { "title": "Science: Late Colonization of Easter Island (2006)", "url": "https://doi.org/10.1126/science.1121879", "gives": [1200, null], "read": "abstract", "says": "analysis of previous radiocarbon dates imply that the island was colonized late, about 1200 A.D. Substantial ecological impacts and major cultural investments in monumental architecture and statuary thus began soon after initial settlement." },
+    { "title": "Nature: Ancient Rapanui genomes reveal resilience and pre-European contact with the Americas (2024)", "url": "https://doi.org/10.1038/s41586-024-07881-4", "read": "full", "says": "we reject a scenario involving a severe population bottleneck during the 1600s, as proposed by the ecocide theory. ... we estimate that this admixture event occurred about 1250" },
+    { "title": "HISTORY: Easter Island", "url": "https://www.history.com/articles/easter-island", "read": "page", "says": "the existence of nearly 900 giant stone statues that have been found in diverse locations around the island. Averaging 13 feet (4 meters) high, with a weight of 13 tons" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Moai", "url": "https://en.wikipedia.org/wiki/Moai" }
+  ],
+  "checked": "2026-12-23"
+}

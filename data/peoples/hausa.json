@@ -1,0 +1,15 @@
+{
+  "name": "Hausa city-states",
+  "group": "west-africa",
+  "certainty": "approximate",
+  "desc": "City states of the central Sudan such as Kano and Katsina, in a region settled by the early 1000s where Islam had arrived by the 1400s. The Fulani jihad that began in 1804 brought major political and religious change to them.",
+  "sources": [
+    { "title": "Oxford Bibliographies: Hausa (2023)", "url": "https://doi.org/10.1093/obo/9780195390155-0305", "gives": [1000, 1804], "read": "abstract", "says": "Despite settlement of today’s Hausaland in the central Sudan by the early 1000s ce ... followed by the arrival of Malikite Islam by the 1400s. ... The Fulani-led jihad of 1804–1812 led to major political as well as religious changes in Hausa city-states" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Hausa Kingdoms", "url": "https://en.wikipedia.org/wiki/Hausa_Kingdoms" }
+  ],
+  "phases": [
+    { "from": 1000, "to": 1804, "shape": [[5, 13.8], [7.6, 14.2], [10, 13.2], [10.2, 11.4], [8.6, 10.2], [6.8, 10.8], [4.8, 12.2]] }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "year": -300,
+  "label": "Petra Founded",
+  "tier": "minor",
+  "desc": "The Nabataeans founded Petra, in what is now Jordan, about 300 BC. It became the capital of their kingdom and a center of the trade in aromatics from south Arabia to the Mediterranean. The city is half built and half carved into the rock.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Petra", "url": "https://whc.unesco.org/en/list/326", "read": "page", "says": "this Nabataean caravan-city, situated between the Red Sea and the Dead Sea, was an important crossroads between Arabia, Egypt and Syria-Phoenicia. Petra is half-built, half-carved into the rock" },
+    { "title": "Cambridge Archaeological Journal: The Water Supply and Distribution System of the Nabataean City of Petra (Jordan), 300 BC to AD 300 (2005)", "url": "https://doi.org/10.1017/s0959774305000053", "gives": [-300], "read": "abstract", "says": "Nabataean Petra was founded c. 300 bc; urban development progressed with later Roman administration of the city starting at ad 106" },
+    { "title": "The Encyclopedia of Ancient History: Petra (2012)", "url": "https://doi.org/10.1002/9781444338386.wbeah18098", "gives": [-312, 106], "read": "abstract", "says": "was the capital of the Nabataean kingdom, and center for the international trade in aromatics from south Arabia to the Mediterranean (from ca. 312/11 BCE to 106 CE)." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Petra", "url": "https://en.wikipedia.org/wiki/Petra" }
+  ],
+  "checked": "2026-12-23"
+}

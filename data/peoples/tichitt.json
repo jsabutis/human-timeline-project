@@ -1,0 +1,15 @@
+{
+  "name": "Tichitt",
+  "group": "west-africa",
+  "certainty": "approximate",
+  "desc": "Herders and millet farmers who built villages with dry stone walls along the cliffs of southern Mauritania. Their home was a refuge as the southern Sahara grew drier.",
+  "sources": [
+    { "title": "The Encyclopedia of Ancient History: Tichitt‐Walata (Dhar, Mauritania) (2023)", "url": "https://doi.org/10.1002/9781119399919.eahaa00495", "gives": [-3000, -1], "read": "abstract", "says": "constituted a refuge area for human populations in the increasingly arid southern Sahara, essentially between the third and first millennium" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Dhar Tichitt", "url": "https://en.wikipedia.org/wiki/Dhar_Tichitt" }
+  ],
+  "phases": [
+    { "from": -2000, "to": -301, "shape": [[-12, 18.6], [-10, 19], [-7, 18.2], [-5.8, 16.6], [-7.4, 16], [-10.2, 17], [-12, 17.6]] }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "year": -2500,
+  "label": "Kingdom of Kush",
+  "tier": "major",
+  "desc": "Kush first rises around the city of Kerma in Nubia, in modern Sudan, from about 2500 BC, until Egyptian armies conquer it around 1500 BC. A later Kushite kingdom turns the tables, and its rulers occupy Egypt for close to a century as the 25th Dynasty.",
+  "sources": [
+    { "title": "Annali Sezione Orientale: Weapons, Ideology and Identity at Kerma (Upper Nubia, 2500 to 1500 bc) (2016)", "url": "https://doi.org/10.1163/24685631-12340001", "gives": [-2500, -1500], "read": "abstract", "says": "Weapons, Ideology and Identity at Kerma (Upper Nubia, 2500–1500 bc)" },
+    { "title": "The Oxford History of the Ancient Near East: Volume III: Early Kush (2022)", "url": "https://doi.org/10.1093/oso/9780190687601.003.0025", "read": "abstract", "says": "until its conquest by Egyptian armies at the beginning of the New Kingdom (ca. 1500 BC)" },
+    { "title": "UNESCO World Heritage List: Archaeological Sites of the Island of Meroe", "url": "https://whc.unesco.org/en/list/1336", "read": "page", "says": "It was the seat of the rulers who occupied Egypt for close to a century" },
+    { "title": "HISTORY: Ancient Egypt", "url": "https://www.history.com/articles/ancient-egypt", "read": "page", "says": "Nubian pharaohs beginning with Shabako, ruler of the Nubian kingdom of Kush, established their own dynasty–the 25th–at Thebes." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Kingdom of Kush", "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kush" }
+  ],
+  "checked": "2026-12-23"
+}

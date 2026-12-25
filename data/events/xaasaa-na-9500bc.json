@@ -1,0 +1,17 @@
+{
+  "year": -9500,
+  "when": { "kind": "about", "method": "radiocarbon", "certainty": "good" },
+  "label": "Xaasaa Na' (Upward Sun River infants)",
+  "tier": "minor",
+  "desc": "Two infants buried together in a pit with grave goods at the Upward Sun River site in central Alaska, found in 2013. They date to about 11,500 years ago. Sequencing the genome of one infant showed it is most closely related to Native Americans but falls basal to all previously sequenced Native Americans. The remains are conserved in a secure setting at a confidential location.",
+  "remains": { "kind": "sapiens", "by": "dna", "site": "Upward Sun River site, central Alaska, United States", "found": 2013, "part": "Remains of two infants", "with": "Organic and stone grave goods, including spear points", "now": "Conserved in a secure setting at a confidential location" },
+  "sources": [
+    { "title": "PNAS: New insights into Eastern Beringian mortuary behavior: A terminal Pleistocene double infant burial at Upward Sun River (2014)", "url": "https://doi.org/10.1073/pnas.1413131111", "gives": [-9500], "read": "abstract", "says": "Here we report on the discovery of two infant burials dating to ∼11,500 calibrated years (cal) B.P. at the Upward Sun River site in central Alaska. The infants were interred in a pit feature with associated organic and lithic grave goods" },
+    { "title": "Nature: Terminal Pleistocene Alaskan genome reveals first founding population of Native Americans (2018)", "url": "https://doi.org/10.1038/nature25173", "gives": [-9500], "read": "abstract", "says": "The remains of two infants were recovered at Upward Sun River (USR), and have been dated to around 11.5 thousand years ago (ka). Here, by sequencing the USR1 genome to an average coverage of approximately 17 times, we show that USR1 is most closely related to Native Americans, but falls basal to all previously sequenced contemporary and ancient Native Americans." },
+    { "title": "Tanana Chiefs Conference: Upward Sun River Site Frequently Asked Questions (2014)", "url": "https://www.tananachiefs.org/upward-sun-river/", "read": "page", "says": "Xaasaa Na’ site (Upward Sun River site) ... In 2013, a team of archaeologists discovered a burial with two infants dating to 11,500 years ago ... Hunting tools (spear points) were found associated with the two infants. ... The remains of these ancient children are being conserved in an environmentally controlled setting with physical security ... The location is being kept confidential to ensure the protection of the remains." }
+  ],
+  "reading": [
+    { "title": "Science Advances: Ancient Beringian paleodiets revealed through multiproxy stable isotope analyses (2020)", "url": "https://doi.org/10.1126/sciadv.abc1968" }
+  ],
+  "checked": "2026-12-24"
+}

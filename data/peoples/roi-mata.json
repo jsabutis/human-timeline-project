@@ -1,0 +1,15 @@
+{
+  "name": "Chiefdom of Roi Mata",
+  "group": "southeast-asia",
+  "certainty": "approximate",
+  "desc": "Islands of central Vanuatu led by chiefs who bore the title Roi Mata, under a title system that may date from before 950. The last of them died around 1600, and his burial is still a sacred, forbidden place.",
+  "sources": [
+    { "title": "Vanuatu nomination to the World Heritage List: Chief Roi Mata's Domain (2007)", "url": "https://whc.unesco.org/uploads/nominations/1280.pdf", "gives": [750, 1600], "read": "full", "says": "from as early as about 1200 BP-1000 BP. ... after the death of the last Roi Mata in about 1600 AD and his burial on the forbidden (tapu) island of Artok" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Roi Mata", "url": "https://en.wikipedia.org/wiki/Roi_Mata" }
+  ],
+  "phases": [
+    { "from": 950, "to": 1600, "sea": true, "shape": [[167.6, -16.8], [168.4, -16.4], [169, -17.2], [168.8, -18.1], [167.9, -18.1]] }
+  ]
+}

@@ -1,0 +1,24 @@
+name: Wrong date or claim
+description: Something on the site is wrong or poorly sourced
+labels: [data]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Which entry?
+      description: Its name, or the address of its page.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong, and what should it say?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Your source
+      description: A link or full citation. A wiki alone is not enough.
+    validations:
+      required: true

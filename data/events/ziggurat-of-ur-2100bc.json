@@ -1,0 +1,14 @@
+{
+  "year": -2100,
+  "label": "Ziggurat of Ur",
+  "tier": "minor",
+  "desc": "A massive stepped temple platform, raised by King Ur-Nammu of Ur around 2100 BC for the moon god Nanna. Nabonidus, the last king of Babylonia, rebuilt the temple of Nanna some 1,500 years later. The ziggurat, partly rebuilt, still stands in Iraq.",
+  "sources": [
+    { "title": "Journal of Skyscape Archaeology: Lunar alignments at Ur (2020)", "url": "https://doi.org/10.1558/jsa.39074", "says": "In ancient Sumer the Moon god, Nanna, was the patron deity for the city of Ur." },
+    { "title": "Livius: Ur", "url": "https://www.livius.org/articles/place/ur/", "gives": [-2112, -2095], "read": "page", "says": "The main sanctuary was the temple (with ziggurat) of the goddess Nanna, built by king Ur-Nammu (r.2112-2095 BC; Middle Chronology) ... The last king of Babylonia, Nabonidus, rebuilt the temple of Nanna." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Ziggurat of Ur", "url": "https://en.wikipedia.org/wiki/Ziggurat_of_Ur" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,15 @@
+{
+  "year": -5000,
+  "when": { "from": -5000, "to": -3000, "kind": "span", "method": "unstated", "certainty": "approximate" },
+  "label": "Yangshao Culture",
+  "tier": "minor",
+  "desc": "A farming culture along the middle Yellow River in China, from about 5000 to 3000 BC. Its people grew millet, raised pigs and fed them on it, and made painted pottery.",
+  "sources": [
+    { "title": "PLOS ONE: Stable isotopes reveal intensive pig husbandry practices in the middle Yellow River region by the Yangshao period (7000 to 5000 BP) (2021)", "url": "https://doi.org/10.1371/journal.pone.0257524", "gives": [-5000, -3000], "read": "full", "says": "it is during the Yangshao period (7000–5000 BP) that domestic pigs became more prominent" },
+    { "title": "Smithsonian National Museum of Asian Art: Neolithic period", "url": "https://asia-archive.si.edu/learn/for-educators/teaching-china-with-the-smithsonian/explore-by-dynasty/neolithic-period/", "read": "page", "says": "Cultures in central China along the Yellow River were known for their painted pottery." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Yangshao culture", "url": "https://en.wikipedia.org/wiki/Yangshao_culture" }
+  ],
+  "checked": "2026-12-23"
+}

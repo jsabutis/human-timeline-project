@@ -1,0 +1,17 @@
+{
+  "name": "Tumaco-La Tolita",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "Goldsmiths and potters of the coast where Ecuador meets Colombia. They joined platinum with gold, at a time long before Europe could work platinum at all.",
+  "sources": [
+    { "title": "Colombia Medica: Mucopolysaccharidosis type VI (Maroteaux-Lamy syndrome) in the pre-Columbian culture of Colombia (2014)", "url": "https://doi.org/10.25100/cm.v45i2.1441", "gives": [-300, 600], "read": "full", "says": "The Tumaco-Tolita culture inhabited the region of the Pacific Colombo-Ecuadorian coast during the years 300 BCE to 600 CE." },
+    { "title": "PLOS ONE: Reverse engineering of ceramic anthropomorphic figurines from the Tumaco archaeological tradition in southwest Colombia (2021)", "url": "https://doi.org/10.1371/journal.pone.0250230", "read": "full", "says": "platinum processing was not possible in Europe until the 18th century [29], while the metallurgists of Tumaco-La Tolita tradition were able to work this metal since 350 BC" },
+    { "title": "Latin American Antiquity: The La Tolita-Tumaco Culture: Master Metalsmiths in Gold and Platinum (2011)", "url": "https://doi.org/10.7183/1045-6635.22.1.65", "read": "full", "says": "the gold—platinum alloys used to make platinum-coated gold objects, platinum—gold sintered alloys, and platinum—gold foil—plated objects." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Tumaco-La Tolita culture", "url": "https://en.wikipedia.org/wiki/Tumaco-La_Tolita_culture" }
+  ],
+  "phases": [
+    { "from": -300, "to": 400, "shape": [[-80.1, 0.8], [-79, 0.5], [-78.2, 1.4], [-77.6, 2.6], [-78.4, 2.7], [-79.1, 1.8]] }
+  ]
+}

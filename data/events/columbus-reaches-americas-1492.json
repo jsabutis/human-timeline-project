@@ -1,0 +1,14 @@
+{
+  "year": 1492,
+  "label": "Columbus Reaches Americas",
+  "tier": "major",
+  "desc": "Christopher Columbus reached the Bahamas in 1492 and met the Taíno people. His voyage began the Columbian Exchange, the movement of crops, animals, people and diseases between the two hemispheres.",
+  "sources": [
+    { "title": "Library of Congress: Columbus and the Taíno", "url": "https://www.loc.gov/exhibits/exploring-the-early-americas/columbus-and-the-taino.html", "gives": [1492], "read": "page", "says": "When Christopher Columbus arrived on the Bahamian Island of Guanahani (San Salvador) in 1492, he encountered the Taíno people" },
+    { "title": "HISTORY: Christopher Columbus", "url": "https://www.history.com/topics/exploration/christopher-columbus", "read": "page", "says": "The Columbian Exchange transferred people, animals, food—as well as infectious diseases—across cultures." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Columbian exchange", "url": "https://en.wikipedia.org/wiki/Columbian_exchange" }
+  ],
+  "checked": "2026-12-23"
+}

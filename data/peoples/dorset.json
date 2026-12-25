@@ -1,0 +1,15 @@
+{
+  "name": "Dorset",
+  "group": "north-america",
+  "certainty": "approximate",
+  "desc": "Arctic hunters of seals and sea mammals across northern Canada and Greenland, known for lamps carved from soapstone. Why and when they disappeared is still debated.",
+  "sources": [
+    { "title": "The Canadian Encyclopedia: Dorset Culture", "url": "https://www.thecanadianencyclopedia.ca/en/article/dorset-culture", "gives": [-800, 1400], "read": "page", "says": "The Dorset Palaeo-Inuit emerged at some point around 2,800 years ago (ca. 800 to 500 BCE). They persisted until 600 to 700 years ago (ca. 1300 to 1400 CE). ... The timing and causes of their disappearance are still debated. ... These are mostly made out of steatite (also called soapstone)." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Dorset culture", "url": "https://en.wikipedia.org/wiki/Dorset_culture" }
+  ],
+  "phases": [
+    { "from": -500, "to": 1300, "shape": [[-96, 75], [-80, 78.5], [-68, 78.8], [-72, 74], [-62, 67], [-52, 52], [-55, 46.5], [-60, 47.6], [-66, 58], [-78, 58.5], [-80, 63], [-86, 66], [-96, 68.5]] }
+  ]
+}

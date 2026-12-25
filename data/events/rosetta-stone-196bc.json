@@ -1,0 +1,11 @@
+{
+  "year": -196,
+  "label": "Rosetta Stone",
+  "tier": "minor",
+  "desc": "A decree issued at Memphis in 196 BC for King Ptolemy V, carved on a granodiorite slab in hieroglyphic, demotic and Greek. Found again in 1799, it became the key to reading Egyptian hieroglyphs, which Champollion worked out from 1822.",
+  "sources": [
+    { "title": "WikiJournal of Humanities: Rosetta Stone (2019)", "url": "https://doi.org/10.15347/wjh/2019.001", "gives": [-196], "read": "full", "says": "found in 1799, inscribed with three versions of a decree issued at Memphis in 196 BC ... on behalf of King Ptolemy V. ... proved to be the key to deciphering Egyptian hieroglyphs ... announced by Jean-François Champollion in Paris in 1822" },
+    { "title": "The Journal of Egyptian Archaeology: The Geology of the Rosetta Stone (2003)", "url": "https://doi.org/10.1177/030751330308900111", "read": "abstract", "says": "Rather, it is a granodiorite" }
+  ],
+  "checked": "2026-12-23"
+}

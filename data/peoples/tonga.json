@@ -1,0 +1,20 @@
+{
+  "name": "Tonga",
+  "group": "southeast-asia",
+  "certainty": "approximate",
+  "desc": "A people settled on Tongatapu by about 2,800 years ago, who later built a sea going chiefdom under the Tuʻi Tonga. It held the whole archipelago and reached other island groups by voyaging.",
+  "sources": [
+    { "title": "PLoS ONE: High Precision U/Th Dating of First Polynesian Settlement (2012)", "url": "https://doi.org/10.1371/journal.pone.0048769", "gives": [-888, null], "read": "full", "says": "identifying the founder event by 2838±8 BP" },
+    { "title": "Antiquity: Monumentality and the development of the Tongan maritime chiefdom (2008)", "url": "https://doi.org/10.1017/s0003598x00097738", "read": "abstract", "says": "On Tongatapu the central place of the rising kingdom of Tonga developed in the fourteenth and fifteenth centuries AD." },
+    { "title": "PLOS ONE: Assessing Human Diet and Movement in the Tongan Maritime Chiefdom Using Isotopic Analyses (2015)", "url": "https://doi.org/10.1371/journal.pone.0123156", "gives": [null, 2026], "read": "full", "says": "which are gathered today by women and children when foraging for shellfish" },
+    { "title": "Proceedings of the National Academy of Sciences: Stone tools from the ancient Tongan state reveal prehistoric interaction centers in the Central Pacific (2014)", "url": "https://doi.org/10.1073/pnas.1406165111", "read": "abstract", "says": "The Tongan state was the only maritime polity in Oceania to encompass an entire archipelago" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Tuʻi Tonga Empire", "url": "https://en.wikipedia.org/wiki/Tu%CA%BBi_Tonga_Empire" }
+  ],
+  "phases": [
+    { "from": -888, "to": 1199, "sea": true, "shape": [[-176.6, -18], [-173.4, -18], [-172.6, -22], [-176.4, -22]] },
+    { "from": 1200, "to": 1500, "sea": true, "shape": [[-178.6, -13], [-171, -13], [-170.6, -17], [-174, -22.6], [-178.6, -21]] },
+    { "from": 1501, "to": 2026, "sea": true, "shape": [[-176.6, -18], [-173.4, -18], [-172.6, -22], [-176.4, -22]] }
+  ]
+}

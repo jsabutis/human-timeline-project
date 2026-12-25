@@ -1,0 +1,16 @@
+{
+  "year": -3200,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Knowth",
+  "tier": "minor",
+  "desc": "A great passage tomb in Ireland's Boyne Valley, built around 3200 BC, with two passages and 19 smaller cairns around it. More than 250 of its stones are carved, and they make up a large share of all the carved megalithic stones in Ireland.",
+  "sources": [
+    { "title": "Heritage Ireland: Brú na Bóinne Visitor Centre: Newgrange, Knowth and Dowth", "url": "https://heritageireland.ie/places-to-visit/bru-na-boinne-visitor-centre-newgrange-and-knowth/", "gives": [-3200], "read": "page", "says": "the spectacular prehistoric passage tombs of Knowth, Newgrange and Dowth which were built circa 3200BC." },
+    { "title": "Megalithic Ireland: Knowth Passage Tomb, Meath", "url": "http://www.megalithicireland.com/Knowth.htm", "read": "page", "says": "a total of 261 stones at Knowth are decorated, approximately 45% of the total of engraved megalithic stones in Ireland." },
+    { "title": "Knowth.com: Boyne Valley Megalithic Passage Tombs", "url": "http://www.knowth.com/", "read": "page", "says": "Knowth has two passages and is surrounded by 19 satellite cairns." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Knowth", "url": "https://en.wikipedia.org/wiki/Knowth" }
+  ],
+  "checked": "2026-12-23"
+}

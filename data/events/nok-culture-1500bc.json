@@ -1,0 +1,14 @@
+{
+  "year": -1500,
+  "label": "Nok Culture",
+  "tier": "minor",
+  "desc": "A culture in central Nigeria, dated from about 1500 BC to the last century BC. It is best known for its terracotta sculptures and for iron working in the first millennium BC. Its people ate pearl millet.",
+  "sources": [
+    { "title": "Vegetation History and Archaeobotany: A question of rite: pearl millet consumption at Nok culture sites, Nigeria (second/first millennium BC) (2022)", "url": "https://doi.org/10.1007/s00334-022-00902-0", "gives": [-1500, -1], "read": "abstract", "says": "The Nok culture in central Nigeria, dated 1500–1 calbc, is known for its famous terracotta sculptures. ... pearl millet (Cenchrus americanus" },
+    { "title": "Azania: Pits, pots and plants at Pangwari: Deciphering the nature of a Nok Culture site (2020)", "url": "https://doi.org/10.1080/0067270x.2020.1757902", "read": "abstract", "says": "The central Nigerian Nok Culture is known for its elaborate terracotta figurines and iron metallurgy of the first millennium BC." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Nok culture", "url": "https://en.wikipedia.org/wiki/Nok_culture" }
+  ],
+  "checked": "2026-12-23"
+}

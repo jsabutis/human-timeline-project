@@ -1,0 +1,14 @@
+{
+  "year": 1914,
+  "label": "World War I",
+  "tier": "major",
+  "desc": "The assassination of Archduke Franz Ferdinand in June 1914 sets off a war that kills more than 16 million soldiers and civilians. It breaks up four empires, redraws the map and helps bring on the Second World War.",
+  "sources": [
+    { "title": "National Army Museum: First World War", "url": "https://www.nam.ac.uk/explore/first-world-war", "gives": [1914, 1918], "read": "page", "says": "From 1914 to 1918, fighting took place across several continents ... It caused the disintegration of four empires - the Austro-Hungarian, German, Ottoman and Russian - and was a key factor in the outbreak of the Second World War (1939-45)." },
+    { "title": "HISTORY: World War I", "url": "https://www.history.com/topics/world-war-i/world-war-i-history", "gives": [1914, 1918], "read": "page", "says": "World War I, also known as the Great War, started in 1914 after the assassination of Archduke Franz Ferdinand of Austria. His murder escalated into a war across Europe that lasted until 1918. ... more than 16 million people—soldiers and civilians alike—were dead. ... by the Serbian nationalist Gavrilo Princip on June 28, 1914." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: World War I", "url": "https://en.wikipedia.org/wiki/World_War_I" }
+  ],
+  "checked": "2026-12-23"
+}

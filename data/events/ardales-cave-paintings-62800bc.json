@@ -1,0 +1,14 @@
+{
+  "year": -62800,
+  "when": { "to": -62800, "kind": "minimum", "method": "uranium-series", "certainty": "disputed" },
+  "label": "Ardales Cave Paintings",
+  "tier": "minor",
+  "desc": "Red paint in the Cueva de Ardales, Spain, was dated in 2018 to more than 64,800 years ago, long before modern humans reached Europe, which points to Neanderthal painters. A 2021 study confirmed that people put the paint there. The date is disputed, and critics argue that the same data better support an age of about 47,000 years.",
+  "choice": "We show the minimum age from the 2018 Science study, although a comment in the same journal argues that its data better support about 47,000 years.",
+  "sources": [
+    { "title": "Science: U-Th dating of carbonate crusts reveals Neandertal origin of Iberian cave art (2018)", "url": "https://doi.org/10.1126/science.aap7778", "gives": [-62800], "read": "abstract", "says": "cave art in Iberia is older than 64.8 thousand years (ka). This cave art is the earliest dated so far and predates, by at least 20 ka, the arrival of modern humans in Europe, which implies Neandertal authorship." },
+    { "title": "PNAS: The symbolic role of the underground world among Middle Paleolithic Neanderthals (2021)", "url": "https://doi.org/10.1073/pnas.2021495118", "read": "abstract", "says": "We confirm that the paintings are not the result of natural processes" },
+    { "title": "Science: Comment on “U-Th dating of carbonate crusts reveals Neandertal origin of Iberian cave art” (2018)", "url": "https://doi.org/10.1126/science.aau1371", "gives": [-45000], "read": "abstract", "argued": true, "says": "critical evaluation of their geochronological data seems to provide stronger support for an age of 47,000 years" }
+  ],
+  "checked": "2026-12-23"
+}

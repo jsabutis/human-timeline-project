@@ -1,0 +1,44 @@
+{
+  "year": 100,
+  "when": {
+    "kind": "range",
+    "from": 1,
+    "to": 100,
+    "method": "unstated",
+    "certainty": "approximate"
+  },
+  "label": "Pyramid of the Moon",
+  "tier": "minor",
+  "desc": "The Moon Pyramid, the second largest monument at Teotihuacan, began in the 1st century AD as the oldest major monument of the city and grew through seven buildings laid one over another. Inside were burials of sacrificed people and animals among rich offerings.",
+  "sources": [
+    {
+      "title": "ScienceDaily: Discoveries At Teotihuacan's Pyramid Of The Moon (1999)",
+      "url": "https://www.sciencedaily.com/releases/1999/09/990921071513.htm",
+      "gives": [
+        1,
+        100
+      ],
+      "read": "page",
+      "says": "there were thought to have been five phases to the Pyramid of the Moon, with phase one (dated in the 1st Century A.D.) being Teotihuacan's oldest major monument."
+    },
+    {
+      "title": "UNESCO World Heritage List: Pre-Hispanic City of Teotihuacan",
+      "url": "https://whc.unesco.org/en/list/414",
+      "says": "Built between the 1st and 7th centuries A.D., it is characterized by the vast size of its monuments, in particular, the Temple of Quetzalcoatl and the Pyramids of the Sun and the Moon",
+      "read": "page"
+    },
+    {
+      "title": "Ancient Mesoamerica: The Moon Pyramid Project and the Teotihuacan State Polity (2007)",
+      "url": "https://doi.org/10.1017/S0956536107000053",
+      "read": "abstract",
+      "says": "The Moon Pyramid is the second largest monument at Teotihuacan ... including seven overlapping monumental constructions and five burial complexes of sacrificed individuals and sacred animals associated with rich offerings."
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Pyramid of the Moon",
+      "url": "https://en.wikipedia.org/wiki/Pyramid_of_the_Moon"
+    }
+  ],
+  "checked": "2026-12-23"
+}

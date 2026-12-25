@@ -1,0 +1,46 @@
+/* /research/dates/: the blocks of the research page, two forms and a chart. */
+@import '../research/research.css';
+
+.d-body, .d-result { grid-column: 6 / span 7; min-width: 0; }
+.d-result { grid-column: 1 / -1; margin-top: 40px; }
+.d-result[hidden] { display: none; }
+.d-help { max-width: 36em; text-wrap: pretty; }
+.d-noscript { margin-top: 16px; }
+
+.d-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 20px 0 12px; }
+.d-field label { display: block; font: 500 13px/1.4 var(--mono); padding-bottom: 6px; }
+.d-field input {
+  width: 100%; min-height: 48px; padding: 0 12px; border: 1px solid var(--ink); border-radius: 0;
+  background: var(--ground); color: var(--ink); font: 500 17px/1.2 var(--mono);
+}
+.d-field input[aria-invalid='true'] { border: 2px solid var(--accent); }
+.d-error { color: var(--accent); }
+.d-error:not(:empty), .d-note:not(:empty), .d-warn:not(:empty) { margin-bottom: 12px; max-width: 36em; }
+.d-warn { font-weight: 600; }
+.d-sentence { margin: 4px 0 12px; max-width: 36em; }
+#conv-copy[hidden] { display: none; }
+#conv-copy + .d-help { margin-top: 20px; }
+
+.d-ranges { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.d-ranges h3 { font: 500 13px/1.4 var(--mono); padding-bottom: 8px; border-bottom: 1px solid var(--ink); }
+.d-ranges ul { list-style: none; }
+.d-ranges li { display: grid; grid-template-columns: 1fr auto; gap: 0 12px; padding: 8px 0; border-bottom: 1px solid var(--line); font: 500 14px/1.5 var(--mono); }
+.d-ranges li span { white-space: nowrap; }
+.d-bp { grid-column: 1; font-weight: 400; color: var(--muted); }
+.d-share { grid-column: 2; grid-row: 1; }
+
+.d-result figure { margin: 32px 0 20px; }
+.d-result figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); max-width: 46em; }
+#cal-chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+#cal-chart text { font: 400 12px var(--mono); fill: var(--muted); }
+#cal-chart .axis { fill: none; stroke: var(--ink); stroke-width: 1; }
+#cal-chart .band { fill: var(--line); }
+#cal-chart .curve { fill: none; stroke: var(--ink); stroke-width: 1.25; }
+#cal-chart .measured { fill: var(--line); stroke: var(--ink); stroke-width: 1; }
+#cal-chart .guide { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 2 4; }
+#cal-chart .all { fill: none; stroke: var(--ink); stroke-width: 1; }
+#cal-chart .in { fill: var(--accent); }
+#cal-chart .bar { fill: var(--ink); }
+
+@media (max-width: 899px) { .d-body { grid-column: 1 / -1; margin-top: 20px; } }
+@media (max-width: 599px) { .d-ranges, .d-fields { grid-template-columns: minmax(0, 1fr); } }

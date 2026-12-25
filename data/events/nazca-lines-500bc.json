@@ -1,0 +1,14 @@
+{
+  "year": -500,
+  "label": "Nazca Lines",
+  "tier": "major",
+  "desc": "Lines and figures scratched into the desert of southern Peru between about 500 BC and 500 AD, mostly by the Nazca culture. About 70 show animals and plants, among them a hummingbird and a spider, and some figures are up to 370 metres long. Their full shapes are best seen from the air.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Lines and Geoglyphs of Nasca and Palpa", "url": "https://whc.unesco.org/en/list/700", "gives": [-500, 500], "read": "page", "says": "These lines, which were scratched on the surface of the ground between 500 B.C. and A.D. 500" },
+    { "title": "HISTORY: Nazca Lines", "url": "https://www.history.com/articles/nazca-lines", "read": "page", "says": "Nazca Lines can only be fully appreciated when viewed from the air given their massive size. ... about 70 animals and plants, some of which measure up to 1,200 feet (370 meters) long. Examples include a spider, hummingbird, cactus plant, monkey ... Anthropologists believe the Nazca culture, which began around 100 B.C. and flourished from A.D. 1 to 700, created the majority of the Nazca Lines. The Chavin and Paracas cultures, which predate the Nazca, may have also created some of the geoglyphs." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Nazca lines", "url": "https://en.wikipedia.org/wiki/Nazca_lines" }
+  ],
+  "checked": "2026-12-23"
+}

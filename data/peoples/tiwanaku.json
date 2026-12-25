@@ -1,0 +1,16 @@
+{
+  "name": "Tiwanaku",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "A city beside Lake Titicaca, founded around AD 100, that led a wide area of the southern Andes. It was at its height from about 500 to 900 AD and collapsed soon after 1000.",
+  "sources": [
+    { "title": "PLOS ONE: The center cannot hold: A Bayesian chronology for the collapse of Tiwanaku (2023)", "url": "https://doi.org/10.1371/journal.pone.0288798", "gives": [100, 1050], "read": "full", "says": "Tiwanaku was founded around AD 100 and around AD 600, it became the region's principal destination for migrants. ... These results suggest a cascading breakdown of community practices and social networks that were physically anchored at Tiwanaku ... a rapid, city-wide collapse at ~AD 1010-1050" },
+    { "title": "UNESCO World Heritage List: Tiwanaku: Spiritual and Political Centre of the Tiwanaku Culture", "url": "https://whc.unesco.org/en/list/567", "read": "page", "says": "capital of a powerful pre-Hispanic empire that dominated a large area of the southern Andes and beyond, reached its apogee between 500 and 900 AD." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Tiwanaku", "url": "https://en.wikipedia.org/wiki/Tiwanaku" }
+  ],
+  "phases": [
+    { "from": 500, "to": 1000, "shape": [[-70.9, -14.9], [-68.8, -15], [-66.6, -17.2], [-66.9, -19.6], [-68.6, -21], [-70.2, -20.2], [-70.6, -18.4], [-71.6, -16.9]] }
+  ]
+}

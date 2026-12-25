@@ -1,0 +1,13 @@
+{
+  "year": -500,
+  "label": "Monte Albán",
+  "tier": "minor",
+  "desc": "A Zapotec city carved out of a mountain in Oaxaca, Mexico, founded around 500 BC, probably by households from villages in the valley. Its inscriptions record calendar dates and are early examples of writing in the Americas. A block with Olmec writing, found in Veracruz, is thought to be older.",
+  "sources": [
+    { "title": "Science: Residential Patterns at Monte Alban, Oaxaca, Mexico, by Winter (1974)", "url": "https://doi.org/10.1126/science.186.4168.981", "gives": [-500], "read": "abstract", "says": "Monte Alban was founded in period I (about 500 B.C.) probably by households from previously existing villages in the Valley of Oaxaca." },
+    { "title": "UNESCO World Heritage List: Historic Centre of Oaxaca and Archaeological Site of Monte Albán", "url": "https://whc.unesco.org/en/list/415", "read": "page", "says": "the terraces, dams, canals, pyramids and artificial mounds of Monte Albán were literally carved out of the mountain" },
+    { "title": "Latin American Antiquity: A Lunar Day Count at Monte Alban and the Chronology of Early and Middle Preclassic Zapotec Hieroglyphic Texts (ca. 496 to 221 BCE) (2026)", "url": "https://doi.org/10.1017/laq.2025.10148", "read": "abstract", "says": "This article identifies a lunar day count in Zapotec inscriptions at Monte Alban. The lunar records that are accompanied by dates in the Mesoamerican 52-year cycle" },
+    { "title": "Science: Oldest Writing in the New World (2006)", "url": "https://doi.org/10.1126/science.1131492", "read": "abstract", "says": "A block with a hitherto unknown system of writing has been found in the Olmec heartland of Veracruz, Mexico. ... places it in the early first millennium before the common era, the oldest writing in the New World, with features that firmly assign this pivotal development to the Olmec civilization" }
+  ],
+  "checked": "2026-12-23"
+}

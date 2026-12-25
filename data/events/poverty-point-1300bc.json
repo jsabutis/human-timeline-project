@@ -1,0 +1,15 @@
+{
+  "year": -1300,
+  "label": "Poverty Point",
+  "tier": "minor",
+  "desc": "Six concentric C-shaped earth ridges and several mounds in northeastern Louisiana, built by hunter, fisher and gatherer people. A 2023 study found that the earthworks went up in quick bursts around 1300 BC. The building took some five million hours of labour, and a trading network reached hundreds of miles from the site.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Monumental Earthworks of Poverty Point", "url": "https://whc.unesco.org/en/list/1435", "gives": [-1750, -1150], "read": "page", "says": "The complex comprises five mounds, six concentric semi-elliptical ridges separated by shallow depressions and a central plaza. It was created and used for residential and ceremonial purposes by a society of hunter fisher-gatherers between 3700 and 3100 BP." },
+    { "title": "American Antiquity: Chronological Hygiene and Bayesian Modeling of Poverty Point Sites in the Lower Mississippi Valley, circa 4200 to 3200 cal BP (2023)", "url": "https://doi.org/10.1017/aaq.2023.85", "gives": [-1350, -1250], "read": "full", "says": "the Poverty Point site earthworks developed through rapid, punctuated events occurring circa 3300 to 3200 cal BP." },
+    { "title": "National Park Service: Poverty Point National Monument", "url": "https://www.nps.gov/popo/index.htm", "read": "page", "says": "Poverty Point at its peak 3,000 years ago was part of an enormous trading network that stretched for hundreds of miles across the continent. It was - and is - also an engineering marvel, the product of five million hours of labor." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Poverty Point", "url": "https://en.wikipedia.org/wiki/Poverty_Point" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Upper Xingu towns",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "Towns with causeways and deep ditches in the southern Amazon, Kuhikugu among them, at their largest and densest between about 1200 and 1600. People had lived at some of the sites since about 450 BC. The Kuikuro, whose name comes from a village at Kuhikugu, live in the region today.",
+  "sources": [
+    { "title": "Science Advances: Intentional creation of carbon-rich dark earth soils in the Amazon (2023)", "url": "https://doi.org/10.1126/sciadv.adh8499", "read": "full", "says": "Thirty-seven available calibrated radiocarbon dates from five Upper Xingu archaeological sites (Ngokugu, Heulugihütü, Akagahütü, Kuhikugu, and Seku) range from 2400 cal BP to modern" },
+    { "title": "Science: Amazonia 1492: Pristine Forest or Cultural Parkland? (2003)", "url": "https://doi.org/10.1126/science.1086112", "gives": [1200, 1600], "read": "abstract", "says": "large, dense late-prehistoric settlements (circa 1200 to 1600 A.D.)" },
+    { "title": "Science: Pre-Columbian Urbanism, Anthropogenic Landscapes, and the Future of the Amazon (2008)", "url": "https://doi.org/10.1126/science.1159769", "read": "abstract", "says": "These societies were organized in articulated clusters, representing small independent polities, within a regional peer polity." },
+    { "title": "Instituto Socioambiental: Kuikuro, Indigenous Peoples in Brazil", "url": "https://pib.socioambiental.org/en/Povo:Kuikuro", "read": "page", "says": "The word ‘Kuikuro’ has a history. The name that Steinen heard and tried to record was that of a group living at the time in the Kuhikugu village ... They comprised a variety of structures including linear causeways along the margins of the main paths, central patios and deep ditches." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Kuhikugu", "url": "https://en.wikipedia.org/wiki/Kuhikugu" }
+  ],
+  "phases": [
+    { "from": 1200, "to": 1600, "shape": [[-54.1, -11.8], [-52.8, -11.7], [-52.3, -12.6], [-53, -13.4], [-54.1, -13]] }
+  ]
+}

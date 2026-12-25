@@ -1,0 +1,11 @@
+{
+  "year": -1500,
+  "label": "Ban Chiang",
+  "tier": "minor",
+  "desc": "A prehistoric settlement in northeast Thailand with what has been called Southeast Asia's earliest evidence of farming and of metalworking. Its dates are argued over. Older work put the first bronze there about 2000 BC, but a 2015 radiocarbon study placed the earliest dated burial around 1600 to 1450 BC and the arrival of bronze around 1000 BC.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Ban Chiang Archaeological Site", "url": "https://whc.unesco.org/en/list/575", "read": "page", "says": "Ban Chiang is considered the most important prehistoric settlement so far discovered in South-East Asia. ... The site presents the earliest evidence of farming in the region and of the manufacture and use of metals." },
+    { "title": "PLOS ONE: A New Chronology for the Bronze Age of Northeastern Thailand and Its Implications for Southeast Asian Prehistory (2015)", "url": "https://doi.org/10.1371/journal.pone.0137542", "gives": [-1600, -1450], "read": "full", "says": "It places the first evidence for bronze technology in about 2000 B.C. ... There is only one EP I burial, and it has been dated between 1600–1450 BC (at 68.2% probability). ... The transition from the late Neolithic to Bronze Age EP III took place between 1050–955 BC." }
+  ],
+  "checked": "2026-12-23"
+}

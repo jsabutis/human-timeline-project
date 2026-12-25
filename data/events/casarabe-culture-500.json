@@ -1,0 +1,13 @@
+{
+  "year": 500,
+  "label": "Casarabe Culture",
+  "tier": "minor",
+  "desc": "Settlements linked by causeways and canals spread across the Llanos de Mojos in the Bolivian Amazon, c. 500 to 1400 AD. Laser scanning published in 2022 revealed stepped platforms and two remarkably large sites of 147 and 315 hectares, a kind of low density urbanism that had not been recorded there before.",
+  "sources": [
+    { "title": "Nature: Lidar reveals pre-Hispanic low-density urbanism in the Bolivian Amazon (2022)", "url": "https://doi.org/10.1038/s41586-022-04780-4", "gives": [500, 1400], "read": "abstract", "says": "Here we present lidar data of sites belonging to the Casarabe culture (around AD 500 to AD 1400) ... revealing the presence of two remarkably large sites (147 ha and 315 ha) in a dense four-tiered settlement system. ... The civic-ceremonial architecture of these large settlement sites includes stepped platforms ... connected to lower-ranked sites by straight, raised causeways that stretch over several kilometres. Massive water-management infrastructure, composed of canals and reservoirs" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Llanos de Moxos (archaeology)", "url": "https://en.wikipedia.org/wiki/Casarabe_culture" }
+  ],
+  "checked": "2026-12-23"
+}

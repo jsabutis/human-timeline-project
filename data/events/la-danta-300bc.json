@@ -1,0 +1,16 @@
+{
+  "year": -300,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "La Danta",
+  "tier": "minor",
+  "desc": "A pyramid complex about 72 metres tall, with some 2.8 million cubic metres of fill, at the Maya city of El Mirador, Guatemala. Archaeologists estimate that building it took between 6 and 10 million days of labour. The year shown here is our estimate.",
+  "estimate": true,
+  "sources": [
+    { "title": "Ancient Mesoamerica: LiDAR analyses in the contiguous Mirador-Calakmul Karst Basin, Guatemala: an introduction to new perspectives on regional early Maya socioeconomic and political organization (2022)", "url": "https://doi.org/10.1017/s0956536122000244", "read": "full", "says": "Sites such as El Mirador, Tintal, Nakbe, and Balamnal became even more dominant by the early Late Preclassic period (ca. 300 b.c.) ... Estimates for the construction of Danta are between 6 and 10 million person-days of labor ... The pyramid of Danta (Figure 16b) located on the east side of the civic center of El Mirador consists of three continuous elevated platforms" },
+    { "title": "Mesoweb: El complejo piramidal La Danta, ejemplo del auge en El Mirador (2013)", "url": "http://www.mesoweb.com/publications/MMS/14_Suyuc-Hansen.pdf", "read": "page", "says": "con la parte más alta de aproximadamente 72 m de altura ... la cual representa aproximadamente 2,816,016 metros cúbicos de relleno" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: La Danta", "url": "https://en.wikipedia.org/wiki/La_Danta" }
+  ],
+  "checked": "2026-12-23"
+}

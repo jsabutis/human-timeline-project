@@ -1,0 +1,16 @@
+{
+  "name": "Fremont",
+  "group": "north-america",
+  "certainty": "approximate",
+  "desc": "People of Utah who mixed maize farming with hunting and gathering, north of the Ancestral Pueblo. A cooler, less steady climate made maize harder to grow around the time their farming ended.",
+  "sources": [
+    { "title": "U.S. National Park Service: Fremont Culture", "url": "https://www.nps.gov/care/learn/historyculture/fremont.htm", "gives": [300, 1300], "read": "page", "says": "who lived in the area from approximately 300-1300 Common Era (CE)." },
+    { "title": "Environmental Research Letters: Climate and growing season variability impacted the intensity and distribution of Fremont maize farmers during and after the Medieval Climate Anomaly based on a statistically downscaled climate model (2020)", "url": "https://doi.org/10.1088/1748-9326/aba57e", "read": "full", "says": "This transition of mean climatic state, punctuated by droughts, is associated with the decline of maize-farming occupations in the archaeological record." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Fremont culture", "url": "https://en.wikipedia.org/wiki/Fremont_culture" }
+  ],
+  "phases": [
+    { "from": 300, "to": 1300, "shape": [[-114.6, 41.6], [-111, 42.2], [-108.6, 40.8], [-108.8, 38.8], [-110.8, 38], [-113, 38], [-114.8, 39]] }
+  ]
+}

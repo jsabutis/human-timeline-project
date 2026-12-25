@@ -1,0 +1,17 @@
+{
+  "year": -1000,
+  "when": { "from": -1150, "to": -750, "kind": "range", "method": "radiocarbon", "certainty": "good" },
+  "label": "Teouma",
+  "tier": "minor",
+  "desc": "A cemetery of more than 25 people buried among Lapita pots, uncovered by quarrying in 2003 at Teouma on Efate, in central Vanuatu. It has proved one of the most significant discoveries for the colonisation of Remote Oceania. Three of the people, dated to about 3,100 to 2,700 years ago, had little to no Papuan ancestry, which suggests that Papuan ancestry reached the South Pacific later.",
+  "remains": { "kind": "sapiens", "by": "dna", "site": "Teouma, Efate, Vanuatu", "at": [168.4, -17.8], "found": 2003, "part": "A cemetery of more than 25 people", "dated": "direct", "with": "Lapita pots", "people": "lapita" },
+  "sources": [
+    { "title": "Antiquity: The Teouma Lapita site and the early human settlement of the Pacific Islands (2006)", "url": "https://doi.org/10.1017/s0003598x00094448", "read": "abstract", "says": "The Teouma site, on Efate in central Vanuatu, was uncovered during quarrying in 2003 and has proved to be one of the most significant discoveries to date for the colonisation of Remote Oceania. Not only did it bring to light a fine assemblage of the famously diagnostic Lapita ceramics, but a cemetery of more than 25 individuals along with the pots." },
+    { "title": "Nature: Genomic insights into the peopling of the Southwest Pacific (2016)", "url": "https://doi.org/10.1038/nature19844", "gives": [-1150, -750], "read": "abstract", "says": "Here we present genome-wide ancient DNA data from three individuals from Vanuatu (about 3,100-2,700 years before present) ... However, our finding that the ancient individuals had little to no Papuan ancestry implies that later human population movements spread Papuan ancestry through the South Pacific after the first peopling of the islands." },
+    { "title": "Nature (author manuscript): Genomic insights into the peopling of the Southwest Pacific (2016)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5515717/", "read": "full", "says": "three individuals from the Teouma site on Efate island, Vanuatu (Supplementary Information section 1), all directly radiocarbon dated to between 3110-2740 BP overlapping the Lapita period" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Teouma", "url": "https://en.wikipedia.org/wiki/Teouma" }
+  ],
+  "checked": "2026-12-24"
+}

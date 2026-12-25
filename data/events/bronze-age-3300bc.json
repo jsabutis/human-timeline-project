@@ -1,0 +1,15 @@
+{
+  "year": -3300,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Bronze Age",
+  "tier": "minor",
+  "desc": "Bronze, copper alloyed with tin or arsenic, comes into use for tools and weapons. The Bronze Age is counted from about 3300 BC in Southwest Asia and began at different times elsewhere. A piece of tin bronze foil from Serbia is older still, from the mid fifth millennium BC.",
+  "sources": [
+    { "title": "Zoological Research: Genomic analysis of indigenous goats in Southwest Asia reveals evidence of ancient adaptive introgression related to desert climate (2023)", "url": "https://doi.org/10.24272/j.issn.2095-8137.2022.242", "gives": [-3300, -990], "read": "full", "says": "Bronze Age (~3300–990 BC)" },
+    { "title": "Antiquity: Tainted ores and the rise of tin bronzes in Eurasia, c. 6500 years ago (2013)", "url": "https://doi.org/10.1017/s0003598x0004984x", "read": "abstract", "says": "a Vinča culture site in Serbia, recovered a piece of tin bronze foil from an occupation layer dated to the mid fifth millennium BC." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Bronze Age", "url": "https://en.wikipedia.org/wiki/Bronze_Age" }
+  ],
+  "checked": "2026-12-23"
+}

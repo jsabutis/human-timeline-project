@@ -1,0 +1,16 @@
+{
+  "name": "Hopewell",
+  "group": "north-america",
+  "certainty": "approximate",
+  "desc": "A web of communities joined by trade and by great earth enclosures along the Ohio River and its tributaries. Goods moved across much of the continent.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Hopewell Ceremonial Earthworks", "url": "https://whc.unesco.org/en/list/1689", "gives": [1, 400], "read": "page", "says": "monumental earthen enclosure complexes built between 2,000 and 1,600 years ago along the central tributaries of the Ohio River" },
+    { "title": "U.S. National Park Service: Hopewell Culture, history and culture", "url": "https://www.nps.gov/hocu/learn/historyculture/index.htm", "gives": [1, 400], "read": "page", "says": "flourished in the woodlands of eastern North America from 1 to 400 CE. ... a network of contacts with other groups, which stretched from the Atlantic coast to the Rocky Mountains." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Hopewell tradition", "url": "https://en.wikipedia.org/wiki/Hopewell_tradition" }
+  ],
+  "phases": [
+    { "from": 1, "to": 400, "shape": [[-92, 42], [-88, 42.6], [-82, 41.2], [-81.2, 39.2], [-84.5, 38.3], [-89.5, 37.6], [-92.3, 39.5]] }
+  ]
+}

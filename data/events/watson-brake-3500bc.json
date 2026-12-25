@@ -1,0 +1,15 @@
+{
+  "year": -3500,
+  "when": { "kind": "about", "method": "radiocarbon", "certainty": "good" },
+  "label": "Watson Brake",
+  "tier": "minor",
+  "desc": "An oval of 11 earth mounds joined by ridges in Louisiana, USA, where hunter-gatherers began small earthworks about 3500 BC. Larger mound building started about 3350 BC. It predates other known mound complexes with earthen enclosures in North America by 1,900 years.",
+  "sources": [
+    { "title": "American Antiquity: Watson Brake, a Middle Archaic Mound Complex in Northeast Louisiana (2005)", "url": "https://doi.org/10.2307/40035868", "gives": [-3500, -3000], "read": "abstract", "says": "minor earthworks were begun here at ca. 3500 B.C. in association with an oval arrangement of burned rock middens at the edge of a stream terrace. The full extent of the first earthworks is not yet known. Substantial moundraising began ca. 3350 B.C. and continued in stages until some time after 3000 B.C. when the site was abandoned." },
+    { "title": "Science: A Mound Complex in Louisiana at 5400-5000 Years Before the Present (1997)", "url": "https://doi.org/10.1126/science.277.5333.1796", "read": "abstract", "says": "An 11-mound site in Louisiana predates other known mound complexes with earthen enclosures in North America by 1900 years. ... the site was occupied by hunter-gatherers" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Watson Brake", "url": "https://en.wikipedia.org/wiki/Watson_Brake" }
+  ],
+  "checked": "2026-12-23"
+}

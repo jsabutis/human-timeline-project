@@ -1,0 +1,16 @@
+{
+  "name": "Paquimé",
+  "group": "north-america",
+  "certainty": "approximate",
+  "desc": "A town of many-storied adobe houses in Chihuahua, also called Casas Grandes. It linked the Pueblo world with the cities of Mesoamerica and was at its height in the 1300s and 1400s.",
+  "sources": [
+    { "title": "Antiquity: High levels of consanguinity in a child from Paquimé, Chihuahua, Mexico (2024)", "url": "https://doi.org/10.15184/aqy.2024.94", "gives": [1200, 1450], "read": "full", "says": "Paquimé dates to AD 1200–1450 and was made primarily of adobe architecture" },
+    { "title": "UNESCO World Heritage List: Archaeological Zone of Paquimé, Casas Grandes", "url": "https://whc.unesco.org/en/list/560", "read": "page", "says": "which reached its apogee in the 14th and 15th centuries, played a key role in trade and cultural contacts between the Pueblo culture of the south-western United States and northern Mexico and the more advanced civilizations of Mesoamerica." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Casas Grandes", "url": "https://en.wikipedia.org/wiki/Casas_Grandes" }
+  ],
+  "phases": [
+    { "from": 1200, "to": 1450, "shape": [[-108.8, 30.7], [-107.2, 30.7], [-106.8, 29.6], [-107.8, 29], [-108.8, 29.6]] }
+  ]
+}

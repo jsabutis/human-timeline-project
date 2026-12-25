@@ -1,0 +1,15 @@
+{
+  "year": -2070,
+  "when": { "from": -2070, "to": -1900, "kind": "range", "method": "unstated", "certainty": "disputed" },
+  "label": "Xia Dynasty",
+  "tier": "major",
+  "desc": "China's first dynasty in traditional history, dated by a government chronology project to about 2070 to 1600 BC. A 2016 study of a great flood on the Yellow River would put its start nearer 1900 BC, and links it with the Bronze Age Erlitou culture. Whether the Xia existed at all is still argued over.",
+  "sources": [
+    { "title": "Journal of East Asian Archaeology: The Xia-Shang-Zhou Chronology Project: Methodology and Results, by Li Xueqin (2002)", "url": "https://doi.org/10.1163/156852302322454585", "gives": [-2070, null], "read": "abstract", "says": "the beginning of Xia and that of Shang are dated to ca. 2070 BC and ca. 1600 BC respectively" },
+    { "title": "Science: Outburst flood at 1920 BCE supports historicity of China’s Great Flood and the Xia dynasty (2016)", "url": "https://doi.org/10.1126/science.aaf0842", "gives": [-1900], "read": "abstract", "says": "the historicity of the flood and Xia remain controversial. ... This would place the beginning of Xia at ~1900 BCE, several centuries later than traditionally thought. ... supports hypotheses that the primary state-level society of the Erlitou culture is an archaeological manifestation of the Xia dynasty." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Xia dynasty", "url": "https://en.wikipedia.org/wiki/Xia_dynasty" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,15 @@
+{
+  "year": -600,
+  "label": "Dong Son Culture",
+  "tier": "minor",
+  "desc": "A Bronze Age culture of the first millennium BC in northern Vietnam. It is renowned for its large ceremonial bronze drums. The earliest type of drum, from the 4th and 3rd centuries BC, is concentrated in northern Vietnam and southern China.",
+  "sources": [
+    { "title": "The Oxford Handbook of Early Southeast Asia: The Dong Son Culture of Vietnam (2022)", "url": "https://doi.org/10.1093/oxfordhb/9780199355358.013.28", "gives": [-1000, -1], "read": "abstract", "says": "the Dongson Culture, which dates to the first millennium BC and is located in the northern region of present-day Vietnam. Renowned for its large, ceremonial bronze drums" },
+    { "title": "University of Tokyo archaeology bulletin: The Distribution of Bronze Drums of the Heger I and Pre-I Types: Temporal Changes and Historical Background (2010)", "url": "https://doi.org/10.15083/00027609", "read": "abstract", "says": "The drums of phase 0 (4th ~ 3rd c. B.C.) concentrate in Southern China and Northern Vietnam." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Dong Son drum", "url": "https://en.wikipedia.org/wiki/Dong_Son_drum" },
+    { "title": "Wikipedia: Dong Son culture", "url": "https://en.wikipedia.org/wiki/Dong_Son_culture" }
+  ],
+  "checked": "2026-12-23"
+}

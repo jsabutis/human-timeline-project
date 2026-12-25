@@ -1,0 +1,11 @@
+{
+  "year": 1215,
+  "label": "Magna Carta",
+  "tier": "major",
+  "desc": "English barons pressed King John to accept a charter limiting royal power, sealed at Runnymede in June 1215. It said that the monarch was subject to the law. Pope Innocent III annulled it about ten weeks later.",
+  "sources": [
+    { "title": "Salisbury Cathedral: Magna Carta", "url": "https://salisburycathedral.org.uk/discover/magna-carta/", "read": "page", "says": "Magna Carta limited the powers of the monarchy. It said that the King or Queen was subject to the law" },
+    { "title": "US National Archives: Magna Carta", "url": "https://www.archives.gov/exhibits/featured-documents/magna-carta", "gives": [1215], "read": "page", "says": "On June 15, 1215, in a field at Runnymede, King John affixed his seal to Magna Carta. ... Just 10 weeks later, Pope Innocent III nullified the agreement" }
+  ],
+  "checked": "2026-12-23"
+}

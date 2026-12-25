@@ -1,0 +1,16 @@
+{
+  "name": "Igbo-Ukwu",
+  "group": "west-africa",
+  "certainty": "approximate",
+  "desc": "A center in southeastern Nigeria known for beads and for bronzes with extremely fine designs, in an advanced society that traded over long distances. Its finds have been dated to the ninth century.",
+  "sources": [
+    { "title": "Oxford Research Encyclopedia of African History: Igbo-Ukwu (2019)", "url": "https://doi.org/10.1093/acrefore/9780190277734.013.585", "gives": [800, 900], "read": "abstract", "says": "the materials unearthed at the ancient settlement are confirmation of the antiquity of an advanced civilization and its participation in regional and long-distance trade, including the medieval era trans-Saharan trade. ... The Igbo-Ukwu archeological discoveries dated to the 9th century" },
+    { "title": "African Archaeological Review: Igbo-Ukwu at 50: A Symposium on Recent Archaeological Research and Analysis (2022)", "url": "https://doi.org/10.1007/s10437-022-09495-5", "read": "full", "says": "textile analysis, chemical analyses of glass, and carnelian beads ... produce the ultrafine-gauge designs on Igbo-Ukwu bronzes" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Igbo-Ukwu", "url": "https://en.wikipedia.org/wiki/Igbo-Ukwu" }
+  ],
+  "phases": [
+    { "from": 850, "to": 900, "shape": [[6.3, 6.6], [7.4, 6.8], [7.9, 6], [7.2, 5.2], [6.3, 5.6]] }
+  ]
+}

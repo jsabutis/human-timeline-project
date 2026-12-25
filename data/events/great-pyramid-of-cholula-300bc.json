@@ -1,0 +1,14 @@
+{
+  "year": -300,
+  "label": "Great Pyramid of Cholula",
+  "tier": "minor",
+  "desc": "Building at Cholula in Puebla, Mexico, is thought to have begun around 300 BC. The result is the largest pyramid on the planet, with a base four times that of the Great Pyramid at Giza and nearly twice its volume. A church now stands on top of it.",
+  "sources": [
+    { "title": "Ancient Mesoamerica: Reinterpreting the Great Pyramid of Cholula, Mexico (1996)", "url": "https://doi.org/10.1017/s0956536100001255", "read": "abstract", "says": "The Great Pyramid of Cholula is both the largest and oldest continuously occupied building in Mesoamerica. Initial occupation of the ceremonial precinct began in the Late Formative period, and the first building stage of the pyramid dates to the Terminal Formative. ... the church atop the pyramid mound" },
+    { "title": "BBC Future: The giant pyramid hidden inside a mountain", "url": "https://www.bbc.com/future/article/20160812-the-giant-pyramid-hidden-inside-a-mountain", "gives": [-300], "read": "page", "says": "it’s the largest pyramid on the planet, with a base four times larger than the Great Pyramid at Giza and nearly twice the volume. ... It’s thought construction began around 300 BC" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Great Pyramid of Cholula", "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Cholula" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Dene journey south",
+  "kind": "people",
+  "certainty": "approximate",
+  "desc": "Ancestors of the Navajo and Apache left the subarctic forests of Canada and moved south over many generations. Moccasins in Utah caves of the 1200s resemble those of northern Dene makers.",
+  "sources": [
+    { "title": "Proceedings of the National Academy of Sciences: Spatiotemporal distribution of the North American Indigenous population prior to European contact (2025)", "url": "https://doi.org/10.1073/pnas.2419454122", "gives": [950, null], "read": "full", "says": "It was ~950 CE that Athabascan-speaking foragers migrated from southwest Alaska (44), through the Rocky Mountains into the American southwest and southern Plains, becoming the Navajo (Dené) and Apache." },
+    { "title": "Journal of Anthropological Research: The Navajo Depopulation of Dinétah (2008)", "url": "https://doi.org/10.3998/jar.0521004.0064.404", "gives": [null, 1500], "read": "abstract", "says": "there is abundant evidence of an intensive and extensive Navajo occupation of the area in the 1500s-1700s." },
+    { "title": "COMPASS: Recent Analyses of Fibre Perishables from Promontory Caves, UT (2018)", "url": "https://doi.org/10.29173/comp50", "read": "abstract", "says": "the thirteenth century inhabitants of the Promontory Caves have ties to Northern Dene language-speakers ... focused on the similarities between Northern Dene and Promontory moccasins" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Navajo", "url": "https://en.wikipedia.org/wiki/Navajo" }
+  ],
+  "lines": [
+    [[-126, 60, 950], [-117, 55, 1055], [-112, 49.5, 1160], [-112.5, 41.3, 1317], [-108.5, 36.8, 1500]]
+  ]
+}

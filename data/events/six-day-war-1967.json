@@ -1,0 +1,10 @@
+{
+  "year": 1967,
+  "label": "Six-Day War",
+  "tier": "minor",
+  "desc": "Between 5 and 10 June, Israel defeats Egypt, Jordan and Syria. It takes the Sinai Peninsula, the Gaza Strip, the West Bank, East Jerusalem and the Golan Heights.",
+  "sources": [
+    { "title": "Office of the Historian: The 1967 Arab-Israeli War", "url": "https://history.state.gov/milestones/1961-1968/arab-israeli-war-1967", "gives": [1967], "read": "page", "says": "The 1967 Arab-Israeli War ... Between June 5 and June 10, Israel defeated Egypt, Jordan, and Syria and occupied the Sinai Peninsula, the Gaza Strip, the West Bank, East Jerusalem, and the Golan Heights." }
+  ],
+  "checked": "2026-12-23"
+}

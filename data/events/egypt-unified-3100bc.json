@@ -1,0 +1,16 @@
+{
+  "year": -3100,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Egypt Unified",
+  "tier": "minor",
+  "desc": "Around 3100 BC, at the end of the fourth millennium, Upper and Lower Egypt come under a single rule, which tradition credits to King Menes. The palette of King Narmer, showing victories over the north, is the most important evidence for it. The Egypt of the dynasties that grows from it lasts for about three thousand years and becomes the longest lasting civilisation known.",
+  "sources": [
+    { "title": "Nature: Whole-genome ancestry of an Old Kingdom Egyptian (2025)", "url": "https://doi.org/10.1038/s41586-025-09195-5", "gives": [-3200, -3000], "read": "full", "says": "the Egyptian Dynastic civilization (approximately 3150–30 bce ) developed monumental architecture, sophisticated technology and relatively stable belief systems, becoming the longest-lasting civilization known. Following the political unification of the northern and southern regions of Egypt (Lower and Upper Egypt) at the end of the fourth millennium bce" },
+    { "title": "HISTORY: Ancient Egypt", "url": "https://www.history.com/articles/ancient-egypt", "read": "page", "says": "King Menes would subdue the north and unify the country, becoming the first king of the first dynasty." },
+    { "title": "Global Egyptian Museum: Narmer Palette, JE 32169", "url": "https://www.globalegyptianmuseum.org/record.aspx?id=15311", "read": "page", "says": "This palette commemorates the victories of King Narmer, who came from the south of Egypt to invade the Delta in about 3000 BC. It represents the most important evidence that the first political unification in the history of mankind occurred in Egypt." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Narmer", "url": "https://en.wikipedia.org/wiki/Narmer" }
+  ],
+  "checked": "2026-12-23"
+}

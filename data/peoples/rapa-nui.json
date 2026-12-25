@@ -1,0 +1,17 @@
+{
+  "name": "Rapa Nui",
+  "group": "southeast-asia",
+  "certainty": "approximate",
+  "desc": "Polynesian people of Easter Island, who settled it about 1200 AD. They built shrines and raised the enormous stone figures known as moai.",
+  "sources": [
+    { "title": "Science: Late Colonization of Easter Island (2006)", "url": "https://doi.org/10.1126/science.1121879", "gives": [1200, null], "read": "abstract", "says": "the island was colonized late, about 1200 A.D. Substantial ecological impacts and major cultural investments in monumental architecture and statuary thus began soon after initial settlement." },
+    { "title": "Nature: Native American gene flow into Polynesia predating Easter Island settlement (2020)", "url": "https://doi.org/10.1038/s41586-020-2487-2", "gives": [null, 2026], "read": "full", "says": "increases in present-day Rapanui individuals" },
+    { "title": "UNESCO World Heritage List: Rapa Nui National Park", "url": "https://whc.unesco.org/en/list/715", "read": "page", "says": "this society built shrines and erected enormous stone figures known as moai" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Rapa Nui people", "url": "https://en.wikipedia.org/wiki/Rapa_Nui_people" }
+  ],
+  "phases": [
+    { "from": 1200, "to": 2026, "sea": true, "shape": [[-111.6, -25.6], [-109.4, -24.8], [-107.2, -25.8], [-107.4, -28.4], [-109.6, -29.2], [-111.4, -28]] }
+  ]
+}

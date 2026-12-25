@@ -1,0 +1,37 @@
+{
+  "year": 850,
+  "label": "Chan Chan",
+  "tier": "minor",
+  "desc": "The adobe capital of the Chimú on the north coast of Peru, flourishing from the 9th century until the Inca conquest around 1470. It was the largest city in pre-Columbian America, divided into nine citadels or palaces.",
+  "sources": [
+    {
+      "title": "SPAL: Los depósitos y las áreas de almacenamiento en la urbe Chimú: Chan Chan, Trujillo, Perú (2021)",
+      "url": "https://doi.org/10.12795/spal.2021.i30.12",
+      "gives": [
+        800,
+        1470
+      ],
+      "read": "full",
+      "says": "Fue la capital del imperio Chimú, asociada con el Periodo Intermedio Tardío (siglos IX y XV) y su desarrollo se vio culminado por la conquista de los incas, alrededor del año 1470 d.C."
+    },
+    {
+      "title": "UNESCO World Heritage List: Chan Chan Archaeological Zone",
+      "url": "https://whc.unesco.org/en/list/366",
+      "says": "The planning of this huge city, the largest in pre-Columbian America, reflects a strict political and social strategy, marked by the city's division into nine 'citadels' or 'palaces' forming autonomous units.",
+      "read": "page"
+    },
+    {
+      "title": "Proceedings of the National Academy of Sciences: The earliest adobe monumental architecture in the Americas (2021)",
+      "url": "https://doi.org/10.1073/pnas.2102941118",
+      "read": "abstract",
+      "says": "From Moche pyramids and the ancient city of Chan Chan in pre-Hispanic times ... adobe has been a central component in Andean architecture."
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Chan Chan",
+      "url": "https://en.wikipedia.org/wiki/Chan_Chan"
+    }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,31 @@
+{
+  "year": 1870,
+  "label": "Franco-Prussian War",
+  "tier": "minor",
+  "desc": "Prussia and its German allies fought France in 1870 and 1871, and the war ended with German unity under Prussian leadership and a French republic. France lost Alsace and Lorraine, and many there hoped for revenge.",
+  "sources": [
+    {
+      "title": "Frontiers of Neurology and Neuroscience: Neurology and Neurologists during the Franco-Prussian War (1870 to 1871) (2016)",
+      "url": "https://doi.org/10.1159/000442595",
+      "gives": [
+        1870,
+        1871
+      ],
+      "read": "abstract",
+      "says": "The Franco-Prussian War (1870-1871) ended with the firm establishment of the French Republic and with German unity under Prussian leadership."
+    },
+    {
+      "title": "German History in Documents and Images: Bismarckian Germany, introduction",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/introduction",
+      "says": "Bismarck encouraged France to redirect its feelings of revanche over the loss of Alsace and Lorraine into colonial expansion.",
+      "read": "page"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Franco-Prussian War",
+      "url": "https://en.wikipedia.org/wiki/Franco-Prussian_War"
+    }
+  ],
+  "checked": "2026-12-23"
+}

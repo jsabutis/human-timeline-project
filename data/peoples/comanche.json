@@ -1,0 +1,18 @@
+{
+  "name": "Comanche",
+  "group": "north-america",
+  "certainty": "approximate",
+  "desc": "Horse riders who split from the Shoshone and ruled the southern Plains by trade, raids and diplomacy. The last free bands moved to a reservation in 1875, and the Comanche Nation is based in Lawton, Oklahoma.",
+  "choice": "The Comanche Empire ends its story at the defeat of 1875, but the Oklahoma Historical Society shows the Comanche Nation today, so these dates run to the present.",
+  "sources": [
+    { "title": "The Comanche Empire (Yale University Press)", "url": "https://doi.org/10.12987/9780300145137", "gives": [1700, null], "read": "abstract", "says": "In the eighteenth and early nineteenth centuries, a Native American empire rose to dominate ... This powerful empire, built by the Comanche Indians ... why they fell to defeat in 1875." },
+    { "title": "Oklahoma Historical Society: Comanche", "url": "https://www.okhistory.org/publications/enc/entry?entry=CO033", "gives": [null, 2026], "read": "page", "says": "The Comanche Nation of Oklahoma is headquartered in Lawton and had approximately ten thousand members in 2003. ... It was not until 1875, with the arrival of the Kwahada Comanches, under Quanah Parker, that most of the Comanches inhabited the reservation." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Comanche", "url": "https://en.wikipedia.org/wiki/Comanche" }
+  ],
+  "phases": [
+    { "from": 1700, "to": 1875, "shape": [[-104.6, 37.8], [-100.4, 37.8], [-98, 34.6], [-98.2, 31.4], [-100, 30.2], [-102.6, 31.4], [-104.4, 34]] },
+    { "from": 1876, "to": 2026, "shape": [[-99.4, 35.2], [-98, 35.2], [-97.9, 34.1], [-99.2, 34.3]] }
+  ]
+}

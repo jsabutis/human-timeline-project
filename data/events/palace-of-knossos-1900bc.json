@@ -1,0 +1,15 @@
+{
+  "year": -1900,
+  "label": "Palace of Knossos",
+  "tier": "minor",
+  "desc": "Knossos was the major centre of the Minoan civilisation on Crete, a town of perhaps 20,000 to 25,000 people at its height. The first Cretan palaces rose in the 19th century BC, and palatial sites stayed in use until about 1100 BC. They were hubs of government, trade and religion, with advanced architecture and vivid frescoes.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Minoan Palatial Centres", "url": "https://whc.unesco.org/en/list/1733", "gives": [-1900, -1100], "read": "page", "says": "This serial property comprises six archaeological sites on Crete dating from 1900 to 1100 BCE. ... The palatial centres served as administrative, economic, and religious hubs, featuring advanced architecture, urban planning, and vibrant frescoes." },
+    { "title": "Nature Ecology & Evolution: Ancient DNA reveals admixture history and endogamy in the prehistoric Aegean (2023)", "url": "https://doi.org/10.1038/s41559-022-01952-3", "gives": [-1900, -1800], "read": "full", "says": "With the emergence of the first palaces during the nineteenth century bc in the Middle Minoan period" },
+    { "title": "PLOS ONE: Second Intermediate Period date for the Thera (Santorini) eruption and historical implications (2022)", "url": "https://doi.org/10.1371/journal.pone.0274835", "read": "full", "says": "a time when its major center at Knossos perhaps had a population of 20,000–25,000 people" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Knossos", "url": "https://en.wikipedia.org/wiki/Knossos" }
+  ],
+  "checked": "2026-12-23"
+}

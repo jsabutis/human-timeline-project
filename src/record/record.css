@@ -1,0 +1,74 @@
+/* Record pages. The header, footer, blocks and buttons are those of the other pages. */
+@import '../pages/pages.css';
+
+.r-hero { display: grid; grid-template-columns: repeat(12, 1fr); gap: 0 28px; padding-top: clamp(120px, 18vh, 180px); container-type: inline-size; }
+.r-hero > * { grid-column: 1 / -1; }
+.r-type { font: 400 13px/1.4 var(--mono); color: var(--muted); margin-bottom: 14px; }
+/* One line, sized from the set width of the name (--em). */
+.r-hero h1 {
+  font: 600 clamp(18px, calc(100cqi / var(--em) * 0.98), 112px) / 0.98 var(--sans);
+  letter-spacing: -0.045em; margin-left: -0.04em; white-space: nowrap;
+}
+
+.facts { grid-column: 1 / span 4; align-self: start; margin-top: clamp(40px, 6vw, 72px); border-top: 1px solid var(--ink); }
+.facts div { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.facts dt { font: 400 13px/1.4 var(--mono); color: var(--muted); }
+.facts dd { margin-top: 4px; text-wrap: pretty; }
+.facts .r-date { font: 500 20px/1.35 var(--mono); letter-spacing: -0.03em; }
+.r-text { grid-column: 6 / span 7; margin-top: clamp(40px, 6vw, 72px); }
+.r-text p { font-size: 21px; line-height: 1.5; max-width: 34em; text-wrap: pretty; }
+.r-text p.r-note { font-size: 16px; color: var(--muted); margin-top: 1em; }
+.r-links { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; margin-top: 28px; }
+
+.r-body, .r-remains { grid-column: 6 / span 7; min-width: 0; }
+
+/* The remains block. Its rows are the .keys rows of the other pages, set as wide as Sources. */
+.r-related { display: flex; flex-wrap: wrap; gap: 0 18px; list-style: none; }
+.r-related li { max-width: 100%; }
+.r-related a {
+  display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; max-width: 100%;
+  text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px;
+}
+/* The thicker rule is the whole change on hover: the red on this ground is under 7:1. */
+.keys .r-related a:hover { color: var(--ink); text-decoration-thickness: 3px; text-underline-offset: 5px; }
+.kind + .kind { margin-top: 40px; }
+.r-body h3 { font: 500 13px/1.4 var(--mono); padding-bottom: 10px; border-bottom: 1px solid var(--ink); }
+.refs { list-style: none; }
+.refs li { padding: 14px 0 8px; border-bottom: 1px solid var(--line); }
+.ct, .ct-url { display: block; text-wrap: pretty; }
+.ct-url { font: 400 13px/1.6 var(--mono); overflow-wrap: anywhere; }
+.ref a { display: block; padding: 12px 0; min-height: 44px; text-underline-offset: 3px; }
+.ref a:hover { color: var(--accent); }
+.ref a:focus-visible { outline-offset: -2px; }
+
+.r-differ { max-width: 36em; margin-bottom: 32px; padding-bottom: 20px; border-bottom: 1px solid var(--line); text-wrap: pretty; }
+.r-read { font-size: 14px; color: var(--muted); text-wrap: pretty; }
+
+.passage summary {
+  display: inline-flex; align-items: center; gap: 10px; min-height: 44px; min-width: 44px; cursor: pointer;
+  font: 500 13px/1 var(--mono); list-style: none;
+}
+.passage summary::-webkit-details-marker { display: none; }
+/* A plus that turns to a minus, drawn as two rules */
+.passage summary::before {
+  content: ''; width: 11px; height: 11px;
+  background: linear-gradient(var(--ink) 0 0) center / 11px 1px no-repeat, linear-gradient(var(--ink) 0 0) center / 1px 11px no-repeat;
+}
+.passage[open] summary::before { background: linear-gradient(var(--ink) 0 0) center / 11px 1px no-repeat; }
+.passage summary:hover { color: var(--accent); }
+.passage blockquote { border-left: 2px solid var(--accent); padding: 2px 0 2px 16px; margin: 4px 0 10px; max-width: 36em; }
+.passage-by { font-size: 14px; color: var(--muted); padding-bottom: 10px; }
+
+.r-advice { max-width: 36em; margin-bottom: 32px; text-wrap: pretty; }
+.style { padding-bottom: 24px; }
+.style .cite-text { padding: 14px 0; }
+.files { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; border-top: 1px solid var(--ink); padding-top: 20px; }
+
+@media (max-width: 899px) {
+  .r-hero { display: block; }
+  .r-text p { font-size: 18px; }
+  .r-body { margin-top: 20px; }
+}
+
+/* .btn sets a display, which would beat the hidden attribute. */
+.copy[hidden] { display: none; }

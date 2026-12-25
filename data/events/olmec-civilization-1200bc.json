@@ -1,0 +1,15 @@
+{
+  "year": -1200,
+  "label": "Olmec Civilization",
+  "tier": "major",
+  "desc": "An early major Mesoamerican civilisation of the Gulf Coast lowlands of Mexico, beginning about 1200 BC. The Olmec are best known for their colossal stone heads. San Lorenzo in Veracruz was at its height from about 1150 to 900 BC and La Venta in Tabasco from about 900 to 500 BC. The central rectangular space at San Lorenzo may have supplied the plan for later ceremonial sites.",
+  "sources": [
+    { "title": "Science: Olmec Civilization, Veracruz, Mexico: Dating of the San Lorenzo Phase (1967)", "url": "https://doi.org/10.1126/science.155.3768.1399", "gives": [-1200, -900], "read": "abstract", "says": "Five of six radiocarbon dates for the San Lorenzo phase fall within the 1200-900 B.C. span. The San Lorenzo phase therefore marks the beginning of Olmec civilization" },
+    { "title": "Nature Human Behaviour: Origins and spread of formal ceremonial complexes in the Olmec and Maya regions revealed by airborne lidar (2021)", "url": "https://doi.org/10.1038/s41562-021-01218-1", "read": "abstract", "says": "the earlier Olmec centre of San Lorenzo had a central rectangular space, which possibly provided the spatial template for later sites." },
+    { "title": "National Geographic Education: Olmec Civilization", "url": "https://education.nationalgeographic.org/resource/olmec-civilization/", "read": "page", "says": "The Olmec colossal heads are the most famous artifacts left behind by the Olmec civilization. ... San Lorenzo, about 56 kilometers (35 miles) south of the Gulf of Mexico in the modern Mexican state of Veracruz, was at its height around 1150 to 900 B.C.E. ... in the modern Mexican state of Tabasco, reached its height in about 900–500 B.C.E." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Olmecs", "url": "https://en.wikipedia.org/wiki/Olmecs" }
+  ],
+  "checked": "2026-12-23"
+}

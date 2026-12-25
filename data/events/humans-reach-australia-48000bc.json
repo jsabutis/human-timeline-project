@@ -1,0 +1,14 @@
+{
+  "year": -48000,
+  "when": { "kind": "about", "method": "unstated", "certainty": "disputed" },
+  "label": "Humans Reach Australia",
+  "tier": "minor",
+  "desc": "Modern humans reached the ice age continent of Australia and New Guinea by a series of sea crossings through the islands of Indonesia. The date is disputed. Excavations at Madjedbebe point to about 65,000 years ago, while other researchers do not accept an age much above 50,000.",
+  "choice": "We place the arrival at the lower figure, because a 2018 PNAS review finds an age above 50,000 years at Madjedbebe unlikely to be valid.",
+  "sources": [
+    { "title": "Scientific Reports: Early human settlement of Sahul was not an accident (2019)", "url": "https://doi.org/10.1038/s41598-019-42946-9", "gives": [-48000], "read": "full", "says": "anatomically modern humans had the capacity to plan and make open-sea voyages lasting several days by at least 50,000 years ago." },
+    { "title": "Nature: Human occupation of northern Australia by 65,000 years ago (2017)", "url": "https://doi.org/10.1038/nature22968", "gives": [-63000], "read": "abstract", "says": "Human occupation began around 65,000 years ago" },
+    { "title": "PNAS: When did Homo sapiens first reach Southeast Asia and Sahul (2018)", "url": "https://doi.org/10.1073/pnas.1808385115", "read": "abstract", "argued": true, "says": "We find that an age estimate of >50 ka for this site is unlikely to be valid." }
+  ],
+  "checked": "2026-12-23"
+}

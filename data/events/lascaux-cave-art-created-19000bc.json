@@ -1,0 +1,13 @@
+{
+  "year": -19000,
+  "when": { "from": -19500, "to": -19000, "kind": "range", "method": "radiocarbon", "certainty": "good" },
+  "label": "Lascaux Cave Art Created",
+  "tier": "major",
+  "desc": "Nearly 2,000 figures of horses, stags, bulls, other animals and signs cover a cave in the Dordogne, France, found in 1940. Dates published in 2019 put the people who used the cave about 21,000 years ago, several thousand years before the dates obtained in earlier work.",
+  "sources": [
+    { "title": "Paléo: Twenty years on, a new date with Lascaux. Reassessing the chronology of the cave’s Paleolithic occupations through new 14C AMS dating (2019)", "url": "https://doi.org/10.4000/paleo.4558", "gives": [-19500, -19000], "read": "abstract", "says": "the other four produced reliable and highly comparable measurements centered on a 14C age of 17,600 uncal. BP (21.5-21 cal ka BP)." },
+    { "title": "Bradshaw Foundation: Cave art paintings of the Lascaux Cave", "url": "https://www.bradshawfoundation.com/lascaux/index.php", "read": "page", "says": "The cave contains nearly 2,000 figures, which can be grouped into three main categories - animals, human figures and abstract signs." },
+    { "title": "UNESCO World Heritage List: Prehistoric Sites and Decorated Caves of the Vézère Valley", "url": "https://whc.unesco.org/en/list/85", "read": "page", "says": "those of the Lascaux Cave, whose discovery in 1940 was of great importance for the history of prehistoric art." }
+  ],
+  "checked": "2026-12-23"
+}

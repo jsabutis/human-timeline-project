@@ -1,0 +1,11 @@
+{
+  "year": -3750,
+  "when": { "from": -3800, "to": -3600, "kind": "range", "method": "unstated", "certainty": "approximate" },
+  "label": "Cueva de Menga",
+  "tier": "minor",
+  "desc": "A great dolmen at Antequera in southern Spain, built between about 3800 and 3600 BC. Its largest capstone weighs about 150 tonnes, the heaviest stone known to have been moved by megalith builders in Iberia. Its long axis points at a nearby mountain, La Peña de los Enamorados.",
+  "sources": [
+    { "title": "Science Advances: Early science and colossal stone engineering in Menga, a Neolithic dolmen (Antequera, Spain) (2024)", "url": "https://doi.org/10.1126/sciadv.adp1295", "gives": [-3800, -3600], "read": "full", "says": "Menga is the oldest of the great dolmens in Iberia (approximately 3800 to 3600 BCE). Menga's capstone #5 weighing 150 tons is the largest stone ever moved in Iberia as part of the megalithic phenomenon ... The longitudinal axis of Menga, closest to its axis of symmetry, is oriented toward La Peña de los Enamorados northern cliff" }
+  ],
+  "checked": "2026-12-23"
+}

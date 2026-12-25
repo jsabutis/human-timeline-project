@@ -1,0 +1,16 @@
+{
+  "name": "Manteño",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "Towns and traders of the Ecuadorian coast in the centuries before the Spanish came. Ancient DNA from Salango links them to people who lived there two thousand years ago.",
+  "sources": [
+    { "title": "PNAS Nexus: Ancient Ecuadorian genomes reveal millennia of genetic continuity on the Pacific Coast of South America (2026)", "url": "https://doi.org/10.1093/pnasnexus/pgag323", "gives": [650, 1530], "read": "full", "says": "the Integration period Manteño culture (ca. 650–1,530 CE)" },
+    { "title": "Nature Communications: Ancient DNA and spatial modeling reveal a pre-Inca trans-Andean parrot trade (2026)", "url": "https://doi.org/10.1038/s41467-026-69167-9", "gives": [600, 1530], "read": "full", "says": "The Manteño-Huancavilca culture (600–1530 CE), centered around the modern city of Manta on the south-central coast of Ecuador" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Manteño-Huancavilca culture", "url": "https://en.wikipedia.org/wiki/Mante%C3%B1o-Huancavilca_culture" }
+  ],
+  "phases": [
+    { "from": 850, "to": 1530, "shape": [[-81.2, -2.7], [-81.1, -0.9], [-80.4, -0.2], [-79.9, -0.8], [-79.9, -2.4], [-80.3, -2.9]] }
+  ]
+}

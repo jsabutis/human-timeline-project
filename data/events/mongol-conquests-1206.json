@@ -1,0 +1,41 @@
+{
+  "year": 1206,
+  "label": "Mongol Conquests",
+  "tier": "major",
+  "desc": "In 1206 Temujin, proclaimed Genghis Khan, begins a united empire that he and his successors build into the largest land-based empire in history. It holds together until civil war breaks out in 1260.",
+  "sources": [
+    {
+      "title": "The Cambridge History of the Mongol Empire: The Rise of Chinggis Khan and the United Empire, 1206 to 1260 (2023)",
+      "url": "https://doi.org/10.1017/9781316337424.002",
+      "gives": [
+        1206,
+        1260
+      ],
+      "read": "abstract",
+      "says": "The Rise of Chinggis Khan and the United Empire, 1206–1260 ... led to the creation of the largest land-based empire in history"
+    },
+    {
+      "title": "Columbia University, Asia for Educators: The Mongol Conquests",
+      "url": "https://afe.easia.columbia.edu/mongols/conquests/conquests.htm",
+      "says": "begin their conquests of the rest of the world, creating the largest contiguous land empire in world history?",
+      "read": "page"
+    },
+    {
+      "title": "HISTORY: Genghis Khan",
+      "url": "https://www.history.com/topics/asian-history/genghis-khan",
+      "read": "page",
+      "says": "He was also proclaimed Chinggis Khan, which roughly translates to “Universal Ruler,” a name that became known in the West as Genghis Khan."
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Mongol Empire",
+      "url": "https://en.wikipedia.org/wiki/Mongol_Empire"
+    },
+    {
+      "title": "Wikipedia: Destruction under the Mongol Empire",
+      "url": "https://en.wikipedia.org/wiki/Destruction_under_the_Mongol_Empire"
+    }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,17 @@
+{
+  "year": -283,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Library of Alexandria",
+  "tier": "major",
+  "desc": "The great library in Alexandria belonged to the king and was tied to the Museum. One count puts its holdings at 400,000 scrolls. We place its founding about 283 BC, near the start of the reign of Ptolemy II, which is our estimate.",
+  "estimate": true,
+  "sources": [
+    { "title": "The Encyclopedia of Ancient History: Library of Alexandria (2012)", "url": "https://doi.org/10.1002/9781444338386.wbeah07055", "read": "abstract", "says": "This library was both royal, because the books belonged to the king, and public" },
+    { "title": "The Encyclopedia of Ancient History: Ptolemy II Philadelphos (2012)", "url": "https://doi.org/10.1002/9781444338386.wbeah07081", "read": "abstract", "says": "Ptolemy II (ruled 282/1–246 BCE)" },
+    { "title": "Livius: Alexandria", "url": "https://www.livius.org/articles/place/alexandria/", "read": "page", "says": "Museum with a Library that held 400,000 scrolls" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Library of Alexandria", "url": "https://en.wikipedia.org/wiki/Library_of_Alexandria" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,15 @@
+{
+  "year": 1990,
+  "label": "Gulf War",
+  "tier": "minor",
+  "desc": "Iraq invades Kuwait in August 1990, and a US-led coalition drives it out in early 1991, halting 100 hours after the ground attack begins. CNN's live reports bring the front into homes as it happens.",
+  "sources": [
+    { "title": "Office of the Historian: The Gulf War, 1991", "url": "https://history.state.gov/milestones/1989-1992/gulf-war", "gives": [1990, 1991], "read": "page", "says": "on August 2, 1990, a force of one hundred thousand Iraqi troops invaded Kuwait ... a U.S.-led coalition air and ground war, which began on January 16, 1991, and ended with an Iraqi defeat and retreat from Kuwait on February 28, 1991." },
+    { "title": "American Presidency Project: Address to the Nation on the Suspension of Allied Offensive Combat Operations in the Persian Gulf (1991)", "url": "https://www.presidency.ucsb.edu/documents/address-the-nation-the-suspension-allied-offensive-combat-operations-the-persian-gulf", "read": "page", "says": "exactly 100 hours since ground operations commenced" },
+    { "title": "HISTORY: CNN launches", "url": "https://www.history.com/this-day-in-history/june-1/cnn-launches", "read": "page", "says": "The network gained significant traction with its live coverage of the Persian Gulf War in 1991" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Gulf War", "url": "https://en.wikipedia.org/wiki/Gulf_War" }
+  ],
+  "checked": "2026-12-23"
+}

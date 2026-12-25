@@ -1,0 +1,16 @@
+{
+  "name": "Casma-Sechín",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "Builders of platform mounds and plazas in the Casma valley of Peru, with Sechín Bajo standing by about 3300 BC. The solar observatory of Chankillo comes from late in this long sequence.",
+  "sources": [
+    { "title": "Science Advances: A monumental stone plaza at 4750 B.P. in the Cajamarca Valley of Peru (2024)", "url": "https://doi.org/10.1126/sciadv.adl0572", "gives": [-3300, null], "read": "full", "says": "Beginning at approximately 3000 BCE, most of these platform and rectangular plaza complexes are joined by one or more distinctive, sunken circular plazas (although Sechín Bajo is an early example at ~3300 BCE)." },
+    { "title": "UNESCO World Heritage List: Chankillo Archaeoastronomical Complex", "url": "https://whc.unesco.org/en/list/1624", "gives": [-250, -200], "read": "page", "says": "a prehistoric site (250-200 BC), located on the north-central coast of Peru, in the Casma Valley" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Casma-Sechin culture", "url": "https://en.wikipedia.org/wiki/Casma%E2%80%93Sechin_culture" }
+  ],
+  "phases": [
+    { "from": -3300, "to": -200, "shape": [[-78.8, -9], [-78, -9], [-77.7, -9.5], [-78.1, -9.75], [-78.7, -9.75]] }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Spread of the Slavs",
+  "kind": "people",
+  "certainty": "good",
+  "desc": "Slavic speaking people moved out of eastern Europe into central Europe and the Balkans. Ancient DNA shows a large movement of people from the 500s to the 700s.",
+  "sources": [
+    { "title": "Nature: Ancient DNA connects large-scale migration with the spread of Slavs (2025)", "url": "https://doi.org/10.1038/s41586-025-09437-6", "gives": [500, 800], "read": "full", "says": "Our data demonstrate large-scale population movement from Eastern Europe during the sixth to eighth centuries, replacing more than 80% of the local gene pool in Eastern Germany, Poland and Croatia." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Slavic migrations to the Balkans", "url": "https://en.wikipedia.org/wiki/Slavic_migrations_to_the_Balkans" }
+  ],
+  "lines": [
+    [[29, 51, 500], [26, 46.5, 530], [23, 43.5, 580], [22, 40.5, 620]],
+    [[29, 51, 500], [21, 51, 560], [14, 51.5, 650], [11.5, 53.5, 720]],
+    [[29, 51, 500], [21, 47.5, 570], [16, 45.2, 630]]
+  ]
+}

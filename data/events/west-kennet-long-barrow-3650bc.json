@@ -1,0 +1,11 @@
+{
+  "year": -3650,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "West Kennet Long Barrow",
+  "tier": "minor",
+  "desc": "A Neolithic chambered tomb near Avebury, England, built around 3650 BC and one of the largest Neolithic graves in Britain. It has five stone chambers and was used for at least 1,000 years. The remains of at least 46 people have been found inside.",
+  "sources": [
+    { "title": "English Heritage: History of West Kennet Long Barrow", "url": "https://www.english-heritage.org.uk/visit/places/west-kennet-long-barrow/history/", "gives": [-3650], "read": "page", "says": "One of the largest and most impressive Neolithic graves in Britain, West Kennet Long Barrow was built around 3650 BC and used for at least 1,000 years. ... remains of at least forty-six individuals ... At the eastern end of the mound is an impressive structure consisting of five chambers opening off a central passage." }
+  ],
+  "checked": "2026-12-23"
+}

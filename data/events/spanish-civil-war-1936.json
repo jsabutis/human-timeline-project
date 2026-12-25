@@ -1,0 +1,11 @@
+{
+  "year": 1936,
+  "label": "Spanish Civil War",
+  "tier": "minor",
+  "desc": "Franco's Nationalists overthrow the Republic with German and Italian help, in a war often called a rehearsal for the Second World War. Picasso paints Guernica in 1937, the year German and Italian aircraft destroy the Basque town.",
+  "sources": [
+    { "title": "Holocaust Encyclopedia: Spanish Civil War", "url": "https://encyclopedia.ushmm.org/content/en/article/spanish-civil-war", "gives": [1936, 1939], "read": "page", "says": "The Spanish Civil War (1936–39) was the bloodiest conflict western Europe had experienced since the end of World War I in 1918. ... German and Italian aircraft leveled the Basque town of Gernike (Guernica in Spanish) ... the Spanish Civil War represented a dress rehearsal for World War II," },
+    { "title": "Museo Reina Sofía: Guernica", "url": "https://www.museoreinasofia.es/coleccion/obra/guernica", "read": "page", "says": "Guernica Picasso, Pablo (Pablo Ruiz Picasso) Expuesta en Sala 205.10 Fecha 1937" }
+  ],
+  "checked": "2026-12-23"
+}

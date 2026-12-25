@@ -1,0 +1,21 @@
+{
+  "name": "Magdalenian",
+  "group": "west-europe",
+  "certainty": "good",
+  "desc": "Ice Age reindeer hunters of western and central Europe, from the age of cave art such as that of Altamira. Ancient DNA shows a lasting legacy from people who had sheltered in France and Spain during the coldest years.",
+  "sources": [
+    { "title": "Nature: Palaeogenomics of Upper Palaeolithic to Neolithic European hunter-gatherers (2023)", "url": "https://doi.org/10.1038/s41586-023-05726-0", "gives": [-17000, -12000], "read": "full", "says": "Magdalenian culture (19–14 ka from Iberia to eastern Europe across central Europe)" },
+    { "title": "Nature: The dynamic genomic prehistory of glacial western Europe (2026)", "url": "https://doi.org/10.1038/s41586-026-11193-0", "read": "abstract", "says": "persistence of a Franco-Iberian glacial refugium legacy" },
+    { "title": "PLOS ONE: Art by firelight? Using experimental and digital techniques to explore Magdalenian engraved plaquette use at Montastruc (France) (2022)", "url": "https://doi.org/10.1371/journal.pone.0266146", "read": "full", "says": "Palaeolithic stone plaquettes are a type of mobiliary art featuring engravings and recovered primarily from Magdalenian sites" },
+    { "title": "Scientific Reports: First discovery of charcoal-based prehistoric cave art in Dordogne (2023)", "url": "https://doi.org/10.1038/s41598-023-47652-1", "read": "full", "says": "The creation periods of the cave art at Font-de-Gaume are mainly attributed to the Magdalenian period" },
+    { "title": "PLOS ONE: Knapping tools in Magdalenian contexts: New evidence from Gough’s Cave (Somerset, UK) (2021)", "url": "https://doi.org/10.1371/journal.pone.0261031", "read": "full", "says": "The activities carried out by the Magdalenians from Pincevent mainly concentrated around the hunting and processing of at least 71 reindeers" },
+    { "title": "UNESCO World Heritage List: Cave of Altamira and Paleolithic Cave Art of Northern Spain", "url": "https://whc.unesco.org/en/list/310", "read": "page", "says": "The property represents the apogee of Paleolithic cave art that developed across Europe, from the Urals to the Iberian Peninusula, from 35,000 to 11,000 BC." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Magdalenian", "url": "https://en.wikipedia.org/wiki/Magdalenian" }
+  ],
+  "phases": [
+    { "from": -17000, "to": -14001, "shape": [[-9, 43.4], [-1.6, 43.8], [-1, 47], [2.6, 47.8], [5, 45.6], [4, 43.4], [0.4, 41], [-1, 38.4], [-5, 42], [-8.8, 42]] },
+    { "from": -14000, "to": -12000, "shape": [[-9, 43.4], [-1.6, 43.8], [-1, 48], [3, 50.4], [8, 51.4], [14, 51.2], [20, 50.6], [17, 48.8], [9, 47.4], [5, 45.6], [4, 43.4], [0.4, 41], [-1, 38.4], [-6, 40], [-9, 39]] }
+  ]
+}

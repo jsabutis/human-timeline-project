@@ -1,0 +1,37 @@
+{
+  "year": 1113,
+  "label": "Angkor Wat",
+  "tier": "major",
+  "desc": "A vast temple in what is now Cambodia, built in the early 12th century under King Suryavarman II and spread across more than 400 acres, among the largest religious monuments in the world. Dedicated first to the Hindu god Vishnu, it became Buddhist by the end of that century.",
+  "sources": [
+    {
+      "title": "Proceedings of the National Academy of Sciences: Temple occupation and the tempo of collapse at Angkor Wat, Cambodia (2019)",
+      "url": "https://doi.org/10.1073/pnas.1821879116",
+      "gives": [
+        1100,
+        1200
+      ],
+      "read": "full",
+      "says": "Although a precise construction date is unknown, it is believed the temple of Angkor Wat was built in the early 12th century by King Suryavarman II, who began his reign in 1113 CE"
+    },
+    {
+      "title": "UNESCO World Heritage List: Angkor",
+      "url": "https://whc.unesco.org/en/list/668",
+      "says": "Stretching over some 400 km2, including forested area, Angkor Archaeological Park contains the magnificent remains of the different capitals of the Khmer Empire",
+      "read": "page"
+    },
+    {
+      "title": "HISTORY: Angkor Wat",
+      "url": "https://www.history.com/topics/asian-history/angkor-wat",
+      "read": "page",
+      "says": "Spread across more than 400 acres, Angkor Wat is said to be the largest religious monument in the world. ... Originally dedicated to the Hindu god Vishnu, Angkor Wat became a Buddhist temple by the end of the 12th century."
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Angkor Wat",
+      "url": "https://en.wikipedia.org/wiki/Angkor_Wat"
+    }
+  ],
+  "checked": "2026-12-23"
+}

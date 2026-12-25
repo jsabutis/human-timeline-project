@@ -1,0 +1,17 @@
+{
+  "name": "Chinchorro",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "Fishing people of the Atacama coast who preserved their dead as mummies, the oldest known to be made on purpose. They lived along this desert shore for thousands of years.",
+  "sources": [
+    { "title": "American Journal of Physical Anthropology: Violence in hunters, fishermen, and gatherers of the Chinchorro culture: Archaic societies of the Atacama Desert (10,000-4,000 cal yr BP) (2020)", "url": "https://doi.org/10.1002/ajpa.24009", "gives": [-8000, -2000], "read": "abstract", "says": "known as the Chinchorro culture, who lived between 10,000 and 4,000 cal yr BP, along the coast of the Atacama Desert" },
+    { "title": "Scientific Reports: Intracranial volume variation in Chinchorro mummies: a comparative study with pre-hispanic farmers and contemporary Chilean populations (2025)", "url": "https://doi.org/10.1038/s41598-025-25186-y", "gives": [-5500, -1500], "read": "full", "says": "The Chinchorro culture inhabited the coastal Atacama Desert between 7,500 and 3,500 years BP" },
+    { "title": "UNESCO World Heritage List: Chinchorro Settlement and Artificial Mummification", "url": "https://whc.unesco.org/en/list/1634", "gives": [-5450, -890], "read": "page", "says": "from approximately 5450 BCE to 890 BCE. The property presents the oldest known archaeological evidence of the artificial mummification of bodies" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Chinchorro culture", "url": "https://en.wikipedia.org/wiki/Chinchorro_culture" }
+  ],
+  "phases": [
+    { "from": -7000, "to": -1501, "shape": [[-71.6, -17.4], [-70.8, -17.4], [-69.8, -18.4], [-69.8, -21], [-70, -23.6], [-70.9, -23.6], [-70.6, -19.4]] }
+  ]
+}

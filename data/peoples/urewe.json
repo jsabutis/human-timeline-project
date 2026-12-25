@@ -1,0 +1,16 @@
+{
+  "name": "Urewe",
+  "group": "south-africa",
+  "certainty": "approximate",
+  "desc": "Iron makers and farmers around Lake Victoria and the Great Lakes, known by their Urewe pottery. Archaeologists link that pottery to the arrival of Bantu speaking peoples.",
+  "sources": [
+    { "title": "PLOS One: Cultural, economic, and settlement shifts over the last 9,000 years at Kakapel Rockshelter, Western Kenya (2025)", "url": "https://doi.org/10.1371/journal.pone.0328805", "gives": [-500, 1000], "read": "full", "says": "ware and iron smelting may have expanded into Rwanda and Burundi after 2,500 years ago ... The end of the Urewe phase is poorly dated, but usually considered to occur in the later part of the second millennium BP." },
+    { "title": "PLoS ONE: Modelling the Spread of Farming in the Bantu-Speaking Regions of Africa: An Archaeology-Based Phylogeography (2014)", "url": "https://doi.org/10.1371/journal.pone.0087854", "read": "full", "says": "It first appears with Urewe pottery in the Great Lakes region from about 2500 BP onwards" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Urewe", "url": "https://en.wikipedia.org/wiki/Urewe" }
+  ],
+  "phases": [
+    { "from": -500, "to": 600, "shape": [[28.6, -1.4], [30, 0.6], [32.6, 1], [34.8, 0.6], [34.8, -1.4], [32.4, -3.2], [29.4, -3.6]] }
+  ]
+}

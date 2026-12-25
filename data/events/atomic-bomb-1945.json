@@ -1,0 +1,13 @@
+{
+  "year": 1945,
+  "label": "Atomic Bomb",
+  "tier": "major",
+  "desc": "The US drops atomic bombs on Hiroshima and Nagasaki in August 1945. Estimates of the dead by the end of that year run from about 170,000 to over 210,000, and nobody knows the true figure. Japan surrenders days later, and the nuclear age has begun.",
+  "sources": [
+    { "title": "US Department of Energy: The Atomic Bombing of Hiroshima", "url": "https://www.osti.gov/opennet/manhattan-project-history/Events/1945/hiroshima.htm", "gives": [1945], "read": "page", "says": "THE ATOMIC BOMBING OF HIROSHIMA (Hiroshima, Japan, August 6, 1945) ... No one will ever know for certain how many died as a result of the attack on Hiroshima. Some 70,000 people probably died as a result of initial blast, heat, and radiation effects. ... By the end of 1945, because of the lingering effects of radioactive fallout and other after effects, the Hiroshima death toll was probably over 100,000." },
+    { "title": "US Department of Energy: The Atomic Bombing of Nagasaki", "url": "https://www.osti.gov/opennet/manhattan-project-history/Events/1945/nagasaki.htm", "read": "page", "says": "By January 1946, the number of deaths probably approached 70,000" },
+    { "title": "ICAN: Hiroshima and Nagasaki bombings", "url": "https://www.icanw.org/hiroshima_and_nagasaki_bombings", "read": "page", "says": "By the end of 1945, the bombing had killed an estimated 140,000 people in Hiroshima, and a further 74,000 in Nagasaki." },
+    { "title": "US Department of Energy: Japan Surrenders", "url": "https://www.osti.gov/opennet/manhattan-project-history/Events/1945/surrender.htm", "read": "page", "says": "On August 15, 1945, the emperor's broadcast announcing Japan's surrender was heard via radio all over Japan." }
+  ],
+  "checked": "2026-12-23"
+}

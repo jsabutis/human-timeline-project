@@ -1,0 +1,19 @@
+{
+  "name": "Cherokee",
+  "group": "north-america",
+  "certainty": "approximate",
+  "desc": "Townspeople of the southern Appalachians who gathered in great council houses, rebuilt on the same spots for generations. The United States forced most of them west in 1838, and they now live mainly in Oklahoma and North Carolina.",
+  "estimate": true,
+  "sources": [
+    { "title": "North American Archaeologist: Cherokee Townhouses: Architectural Adaptation to European Contact in the Southern Appalachians (2011)", "url": "https://doi.org/10.2190/na.32.2.b", "read": "abstract", "says": "during the seventeenth and eighteenth centuries A.D., and in towns predating European contact. ... townhouses in the southern Appalachians dating from the thirteenth through the eighteenth centuries A.D." },
+    { "title": "American Antiquity: Mounds, Myths, and Cherokee Townhouses in Southwestern North Carolina (2009)", "url": "https://doi.org/10.1017/s000273160004899x", "read": "abstract", "says": "Building and rebuilding these public structures in place" },
+    { "title": "Cherokee Nation: History", "url": "https://cherokee.org/about-the-nation/history/", "read": "page", "says": "Today, under the leadership of the Principal Chief, the Cherokee Nation continues to exercise its treaty rights" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Cherokee", "url": "https://en.wikipedia.org/wiki/Cherokee" }
+  ],
+  "phases": [
+    { "from": 1500, "to": 1838, "shape": [[-86, 35.6], [-83.6, 36.9], [-81.6, 36.7], [-82, 35], [-84, 34.1], [-86, 34.4]] },
+    { "from": 1839, "to": 2026, "shape": [[-95.9, 37], [-94.6, 37], [-94.4, 35.5], [-95.2, 35.4], [-95.8, 36]] }
+  ]
+}

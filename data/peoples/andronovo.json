@@ -1,0 +1,15 @@
+{
+  "name": "Andronovo",
+  "group": "steppe",
+  "certainty": "approximate",
+  "desc": "Bronze Age herders who spread across the Eurasian steppe and into western Xinjiang. There they moved their animals between seasonal pastures, a way of life still found in the region today.",
+  "sources": [
+    { "title": "PLOS ONE: Seasonal movements of Bronze Age transhumant pastoralists in western Xinjiang (2020)", "url": "https://doi.org/10.1371/journal.pone.0240739", "gives": [-2000, -1000], "read": "full", "says": "This may have helped to encourage the development of the vertical pastoralism that facilitated the spread of Andronovo groups in and across much of Xinjiang during the 2nd millennium BCE." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Andronovo culture", "url": "https://en.wikipedia.org/wiki/Andronovo_culture" }
+  ],
+  "phases": [
+    { "from": -2000, "to": -1150, "shape": [[58, 53.6], [64, 56], [76, 56], [90, 56], [91.6, 53.4], [84, 48], [82, 43.6], [74, 40], [68, 38], [63, 41], [60, 47]] }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Djenné-Djeno",
+  "group": "west-africa",
+  "certainty": "good",
+  "desc": "One of the oldest towns south of the Sahara, on the inland delta of the Niger. It grew rice, traded over long distances and was at its height between about 750 and 1100.",
+  "sources": [
+    { "title": "The Journal of African History: The Inland Niger Delta before the Empire of Mali: Evidence from Jenne-Jeno (1981)", "url": "https://doi.org/10.1017/s0021853700018983", "gives": [-300, -200], "read": "abstract", "says": "iron-using and manufacturing peoples were occupying the site in the third century B.C. The settlement proceeded to grow rapidly during the first millennium a.d., reaching its apogee between a.d. 750 and 1100" },
+    { "title": "UNESCO World Heritage List: Old Towns of Djenné", "url": "https://whc.unesco.org/en/list/116", "read": "page", "says": "Djenné became a market centre and an important link in the trans-Saharan gold trade." },
+    { "title": "PLOS ONE: Ancient Lowland Maya neighborhoods: Average Nearest Neighbor analysis and kernel density models, environments, and urban scale (2022)", "url": "https://doi.org/10.1371/journal.pone.0275916", "gives": [-250, 1400], "read": "full", "says": "Jenne-Jeno (250 BCE– 1400 CE), where spatially discrete clusters mounds were documented" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Djenné-Djenno", "url": "https://en.wikipedia.org/wiki/Djenn%C3%A9-Djenno" }
+  ],
+  "phases": [
+    { "from": -250, "to": 1400, "shape": [[-5.4, 14.6], [-3.8, 15.2], [-3.2, 14.2], [-4.4, 13], [-5.6, 13.4]] }
+  ]
+}

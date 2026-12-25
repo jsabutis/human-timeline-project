@@ -1,0 +1,17 @@
+{
+  "name": "Caral-Supe",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "The oldest centre of civilization in the Americas, with monumental platform mounds and sunken circular courts at Caral and other urban centres in coastal Peru. Also called Norte Chico, it is dated by radiocarbon to between 3000 and 1800 BC.",
+  "sources": [
+    { "title": "PNAS: Evidence for maize (Zea mays) in the Late Archaic (3000 to 1800 B.C.) in the Norte Chico region of Peru (2013)", "url": "https://doi.org/10.1073/pnas.1219425110", "gives": [-3000, -1800], "read": "abstract", "says": "during the Late Archaic period (3000-1800 B.C.) in ancient Peru." },
+    { "title": "Scientific Reports: Analysis of starch grains trapped in human dental calculus in Áspero, Peru during the Initial Formative Period (3000 to 1800 BCE) (2023)", "url": "https://doi.org/10.1038/s41598-023-41015-6", "gives": [-3000, -1800], "read": "full", "says": "during the Initial Formative period (3000-1800 BCE), the Supe Valley of the north-central Peruvian coast witnessed the rise of the Sacred City of Caral and 24 other associated urban centers with monumental architecture" },
+    { "title": "UNESCO World Heritage List: Sacred City of Caral-Supe", "url": "https://whc.unesco.org/en/list/1269", "read": "page", "says": "is the oldest centre of civilization in the Americas. ... especially its monumental stone and earthen platform mounts and sunken circular courts." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Caral-Supe civilization", "url": "https://en.wikipedia.org/wiki/Caral%E2%80%93Supe_civilization" }
+  ],
+  "phases": [
+    { "from": -3000, "to": -1801, "shape": [[-78.4, -9.8], [-77.6, -9.6], [-76.9, -10.7], [-77, -11.4], [-77.9, -11]] }
+  ]
+}

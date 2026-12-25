@@ -1,0 +1,31 @@
+{
+  "year": 125,
+  "label": "Pantheon Built",
+  "tier": "minor",
+  "desc": "The Pantheon in Rome, as it stands today, was radically rebuilt under the emperor Hadrian between 118 and 125 AD on the site of Agrippa's temple to all the gods. Its concrete dome, just over 43 metres across and equal to the height of the building, is larger than that of St. Peter's.",
+  "sources": [
+    {
+      "title": "Turismo Roma: The Pantheon",
+      "url": "https://www.turismoroma.it/en/places/pantheon",
+      "gives": [
+        118,
+        125
+      ],
+      "read": "page",
+      "says": "Marcus Vipsanius Agrippa, a close friend, son-in-law, and lieutenant to Augustus, commissioned a temple in this area dedicated to “all the gods”. The present building is, however, the result of the radical reconstruction by Hadrian between 118 and 125 AD ... hemispherical concrete dome is distributed, larger than that of St. Peter's Basilica. ... the height of the building is equal to the diameter of the dome, just over 43 meters"
+    },
+    {
+      "title": "UNESCO World Heritage List: Historic Centre of Rome",
+      "url": "https://whc.unesco.org/en/list/91",
+      "says": "includes some of the major monuments of antiquity such as the Forums, the Mausoleum of Augustus, the Mausoleum of Hadrian, the Pantheon",
+      "read": "page"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Pantheon, Rome",
+      "url": "https://en.wikipedia.org/wiki/Pantheon,_Rome"
+    }
+  ],
+  "checked": "2026-12-23"
+}

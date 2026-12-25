@@ -1,0 +1,20 @@
+{
+  "year": -10500,
+  "when": { "from": -11000, "to": -10000, "kind": "range", "method": "radiocarbon", "certainty": "good" },
+  "label": "Naia",
+  "tier": "minor",
+  "desc": "A girl of 15 to 17 years found in Hoyo Negro, a submerged pit in a cave on Mexico's Yucatan Peninsula, among the bones of extinct animals. Divers came upon her nearly complete skeleton in 2007. It dates to between 13,000 and 12,000 years ago, among the oldest in the Americas. A 2014 report gave her a Beringian mitochondrial DNA type, but a 2015 comment found no sign that the DNA is ancient, and the authors replied that rejecting it is unwarranted.",
+  "remains": { "kind": "sapiens", "by": "form", "site": "Hoyo Negro, Yucatan Peninsula, Mexico", "at": [-87.5, 20.2], "found": 2007, "part": "A near-complete skeleton with an intact skull", "dated": "direct", "with": "Bones of extinct animals" },
+  "sources": [
+    { "title": "Science: Late Pleistocene Human Skeleton and mtDNA Link Paleoamericans and Modern Native Americans (2014)", "url": "https://doi.org/10.1126/science.1252619", "gives": [-11000, -10000], "read": "abstract", "says": "We describe a near-complete human skeleton with an intact cranium and preserved DNA found with extinct fauna in a submerged cave on Mexico's Yucatan Peninsula. This skeleton dates to between 13,000 and 12,000 calendar years ago and has Paleoamerican craniofacial characteristics and a Beringian-derived mitochondrial DNA (mtDNA) haplogroup (D1)." },
+    { "title": "Ancient Mesoamerica: Before the Maya, a review of Paleoindian and Archaic human skeletons found in the Maya region (2021)", "url": "https://doi.org/10.1017/s0956536121000250", "gives": [-11020, -10815], "read": "full", "says": "“Naia” (HN5/48), a female adolescent (15–17 years old) found in the submerged pit of Hoyo Negro. Dating based on multiple AMS 14C measurements of bone apatite and enamel bioapatite from independent labs place her between 12,970 and 12,765 cal b.p. ... making this exceptionally well-preserved skeleton one of the oldest in the Americas" },
+    { "title": "Science: Comment on Late Pleistocene human skeleton and mtDNA link Paleoamericans and modern Native Americans (2015)", "url": "https://doi.org/10.1126/science.1260617", "read": "abstract", "says": "our analysis of postmortem damage patterns finds no evidence for an ancient origin of these sequences." },
+    { "title": "Science: Response to Comment on Late Pleistocene human skeleton and mtDNA link Paleoamericans and modern Native Americans (2015)", "url": "https://doi.org/10.1126/science.1261188", "read": "abstract", "says": "Because damage patterns in aDNA vary, outright rejection of our findings on this basis is unwarranted, especially in light of our other observations." },
+    { "title": "PBS NOVA: First Face of America", "url": "https://www.pbs.org/wgbh/nova/video/first-face-of-america/", "read": "page", "says": "a team of divers chanced upon her nearly complete skeleton in 2007." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Sistema Sac Actun", "url": "https://en.wikipedia.org/wiki/Sistema_Sac_Actun" },
+    { "title": "Wikipedia: Naia (skeleton)", "url": "https://en.wikipedia.org/wiki/Naia_(skeleton)" }
+  ],
+  "checked": "2026-12-24"
+}

@@ -1,0 +1,16 @@
+{
+  "year": -1900,
+  "when": { "from": -2085, "to": -1778, "kind": "range", "method": "radiocarbon", "certainty": "approximate" },
+  "label": "Saqqaq man (Qeqertasussuk)",
+  "tier": "minor",
+  "desc": "Clumps of human hair found in permanently frozen layers at Qeqertasussuk, an island in Greenland. The clump that was dated is calibrated to between 2085 and 1778 BC, after correction for the marine reservoir effect. Its genome represents a male individual from the first known culture to settle in Greenland.",
+  "remains": { "kind": "sapiens", "by": "dna", "site": "Qeqertasussuk, Greenland", "at": [-51.1, 68.6], "part": "Clumps of human hair", "dated": "direct", "people": "saqqaq" },
+  "sources": [
+    { "title": "Meddelelser om Grønland. Man & Society: The Frozen Saqqaq Sites of Disko Bay, West Greenland: Qeqertasussuk and Qajaa (2400 to 900 BC) (2017)", "url": "https://tidsskrift.dk/meddrgroenland_man_soc/article/download/147069/190254", "gives": [-2085, -1778], "read": "full", "says": "Qeqertasussuk is the name of a small island ... 68.592° N and 51.071° W ... the clumps of human hair were found in contexts which seem accidental, i.e. they were located randomly in the permanently frozen layers ... Further analyses were carried out on this sample (Rasmussen et al. 2010), which was recovered in Section C, Layer 15 ... corrected for the marine reservoir effect. Thus the calibrated date comes out at 2085 – 1778 cal BC" },
+    { "title": "Nature: Ancient human genome sequence of an extinct Palaeo-Eskimo (2010)", "url": "https://doi.org/10.1038/nature08835", "read": "abstract", "says": "Obtained from approximately 4,000-year-old permafrost-preserved hair, the genome represents a male individual from the first known culture to settle in Greenland." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Saqqaq culture", "url": "https://en.wikipedia.org/wiki/Saqqaq_culture" }
+  ],
+  "checked": "2026-12-24"
+}

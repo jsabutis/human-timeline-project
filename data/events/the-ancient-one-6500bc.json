@@ -1,0 +1,17 @@
+{
+  "year": -6500,
+  "when": { "from": -7250, "to": -6390, "kind": "range", "method": "radiocarbon", "certainty": "good" },
+  "label": "The Ancient One (Kennewick Man)",
+  "tier": "minor",
+  "desc": "A man's skeleton found in July 1996 in shallow water on the Columbia River shore outside Kennewick, Washington, and called the Ancient One by Native Americans. It was first radiocarbon dated to between 8,340 and 9,200 years ago. A 2015 study found his genome closer to modern Native Americans than to any other population worldwide. In February 2017 representatives of five northwestern tribes received the remains and reburied them.",
+  "remains": { "kind": "sapiens", "by": "dna", "site": "Kennewick, Washington, United States", "at": [-119.2, 46.2], "found": 1996, "part": "A male skeleton, with some 300 bone elements and fragments collected", "dated": "direct", "now": "Returned to representatives of five northwestern tribes and reburied by them on 18 February 2017" },
+  "sources": [
+    { "title": "Nature: The ancestry and affiliations of Kennewick Man (2015)", "url": "https://doi.org/10.1038/nature14625", "gives": [-7250, -6390], "read": "abstract", "says": "Kennewick Man, referred to as the Ancient One by Native Americans, is a male human skeleton discovered in Washington state (USA) in 1996 and initially radiocarbon dated to 8,340-9,200 calibrated years before present (BP). ... We find that Kennewick Man is closer to modern Native Americans than to any other population worldwide." },
+    { "title": "Nature (author manuscript): The ancestry and affiliations of Kennewick Man (2015)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4878456/", "read": "full", "says": "The skeleton of Kennewick Man was inadvertently discovered in July of 1996 in shallow water along the Columbia River shoreline outside Kennewick, Washington. On several visits to the locality over the following month, some 300 bone elements and fragments were collected" },
+    { "title": "BJHS Themes: The repatriation of the Palaeoamericans, Kennewick Man/the Ancient One and the end of a non-Indian ancient North America (2019)", "url": "https://doi.org/10.1017/bjt.2019.9", "read": "full", "says": "On 18 February 2017 the skeletal individual known as Kennewick Man, or the Ancient One, was reburied ... Representatives of five northwestern tribes visited the Burke Museum in Seattle where they received the remains, and the very next day they committed the bones back to the earth." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Kennewick Man", "url": "https://en.wikipedia.org/wiki/Kennewick_Man" }
+  ],
+  "checked": "2026-12-24"
+}

@@ -1,0 +1,15 @@
+{
+  "year": -1046,
+  "label": "Zhou Dynasty",
+  "tier": "major",
+  "desc": "A Chinese dynasty that lasted about 800 years, from about 1046 to 256 BC. Its later half, the Eastern Zhou, takes in the Spring and Autumn and Warring States periods. Confucius lived during it, and Chinese sources place Laozi, the founding figure of Taoism, in the sixth century BC.",
+  "sources": [
+    { "title": "Journal of East Asian Archaeology: The Xia-Shang-Zhou Chronology Project: Methodology and Results, by Li Xueqin (2002)", "url": "https://doi.org/10.1163/156852302322454585", "gives": [-1046, null], "read": "abstract", "says": "the Zhou conquest of the Shang, that is, the beginning of Zhou Dynasty, is set to 1046 BC." },
+    { "title": "Asia for Educators, Columbia University: Timelines, China", "url": "https://afe.easia.columbia.edu/timelines/china_timeline.htm", "read": "page", "says": "1046-256 BCE Zhou (Chou, pronounced \"Joe\") Dynasty ... Western Zhou (ca. 1046-771 BCE) Eastern Zhou (ca. 771-256 BCE) Spring and Autumn Period (770-ca 475 BCE) Confucius (ca. 551-479 BCE) Warring States Period (ca. 475-221 BCE)" },
+    { "title": "Stanford Encyclopedia of Philosophy: Laozi", "url": "https://plato.stanford.edu/entries/laozi/", "read": "page", "says": "Laozi, an extraordinary thinker who flourished during the sixth century B.C.E., according to Chinese sources." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Zhou dynasty", "url": "https://en.wikipedia.org/wiki/Zhou_dynasty" }
+  ],
+  "checked": "2026-12-23"
+}

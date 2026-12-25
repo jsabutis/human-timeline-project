@@ -1,0 +1,17 @@
+{
+  "name": "Guaraní",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "Maize farmers whose groups reached the southern Brazilian coast around a thousand years ago. Around 51,000 Guaraní live in Brazil today, and many others in Paraguay, Bolivia and Argentina.",
+  "sources": [
+    { "title": "Scientific Reports: Chemical analysis of pottery reveals the transition from a maritime to a plant-based economy in pre-colonial coastal Brazil (2023)", "url": "https://doi.org/10.1038/s41598-023-42662-5", "gives": [1000, null], "read": "full", "says": "As part of one of South America's largest diasporas, Guarani groups reached the southern Brazilian coast at around 1000 years ago. ... Our data confirms the importance of maize to the pre-colonial Guarani" },
+    { "title": "Journal of Ethnobiology and Ethnomedicine: Notes on current Mbyá-Guarani medicinal plant exchanges in southern Brazil (2021)", "url": "https://doi.org/10.1186/s13002-021-00465-w", "gives": [null, 2026], "read": "abstract", "says": "These results show an intense movement of plants currently occurring between villages and the importance of these movements for both individual health and the integrity of the environments in which the Guarani villages are inserted." },
+    { "title": "Survival International: Guarani", "url": "https://www.survivalinternational.org/tribes/guarani", "read": "page", "says": "In Brazil, there are today around 51,000 Guarani living in seven states, making them the country’s most numerous tribe. Many others live in neighboring Paraguay, Bolivia and Argentina." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Guaraní people", "url": "https://en.wikipedia.org/wiki/Guaran%C3%AD_people" }
+  ],
+  "phases": [
+    { "from": 1000, "to": 2026, "shape": [[-58, -22.2], [-54.4, -21.8], [-51, -23.2], [-48.8, -26], [-49.2, -28.8], [-52, -30.2], [-56, -29.6], [-58.8, -27.6], [-58.4, -24.8]] }
+  ]
+}

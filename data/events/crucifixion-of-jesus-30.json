@@ -1,0 +1,18 @@
+{
+  "year": 30,
+  "when": { "kind": "about", "method": "written-record", "certainty": "disputed" },
+  "label": "Crucifixion of Jesus",
+  "tier": "major",
+  "desc": "Jesus of Nazareth is crucified in Judaea under the Roman governor Pontius Pilate, around the year 30 by the consensus of present-day historians. A 1983 study in Nature argued instead for 3 April AD 33. Christianity is now the world's largest religion with 2.3 billion people.",
+  "choice": "We follow about 30 AD, which a 2020 journal paper calls the consensus of present-day historians, over the 1983 Nature study that argued for 33 AD.",
+  "sources": [
+    { "title": "Nature: Dating the Crucifixion (1983)", "url": "https://doi.org/10.1038/306743a0", "gives": [33], "read": "abstract", "argued": true, "says": "The date of the Crucifixion has been debated for many years, but there has been no agreement on the year nor the day. ... The evidence points to Friday 3 April AD 33 as the date when Jesus Christ died." },
+    { "title": "Journal for the Study of the Historical Jesus: The Chronology of John the Baptist and the Crucifixion of Jesus of Nazareth (2020)", "url": "https://doi.org/10.1163/17455197-2019003", "gives": [30], "read": "abstract", "says": "The consensus of present-day historians that Jesus was crucified around the year 30 ce has been challenged by a minority of scholars" },
+    { "title": "Tacitus: The Annals, Book 15, Wikisource", "url": "https://en.wikisource.org/wiki/The_Annals_(Tacitus)/Book_15", "read": "page", "says": "suffered the extreme penalty during the reign of Tiberius at the hands of one of our procurators, Pontius Pilatus" },
+    { "title": "Pew Research Center: How the global religious landscape changed from 2010 to 2020 (2025)", "url": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/", "read": "page", "says": "Christians remained the world’s biggest religious group. ... The number of Christians rose by 122 million, reaching 2.3 billion." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Crucifixion of Jesus", "url": "https://en.wikipedia.org/wiki/Crucifixion_of_Jesus" }
+  ],
+  "checked": "2026-12-23"
+}

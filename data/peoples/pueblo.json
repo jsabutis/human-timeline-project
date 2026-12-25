@@ -1,0 +1,18 @@
+{
+  "name": "Pueblo peoples",
+  "group": "north-america",
+  "certainty": "approximate",
+  "same": ["Puebloans - Chaco Regional System","Puebloans - Aztec Regional System"],
+  "desc": "Farmers of the Four Corners whose descendants are the Pueblo peoples of today. Archaeologists call their early centuries Ancestral Puebloan.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Chaco Culture", "url": "https://whc.unesco.org/en/list/353", "gives": [1, 2026], "read": "page", "says": "For over 2,000 years, Pueblo peoples occupied a vast region of the south-western United States. Chaco Canyon, a major centre of ancestral Pueblo culture between 850 and 1250" },
+    { "title": "Indian Pueblo Cultural Center: New Mexico’s 19 Pueblos", "url": "https://indianpueblo.org/new-mexicos-19-pueblos/", "read": "page", "says": "There are 19 Pueblo Tribes in New Mexico. ... Today, Pueblo people are located primarily in New Mexico." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Ancestral Puebloans", "url": "https://en.wikipedia.org/wiki/Ancestral_Puebloans" }
+  ],
+  "phases": [
+    { "from": 100, "to": 849, "shape": [[-112.6, 37.8], [-108.4, 38.2], [-106.4, 36.6], [-107, 34.8], [-110.4, 35], [-112.8, 36.2]] },
+    { "from": 1305, "to": 2026, "shape": [[-110.9, 36.3], [-106, 36.8], [-105.4, 35.4], [-106.6, 34.6], [-108.9, 34.8], [-110.9, 35.6]] }
+  ]
+}

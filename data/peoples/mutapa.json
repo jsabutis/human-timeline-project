@@ -1,0 +1,17 @@
+{
+  "name": "Mutapa",
+  "group": "south-africa",
+  "certainty": "approximate",
+  "desc": "A Shona state between the Zimbabwe plateau and the Zambezi, called Monomotapa, which the Portuguese failed to defeat. It dates back to at least the 1400s, and its royal families kept their history by word of mouth.",
+  "sources": [
+    { "title": "History in Africa: The Mutapa Dynasty: A Comparison of Documentary and Traditional Evidence (1976)", "url": "https://doi.org/10.2307/3171558", "gives": [1400, 1976], "read": "abstract", "says": "The state dated back to at least the fifteenth century, and some branches of its ruling dynasty continue to control fragments of the state under the governments of Rhodesia and Mozambique. ... retain traditions of their past that are passed on from generation to generation ... the only one that was close to Portuguese centers" },
+    { "title": "Jàmbá: Learning from past and current food security efforts and challenges in Zimbabwe: The years 1430 to 2020 (2022)", "url": "https://doi.org/10.4102/jamba.v14i1.1210", "read": "abstract", "says": "The year 1430 marks the establishment of the Monomotapa state" },
+    { "title": "BBC World Service: The Story of Africa", "url": "https://www.bbc.co.uk/worldservice/africa/features/storyofafrica/10chapter3.shtml", "read": "page", "says": "The Portuguese arrived in the late 15th century with the principle aim of capturing the gold routes which drove this trade. ... The Shona kingdom of Mutapa, ruled by the Monumutapa (or Mwene Mutapa, as it is sometimes spelt) proved impossible to defeat." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Mutapa Empire", "url": "https://en.wikipedia.org/wiki/Mutapa_Empire" }
+  ],
+  "phases": [
+    { "from": 1430, "to": 1884, "shape": [[29.6, -15.8], [31.4, -15.6], [33.4, -16.6], [33.2, -17.8], [31, -17.8], [29.6, -17]] }
+  ]
+}

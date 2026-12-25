@@ -1,0 +1,17 @@
+{
+  "year": -3200,
+  "when": { "from": -3200, "to": -2300, "kind": "span", "method": "unstated", "certainty": "approximate" },
+  "label": "Los Millares",
+  "tier": "minor",
+  "desc": "A walled Copper Age settlement near Almería, Spain, occupied from about 3200 to 2300 BC. Its people buried their dead in mounds, and amber was among the grave goods.",
+  "sources": [
+    { "title": "Scientific Reports: Multidisciplinary investigation reveals the earliest textiles and cinnabar-coloured cloth in Iberian Peninsula (2021)", "url": "https://doi.org/10.1038/s41598-021-01349-5", "gives": [-3200, -2300], "read": "full", "says": "the Copper Age contexts of southeastern Iberia, such as the site of Los Millares (3200–2300 BC)" },
+    { "title": "Science Advances: Genomic transformation and social organization during the Copper Age to Bronze Age transition in southern Iberia (2021)", "url": "https://doi.org/10.1126/sciadv.abi7038", "read": "full", "says": "the demise of fortified settlements such as Los Millares" },
+    { "title": "PLOS ONE: Amber in prehistoric Iberia: New data and a review (2018)", "url": "https://doi.org/10.1371/journal.pone.0202235", "read": "full", "says": "Amber beads were recovered in the grave goods of several burial mounds at the Chalcolithic settlement of Los Millares." },
+    { "title": "Journal of World Prehistory: Assembling the Dead, Gathering the Living: Radiocarbon Dating and Bayesian Modelling for Copper Age Valencina de la Concepción (Seville, Spain) (2018)", "url": "https://doi.org/10.1007/s10963-018-9114-2", "read": "full", "says": "smaller, walled sites such as Los Millares" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Los Millares", "url": "https://en.wikipedia.org/wiki/Los_Millares" }
+  ],
+  "checked": "2026-12-23"
+}

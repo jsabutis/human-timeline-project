@@ -1,0 +1,16 @@
+{
+  "name": "Calusa",
+  "group": "north-america",
+  "certainty": "approximate",
+  "desc": "Fishing people of southwest Florida who built a complex society without farming. Their capital, Mound Key, had enclosures of shell and sediment for catching and storing fish.",
+  "estimate": true,
+  "sources": [
+    { "title": "PNAS: Ancient engineering of fish capture and storage in southwest Florida (2020)", "url": "https://doi.org/10.1073/pnas.1921708117", "read": "abstract", "says": "These subrectangular constructions of shell and other sediments around centralized inundated areas ... for large surplus capture and storage of aquatic resources ... In the 16th century, the Calusa, a fisher-gatherer-hunter society, were the most politically complex polity in Florida, and the archaeological site of Mound Key was their capital. ... the considerable ability of the Calusa, a nonagricultural society, to engineer systems" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Calusa", "url": "https://en.wikipedia.org/wiki/Calusa" }
+  ],
+  "phases": [
+    { "from": 500, "to": 1750, "shape": [[-82.4, 27], [-81.2, 27.1], [-80.8, 26.4], [-81, 25.4], [-81.8, 25.8], [-82.3, 26.5]] }
+  ]
+}

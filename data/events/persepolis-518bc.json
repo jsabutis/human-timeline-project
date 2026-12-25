@@ -1,0 +1,11 @@
+{
+  "year": -518,
+  "label": "Persepolis",
+  "tier": "minor",
+  "desc": "A capital of the Achaemenid Persian Empire, founded by Darius I around 518 BC. Alexander the Great took it in 330 BC and destroyed several palace buildings. The palace of Xerxes suffered most, probably because Greek soldiers wanted revenge for the burning of Athens.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Persepolis", "url": "https://whc.unesco.org/en/list/114", "gives": [-518], "read": "page", "says": "Founded by Darius I in 518 B.C., Persepolis was the capital of the Achaemenid Empire." },
+    { "title": "Livius: Persepolis", "url": "https://www.livius.org/articles/place/persepolis/", "read": "page", "says": "He destroyed several palace buildings in April ... The Palace of Xerxes seems to have received a special treatment, because it was damaged more severely than other buildings; it is likely that the Greek soldiers in Alexander's company had their revenge for the destruction of Athens in 480 BCE." }
+  ],
+  "checked": "2026-12-23"
+}

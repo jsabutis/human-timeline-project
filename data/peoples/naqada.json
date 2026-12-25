@@ -1,0 +1,16 @@
+{
+  "name": "Naqada",
+  "group": "north-africa",
+  "certainty": "approximate",
+  "desc": "People of the Nile valley in the centuries before the first pharaohs, named for the site of Naqada in Upper Egypt. The early Egyptian state grew up in their time.",
+  "sources": [
+    { "title": "The Oxford History of Ancient Egypt: The Naqada Period (c.4000-3200 BC) (2000)", "url": "https://doi.org/10.1093/oso/9780198150343.003.0003", "gives": [-4000, -3200], "read": "abstract", "says": "The Naqada Period ( c .4000—3200 BC) ... the Naqada culture— derives its name from the site of Naqada, in Upper Egypt" },
+    { "title": "Journal of Archaeological Research: The Egyptian Predynastic and State Formation (2016)", "url": "https://doi.org/10.1007/s10814-016-9094-7", "read": "abstract", "says": "how the early state may have become a lived reality in Egypt around the end of the fourth millennium BC." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Naqada culture", "url": "https://en.wikipedia.org/wiki/Naqada_culture" }
+  ],
+  "phases": [
+    { "from": -4000, "to": -3200, "shape": [[31, 27.6], [32, 26.8], [33.2, 26.4], [33.3, 24.4], [32.4, 24.2], [32, 25.4], [30.8, 27]] }
+  ]
+}

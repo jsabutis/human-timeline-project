@@ -1,0 +1,36 @@
+{
+  "year": 683,
+  "label": "Temple of the Inscriptions",
+  "tier": "minor",
+  "desc": "A temple pyramid at Palenque, Mexico, holding the tomb of the Maya king Pakal, who died in 683 AD and recorded his forebears on tablets in the building on top. The archaeologist Alberto Ruz Lhuillier discovered the tomb inside the pyramid in 1952.",
+  "sources": [
+    {
+      "title": "Mesoweb: The Rulers of Palenque, fifth edition (2010)",
+      "url": "http://www.mesoweb.com/palenque/resources/rulers/PalenqueRulers-05.pdf",
+      "gives": [
+        683
+      ],
+      "read": "full",
+      "says": "the Sarcophagus was not carved until sometime around Pakal’s death in 683."
+    },
+    {
+      "title": "Journal de la Société des Américanistes: Importante découverte à Palenque dans la pyramide du Temple des inscriptions (1952)",
+      "url": "https://doi.org/10.3406/jsa.1952.3748",
+      "says": "il résume la très belle découverte qu'il a faite au printemps dernier dans une pyramide de Palenque",
+      "read": "abstract"
+    },
+    {
+      "title": "Bulletin of the History of Archaeology: Profile of Alberto Ruz Lhuillier as a Young Man (2012)",
+      "url": "https://doi.org/10.5334/bha.22202",
+      "read": "full",
+      "says": "Ruz was the archaeologist who, in 1952, discovered the magnificent tomb of the Classic Maya King of Palenque, Mexico, K’inich Janaab’ Pakal I."
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Temple of the Inscriptions",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_the_Inscriptions"
+    }
+  ],
+  "checked": "2026-12-23"
+}

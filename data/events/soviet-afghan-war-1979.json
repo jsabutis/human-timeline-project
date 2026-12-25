@@ -1,0 +1,15 @@
+{
+  "year": 1979,
+  "label": "Soviet-Afghan War",
+  "tier": "minor",
+  "desc": "The Soviet Union sends troops into Afghanistan in December 1979 and fights there until 1989. Between 800,000 and 1.2 million Afghans die, and the war creates a refugee crisis. The United States backs the mujahideen who fight the Soviets.",
+  "sources": [
+    { "title": "Office of the Historian: The Soviet Invasion of Afghanistan and the U.S. Response", "url": "https://history.state.gov/milestones/1977-1980/soviet-invasion-afghanistan", "gives": [1979], "read": "page", "says": "At the end of December 1979, the Soviet Union sent thousands of troops into Afghanistan ... This move prompted the Carter administration to begin supplying non-lethal aid to Afghan mujahedeen, or Islamic insurgents. ... it took ten years of grinding insurgency before Moscow finally withdrew, at the cost of millions of lives and billions of dollars." },
+    { "title": "HISTORY: Soviet tanks roll into Afghanistan", "url": "https://www.history.com/this-day-in-history/december-24/soviet-tanks-roll-into-afghanistan", "read": "page", "says": "The fighters used whatever weapons they could grab from the Soviets or were given by the United States. ... The last Soviet soldier crossed back across the border on February 15, 1989." },
+    { "title": "The Encyclopedia of War: Soviet war in Afghanistan (1979-1992) (2011)", "url": "https://doi.org/10.1002/9781444338232.wbeow585", "read": "abstract", "says": "The result was a ten‐year war that cost the lives of over 14,000 Soviet soldiers and anywhere between 800,000 and 1.2 million Afghans, a refugee crisis," }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Soviet-Afghan War", "url": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War" }
+  ],
+  "checked": "2026-12-23"
+}

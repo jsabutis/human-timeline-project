@@ -1,0 +1,11 @@
+{
+  "year": -431,
+  "label": "Peloponnesian War",
+  "tier": "major",
+  "desc": "Athens and Sparta fight from 431 to 404 BC, with an interruption along the way. Persian money helps Sparta, and Athens finally surrenders, gives up its empire and accepts rule by thirty oligarchs.",
+  "sources": [
+    { "title": "Livius: Peloponnesian War", "url": "https://www.livius.org/articles/concept/peloponnesian-war/", "gives": [-431, -404], "read": "page", "says": "broke out in 431 and continued, with an interruption, until 404. ... The Persian-Spartan coalition ultimately brought down Athens ... in April 404, Athens surrendered (text). It gave up its empire, joined the Peloponnesian League, and accepted a regime of thirty oligarchs" },
+    { "title": "The Encyclopedia of Ancient History: Peloponnesian War (2012)", "url": "https://doi.org/10.1002/9781444338386.wbeah04241", "gives": [-431, -404], "read": "abstract", "says": "The Peloponnesian War was the internecine conflict amongst the Greeks between 431 and 404" }
+  ],
+  "checked": "2026-12-23"
+}

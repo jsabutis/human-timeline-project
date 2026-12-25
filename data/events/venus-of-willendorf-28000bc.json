@@ -1,0 +1,12 @@
+{
+  "year": -28000,
+  "when": { "kind": "about", "method": "layers", "certainty": "approximate" },
+  "label": "Venus of Willendorf",
+  "tier": "minor",
+  "desc": "A limestone figurine about 11 centimetres tall, found at Willendorf in Austria in 1908 and roughly 30,000 years old. It shows a faceless woman with heavy breasts, a full belly and an elaborate headdress or hairstyle. It was carved from stone that does not occur near the site and was painted red.",
+  "sources": [
+    { "title": "Scientific Reports: The microstructure and the origin of the Venus from Willendorf (2022)", "url": "https://doi.org/10.1038/s41598-022-06799-z", "gives": [-28000], "read": "full", "says": "~ 30,000 year old Venus from Willendorf ... represents a symbolized adult and faceless female with exaggerated genitalia, pronounced haunches, a protruding belly, heavy breasts, and a sophisticated headdress or hairdo" },
+    { "title": "Bradshaw Foundation: Sculptures of the Ice Age, Willendorf", "url": "https://www.bradshawfoundation.com/sculpture/willendorf.php", "read": "page", "says": "this nude sculpted from limestone and coloured with red ochre has become the stereotype for Ice Age female figures" }
+  ],
+  "checked": "2026-12-23"
+}

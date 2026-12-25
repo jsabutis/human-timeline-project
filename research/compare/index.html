@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!--META:compare-->
+    <link rel="stylesheet" href="/src/compare/compare.css" />
+  </head>
+  <body id="top" class="page-inner page-compare">
+    <a class="skip" href="#content">Skip to content</a>
+    <!--HEADER:research-->
+    <main id="content" tabindex="-1">
+      <section class="m-hero" aria-labelledby="cp-h">
+        <h1 id="cp-h">Compare</h1>
+        <p class="m-lede">See what overlapped with what. Pick up to six states or peoples, or a whole continent, and read their years on one line.</p>
+      </section>
+      <section class="cp" aria-label="Comparison">
+        <noscript><p>This tool needs JavaScript. The map shows who was alive in any one year.</p></noscript>
+        <div id="cp-tool" hidden>
+          <div class="cp-pick">
+            <div class="cp-field">
+              <label for="cp-find">Add a state or people</label>
+              <input id="cp-find" type="text" role="combobox" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-expanded="false" aria-controls="cp-list" aria-describedby="cp-count" />
+              <ul id="cp-list" role="listbox" aria-label="Matching names" hidden></ul>
+              <p class="cp-help" id="cp-count" role="status"></p>
+            </div>
+            <div class="cp-field">
+              <label for="cp-region">Or take a whole continent</label>
+              <select id="cp-region">
+                <option value="">Names I pick</option>
+                <option value="africa">Africa</option>
+                <option value="asia">Asia</option>
+                <option value="europe">Europe</option>
+                <option value="north-america">North America</option>
+                <option value="south-america">South America</option>
+                <option value="oceania">Oceania</option>
+              </select>
+            </div>
+            <ul class="cp-chips" id="cp-chips" aria-label="Picked names"></ul>
+            <div class="cp-actions">
+              <button type="button" class="btn" id="cp-example">Show the example</button>
+              <button type="button" class="btn" id="cp-clear">Remove all</button>
+            </div>
+            <div class="cp-message" id="cp-message" role="alert"></div>
+          </div>
+        </div>
+        <p class="cp-say" id="cp-say" role="status"></p>
+        <p class="cp-about" id="cp-about"></p>
+        <button type="button" class="btn" id="cp-retry" hidden>Try to load it again</button>
+        <div id="cp-results" hidden>
+          <div class="cp-frame" id="cp-frame">
+            <svg id="cp-chart" role="group" aria-label="Chart of years. The table below holds the same facts." xmlns="http://www.w3.org/2000/svg"></svg>
+          </div>
+          <div class="cp-actions cp-export">
+            <button type="button" class="btn" id="cp-csv">Save CSV</button>
+            <button type="button" class="btn" id="cp-svg">Save SVG</button>
+          </div>
+          <table class="cp-table" role="table">
+            <caption>The same years as a table</caption>
+            <thead role="rowgroup">
+              <tr role="row">
+                <th scope="col" role="columnheader">Name</th>
+                <th scope="col" role="columnheader">On record</th>
+              </tr>
+            </thead>
+            <tbody id="cp-rows" role="rowgroup"></tbody>
+          </table>
+          <details class="cp-marked">
+            <summary>Events in these years</summary>
+            <ul class="cp-events" id="cp-events"></ul>
+          </details>
+        </div>
+      </section>
+      <section class="m-block" aria-labelledby="cp-read">
+        <h2 id="cp-read">How sure</h2>
+        <div class="m-text">
+          <p>State years come from Cliopatria, a dataset shared under CC BY 4.0. The years of peoples without state borders are our own, read from the sources on their record pages.</p>
+          <p>Borders before about 1650 are one interpretation of the evidence, and so are the years a state is on record. A gap in a bar means no record, not that nobody lived there.</p>
+          <p>Events come from the ruler, with the major ones named first where room is short. Cliopatria's borders stop before today, so a living state ends at its last year on record.</p>
+        </div>
+      </section>
+    </main>
+    <!--FOOTER-->
+    <script type="module" src="/src/compare/compare.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "year": -9500,
+  "when": { "from": -9760, "to": -9293, "kind": "range", "method": "radiocarbon", "certainty": "approximate" },
+  "label": "Luzia",
+  "tier": "minor",
+  "desc": "The skeleton of a woman nicknamed Luzia, found in 1975 at the Lapa Vermelha IV rockshelter in Lagoa Santa, Brazil, by the archaeologist Annette Laming-Emperaire. She is considered one of the oldest Paleoindian skeletons found in the Americas. Charcoal found near her skull dates to between 11,243 and 11,710 years ago. The skeleton was found disarticulated, and older radiocarbon work on associated charcoal gave a wider span of 11,400 to 16,400 years.",
+  "remains": { "kind": "sapiens", "by": "form", "site": "Lapa Vermelha IV rockshelter, Lagoa Santa, Brazil", "at": [-44, -19.6], "found": 1975, "part": "A disarticulated female skeleton", "dated": "layer" },
+  "sources": [
+    { "title": "Radiocarbon: New Radiocarbon Ages of Luzia Woman, Lapa Vermelha IV Site, Lagoa Santa, Minas Gerais, Brazil (2013)", "url": "https://doi.org/10.1017/s0033822200048098", "gives": [-9760, -9293], "read": "abstract", "says": "Luzia woman is considered one of the oldest Paleoindian skeletons found in the Americas. Luzia was found at the Lapa Vermelha IV site (Lagoa Santa, Minas Gerais, Brazil) in 1975 by the archaeologist Annette Laming-Emperaire ... The new results confirm the age of Luzia; however, the ages correspond to the younger part of the interval: charcoals found near Luzia's skull give an age of 10,030 ± 60 14C yr BP (11,243–11,710 cal BP)." },
+    { "title": "Geoarchaeology: How old is Luzia? Luminescence dating and stratigraphic integrity at Lapa Vermelha, Lagoa Santa, Brazil (2010)", "url": "https://doi.org/10.1002/gea.20316", "gives": [-14400, -9400], "read": "abstract", "says": "a disarticulated female human skeleton, later nicknamed Luzia, was discovered at 12m depth at Lapa Vermelha rockshelter in central Brazil. Radiocarbon dating of associated charcoal suggested an age of 11.4‐16.4 ka for the skeleton." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Luzia Woman", "url": "https://en.wikipedia.org/wiki/Luzia_Woman" },
+    { "title": "Wikipedia (Portuguese): Lapa Vermelha", "url": "https://pt.wikipedia.org/wiki/Lapa_Vermelha" }
+  ],
+  "checked": "2026-12-24"
+}

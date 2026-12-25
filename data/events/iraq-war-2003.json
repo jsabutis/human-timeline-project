@@ -1,0 +1,12 @@
+{
+  "year": 2003,
+  "label": "Iraq War",
+  "tier": "minor",
+  "desc": "A US-led coalition invades Iraq in March 2003 and drives Saddam Hussein from power. It finds no substantial stockpiles of the weapons of mass destruction cited to justify the war. The Islamic State later grows out of al Qaeda in Iraq, a group formed in the fighting that follows.",
+  "sources": [
+    { "title": "HISTORY: War in Iraq begins", "url": "https://www.history.com/this-day-in-history/march-19/war-in-iraq-begins", "gives": [2003], "read": "page", "says": "On March 19, 2003, the United States, along with coalition forces primarily from the United Kingdom, initiates war on Iraq. ... Coalition forces were able to topple his regime" },
+    { "title": "Commission on Intelligence Capabilities Regarding Weapons of Mass Destruction: Report (2005)", "url": "https://georgewbush-whitehouse.archives.gov/wmd/text/report.html", "read": "page", "says": "no evidence of BW agent stockpiles or of mobile biological weapons production facilities; and no substantial chemical warfare (CW) stockpiles" },
+    { "title": "Wilson Center: Timeline, the Rise, Spread, and Fall of the Islamic State", "url": "https://www.wilsoncenter.org/article/timeline-the-rise-spread-and-fall-the-islamic-state", "read": "page", "says": "emerged from the remnants of al Qaeda in Iraq (AQI), a local offshoot of al Qaeda founded by Abu Musab al Zarqawi in 2004." }
+  ],
+  "checked": "2026-12-23"
+}

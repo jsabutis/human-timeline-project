@@ -1,0 +1,16 @@
+{
+  "year": -32000,
+  "when": { "kind": "about", "method": "radiocarbon", "certainty": "approximate" },
+  "label": "Sunghir",
+  "tier": "minor",
+  "desc": "Sunghir, on the edge of Vladimir in Russia, holds burials from about 34,000 calibrated years before the present. The first human bone was found in 1964. The burials hold about 13,400 ivory beads in all, and genomes from four of the people show a population of small effective size, with limited kinship.",
+  "remains": { "kind": "sapiens", "by": "dna", "site": "Sunghir, Vladimir, Russia", "at": [40.5, 56.2], "found": 1964, "part": "Burials of several people", "with": "About 13,400 ivory beads" },
+  "sources": [
+    { "title": "Antiquity: Diversity and differential disposal of the dead at Sunghir (2018)", "url": "https://doi.org/10.15184/aqy.2017.223", "gives": [-32000], "read": "full", "says": "The archaeological site of Sunghir is on the north-east outskirts of Vladimir, Russia (56° 10′ 30″ N, 40° 30′ 30″ E) ... dates on the faunal and human remains, most of which yield minimum ages, provide an age of c. 30000 14C BP or c. 34000 cal BP ... The first human fossil discovered (in 1964) was the Sunghir 5 cranium, from within the Cultural Layer ... The Sunghir burials are notable primarily for the number of the ivory beads (approximately 13400)" },
+    { "title": "Science: Ancient genomes show social and reproductive behavior of early Upper Paleolithic foragers (2017)", "url": "https://doi.org/10.1126/science.aao1807", "read": "abstract", "says": "we used complete genome sequences from Sunghir, a site dated to ~34,000 years before the present, containing multiple anatomically modern human individuals. We show that individuals at Sunghir derive from a population of small effective size, with limited kinship ... report genome sequences from four early humans buried close together in western Russia about 34,000 years ago" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Sungir", "url": "https://en.wikipedia.org/wiki/Sungir" }
+  ],
+  "checked": "2026-12-24"
+}

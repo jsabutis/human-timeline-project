@@ -1,0 +1,15 @@
+{
+  "year": -509,
+  "label": "Roman Republic",
+  "tier": "major",
+  "desc": "Rome overthrows its kings and becomes a republic, traditionally in 509 BC. Two consuls serve for a year at a time, each able to veto the other, with the Senate to advise them. Later republican thinkers, including many American founders, drew heavily on Roman examples from Cicero and the historians.",
+  "sources": [
+    { "title": "The Encyclopedia of Ancient History: Brutus, Lucius Iunius (2012)", "url": "https://doi.org/10.1002/9781444338386.wbeah20078", "gives": [-509], "read": "abstract", "says": "Lucius Junius Brutus (fl. 509 ) supposedly founded the Roman Republic and expelled the Tarquins from Rome." },
+    { "title": "Livius: Consul", "url": "https://www.livius.org/articles/concept/consul/", "read": "page", "says": "The consuls served for only one year (to prevent corruption) and could only rule when they agreed, because each consul could veto the other one's decision. The consuls were the chairmen of the Senate, which served as a board of advisers." },
+    { "title": "Stanford Encyclopedia of Philosophy: Republicanism", "url": "https://plato.stanford.edu/entries/republicanism/", "read": "page", "says": "many Americans of the founding era such as Jefferson, Madison, and Adams. ... to draw heavily on classical examples—from Cicero and the Latin historians especially" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Roman Republic", "url": "https://en.wikipedia.org/wiki/Roman_Republic" }
+  ],
+  "checked": "2026-12-23"
+}

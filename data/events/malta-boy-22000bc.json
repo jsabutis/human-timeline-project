@@ -1,0 +1,17 @@
+{
+  "year": -22000,
+  "when": { "kind": "about", "method": "radiocarbon", "certainty": "good" },
+  "label": "Mal'ta boy",
+  "tier": "minor",
+  "desc": "A juvenile known as MA-1, from the Mal'ta site near Lake Baikal in south-central Siberia, lived about 24,000 years ago and was buried on red ochre with a necklace of 120 bone beads. His genome is basal to modern western Eurasians and closely related to Native Americans, and 14 to 38 percent of Native American ancestry may come from gene flow from his population. The site was dug between 1928 and 1958, and the bones are in the State Hermitage Museum.",
+  "remains": { "kind": "sapiens", "by": "dna", "site": "Mal'ta, south-central Siberia, Russia", "at": [103.5, 52.9], "part": "Skeletal remains of a juvenile, including a humerus", "dated": "direct", "with": "Red ochre, a necklace of 120 bone beads and other ornaments", "now": "In the State Hermitage Museum, Saint Petersburg, Russia" },
+  "sources": [
+    { "title": "Nature: Upper Palaeolithic Siberian genome reveals dual ancestry of Native Americans (2013)", "url": "https://doi.org/10.1038/nature12736", "gives": [-22000], "read": "abstract", "says": "Here we sequence the draft genome of an approximately 24,000-year-old individual (MA-1), from Mal'ta in south-central Siberia, to an average depth of 1×. ... Similarly, we find autosomal evidence that MA-1 is basal to modern-day western Eurasians and genetically closely related to modern-day Native Americans, with no close affinity to east Asians. ... Furthermore, we estimate that 14 to 38% of Native American ancestry may originate through gene flow from this ancient population." },
+    { "title": "Nature: Upper Palaeolithic Siberian genome reveals dual ancestry of Native Americans (2013), author copy in PubMed Central", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4105016/", "read": "full", "says": "In 2009 we visited Hermitage State Museum in St. Petersburg, Russia, and sampled skeletal remains of a juvenile individual (MA-1) from the Mal’ta Upper Palaeolithic site in south-central Siberia. Mal’ta, located along the Belaya River near Lake Baikal, was excavated between 1928 and 1958 ... Accelerator mass spectrometry (AMS) 14C dating of MA-1 produced an age ... We thank the Hermitage State Museum for providing access to the Mal’ta and Afontova Gora-2 human remains." },
+    { "title": "Evolutionary Human Sciences: The Siberian Paleolithic site of Mal'ta, a unique source for the study of childhood archaeology (2021)", "url": "https://doi.org/10.1017/ehs.2021.5", "read": "full", "says": "recovered during the excavations led by M. Gerasimov in 1928-1958 ... The bottom of the burial was covered with red ochre. Various ornaments and utilitarian objects were found amongst the bones: fragments of a tiara made from mammoth ivory, a rich necklace of 120 bone beads ... it is now known from mtDNA isolated from the child's genetic material ... Findings of excavations in 1928/29" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Mal'ta-Buret' culture", "url": "https://en.wikipedia.org/wiki/Mal%27ta%E2%80%93Buret%27_culture" }
+  ],
+  "checked": "2026-12-24"
+}

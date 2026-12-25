@@ -1,0 +1,16 @@
+{
+  "name": "Recuay",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "Highland people of Ancash in Peru, who made kaolin pottery. They lived in places such as Yayno, a fortified hilltop center in use from about 400 to 800 AD.",
+  "sources": [
+    { "title": "Archaeometry: An examination of Recuay kaolin pottery production and exchange through petrography and LA‐ICP‐MS (100-700 CE; Ancash, Peru) (2022)", "url": "https://doi.org/10.1111/arcm.12782", "gives": [100, 700], "read": "abstract", "says": "the production and exchange of kaolin ceramics among Recuay communities in highland Ancash, Peru (ca. 100–700 ce)" },
+    { "title": "Cambridge Archaeological Journal: Fortifications as Warfare Culture: the Hilltop Centre of Yayno (Ancash, Peru), AD 400-800 (2010)", "url": "https://doi.org/10.1017/s095977431000048x", "read": "abstract", "says": "its primaryoccupation dates to cal. AD 400–800, by groups of the Recuay tradition. ... Yayno features an impressive series of natural and built defensive strategies." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Recuay culture", "url": "https://en.wikipedia.org/wiki/Recuay_culture" }
+  ],
+  "phases": [
+    { "from": 100, "to": 600, "shape": [[-78.2, -8.2], [-77.3, -8.3], [-76.8, -9.6], [-77.2, -10.2], [-77.8, -9.7]] }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Çatalhöyük",
+  "group": "middle-east",
+  "certainty": "good",
+  "desc": "A town of the Konya plain in Turkey where houses stood back to back and people came in through the roof. People lived there for more than a thousand years.",
+  "sources": [
+    { "title": "Scientific Reports: New insights on commemoration of the dead through mortuary and architectural use of pigments at Neolithic Çatalhöyük, Turkey (2022)", "url": "https://doi.org/10.1038/s41598-022-07284-3", "gives": [-7100, -5950], "read": "abstract", "says": "Neolithic Çatalhöyük (Turkey, 7100-5950 cal BC)" },
+    { "title": "UNESCO World Heritage List: Neolithic Site of Çatalhöyük", "url": "https://whc.unesco.org/en/list/1405", "gives": [-7400, -5200], "read": "page", "says": "eighteen levels of Neolithic occupation between 7400 bc and 6200 bc ... from 6200 bc to 5200 bc. ... It features a unique streetless settlement of houses clustered back to back with roof access into the buildings" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Çatalhöyük", "url": "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk" }
+  ],
+  "phases": [
+    { "from": -7100, "to": -5950, "shape": [[32, 38.2], [33.4, 38.2], [33.9, 37.6], [33.2, 37.1], [32.2, 37.2]] }
+  ]
+}

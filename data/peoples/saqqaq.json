@@ -1,0 +1,16 @@
+{
+  "name": "Saqqaq",
+  "group": "north-america",
+  "certainty": "approximate",
+  "desc": "The first people known to settle Greenland, known best from frozen sites in Disko Bay on its western coast. Hair kept in frozen ground gave the genome of one of their men in 2010.",
+  "sources": [
+    { "title": "Meddelelser om Grønland. Man & Society: The Frozen Saqqaq Sites of Disko Bay, West Greenland: Qeqertasussuk and Qajaa (2400 to 900 BC) (2017)", "url": "https://doi.org/10.7146/mog-ms.v45.147069", "gives": [-2400, -900], "read": "abstract", "says": "together they cover the entire Saqqaq era in Greenland (c. 2400–900 BC)." },
+    { "title": "Nature: Ancient human genome sequence of an extinct Palaeo-Eskimo (2010)", "url": "https://doi.org/10.1038/nature08835", "read": "full", "says": "Obtained from approximately 4,000-year-old permafrost-preserved hair, the genome represents a male individual from the first known culture to settle in Greenland." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Saqqaq culture", "url": "https://en.wikipedia.org/wiki/Saqqaq_culture" }
+  ],
+  "phases": [
+    { "from": -2400, "to": -900, "shape": [[-56, 73], [-52, 73], [-49.6, 69.4], [-49.6, 65], [-47, 62], [-42, 61], [-42.4, 59.4], [-46, 59.8], [-52, 62.6], [-55, 67], [-55.4, 70]] }
+  ]
+}

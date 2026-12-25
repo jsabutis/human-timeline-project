@@ -1,0 +1,13 @@
+{
+  "year": 1460,
+  "label": "Ollantaytambo",
+  "tier": "minor",
+  "desc": "Pachacuti took this town in the Sacred Valley by force around 1460 and made it one of his royal estates. Manco Inca later made it the capital of his government in exile for two years, and many of its buildings were left unfinished.",
+  "sources": [
+    { "title": "Heritage: Archaeological Restoration and Heritage Actions in Ollantaytambo, by Garcia (2018)", "url": "https://doi.org/10.3390/heritage1020027", "gives": [1460], "read": "full", "says": "Ollantaytambo was originally a pre-Inca foundation, before the Inca ruler Pachakuti Yupanqui incorporated it by force circa 1460 into his personal network of royal states ... Manco Inca, fled the city, he first set the new Inca capital in exile at Ollantaytambo. He held the place for two years ... many of the buildings show evidence of having been abandoned in an unfinished condition" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Ollantaytambo", "url": "https://en.wikipedia.org/wiki/Ollantaytambo" }
+  ],
+  "checked": "2026-12-23"
+}

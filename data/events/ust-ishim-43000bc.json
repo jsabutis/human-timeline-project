@@ -1,0 +1,16 @@
+{
+  "year": -43000,
+  "when": { "kind": "about", "method": "radiocarbon", "certainty": "good" },
+  "label": "Ust'-Ishim",
+  "tier": "minor",
+  "desc": "The shaft of a thigh bone found in 2008 on the bank of the Irtysh river, near Ust'-Ishim in western Siberia, belonged to a man who lived about 45,000 years ago. His genome has been sequenced. It carries Neanderthal ancestry in segments longer than those of people today, which puts the Neanderthal gene flow into his ancestors 7,000 to 13,000 years before he lived.",
+  "remains": { "kind": "sapiens", "by": "dna", "site": "Ust'-Ishim, western Siberia, Russia", "at": [71.2, 57.7], "found": 2008, "part": "The shaft of a thigh bone", "dated": "direct" },
+  "sources": [
+    { "title": "Nature: Genome sequence of a 45,000-year-old modern human from western Siberia (2014)", "url": "https://doi.org/10.1038/nature13810", "gives": [-43000], "read": "abstract", "says": "We present the high-quality genome sequence of a ∼45,000-year-old modern human male from Siberia. ... However, the genomic segments of Neanderthal ancestry are substantially longer than those observed in present-day individuals, indicating that Neanderthal gene flow into the ancestors of this individual occurred 7,000-13,000 years before he lived." },
+    { "title": "Nature: The genome sequence of a 45,000-year-old modern human from western Siberia (2014), author copy in PubMed Central", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4753769/", "read": "full", "says": "In 2008, a relatively complete left human femoral diaphysis was discovered on the banks of the river Irtysh (Fig. 1a, c, d), near the settlement of Ust’-Ishim in western Siberia (Omsk Oblast, Russian Federation). ... Two samples of 890 mg and 450 mg of the bone was removed on separate occasions for dating." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Ust'-Ishim man", "url": "https://en.wikipedia.org/wiki/Ust%27-Ishim_man" }
+  ],
+  "checked": "2026-12-24"
+}

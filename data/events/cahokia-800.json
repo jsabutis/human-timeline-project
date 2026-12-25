@@ -1,0 +1,42 @@
+{
+  "year": 800,
+  "when": {
+    "kind": "span",
+    "from": 800,
+    "to": 1400,
+    "method": "unstated",
+    "certainty": "good"
+  },
+  "label": "Cahokia",
+  "tier": "minor",
+  "desc": "A Native American city across the Mississippi from modern St. Louis, the largest pre-Columbian settlement north of Mexico, occupied mainly from 800 to 1400. At its peak between 1050 and 1150 it may have held 10,000 to 20,000 people, and it came to include some 120 mounds.",
+  "sources": [
+    {
+      "title": "Journal of Field Archaeology: Building Monks Mound, Cahokia, Illinois, a.d. 800 to 1400 (2012)",
+      "url": "https://doi.org/10.1179/0093469012z.00000000027",
+      "gives": [
+        800,
+        1400
+      ],
+      "read": "abstract",
+      "says": "Cahokia (a.d. 800–1400), located near the confluence of the Mississippi and Missouri rivers, was the largest settlement in ancient North America."
+    },
+    {
+      "title": "UNESCO World Heritage List: Cahokia Mounds State Historic Site",
+      "url": "https://whc.unesco.org/en/list/198",
+      "says": "the largest pre-Columbian settlement north of Mexico. It was occupied primarily during the Mississippian period (800 to 1400), when it covered nearly 1,600 ha and included some 120 mounds. ... may have had a population of 10 to 20,000 at its peak between 1050 and 1150.",
+      "gives": [
+        800,
+        1400
+      ],
+      "read": "page"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Cahokia",
+      "url": "https://en.wikipedia.org/wiki/Cahokia"
+    }
+  ],
+  "checked": "2026-12-23"
+}

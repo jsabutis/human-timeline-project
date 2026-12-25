@@ -1,0 +1,17 @@
+{
+  "year": -10700,
+  "when": { "from": -10757, "to": -10606, "kind": "range", "method": "radiocarbon", "certainty": "good" },
+  "label": "Anzick child",
+  "tier": "minor",
+  "desc": "A male infant buried with more than 100 stone and bone tools stained red with ochre, found at Anzick in western Montana in 1968. It is the only known Clovis burial. His bones date to about 12,700 years ago, and his genome is compatible with belonging to a population directly ancestral to many Native Americans today. American Indian tribal members reburied him in June 2014.",
+  "remains": { "kind": "sapiens", "by": "dna", "site": "Anzick site, Montana, United States", "at": [-110.7, 46], "found": 1968, "part": "Partial remains of a male infant", "dated": "direct", "with": "Over 100 Clovis stone and bone tools, all stained red with ochre", "now": "Reburied in June 2014 by American Indian tribal members", "people": "clovis" },
+  "sources": [
+    { "title": "Nature: The genome of a Late Pleistocene human from a Clovis burial site in western Montana (2014)", "url": "https://doi.org/10.1038/nature13025", "gives": [-10757, -10606], "read": "abstract", "says": "Here we report the genome sequence of a male infant (Anzick-1) recovered from the Anzick burial site in western Montana. The human bones date to 10,705 ± 35 (14)C years bp (approximately 12,707-12,556 calendar years bp) and were directly associated with Clovis tools. ... Our data are compatible with the hypothesis that Anzick-1 belonged to a population directly ancestral to many contemporary Native Americans." },
+    { "title": "PNAS: Reassessing the chronology of the archaeological site of Anzick (2018)", "url": "https://doi.org/10.1073/pnas.1803624115", "read": "abstract", "says": "Found in 1968, the archaeological site of Anzick, Montana, contains the only known Clovis burial. Here, the partial remains of a male infant, Anzick-1, were found in association with a Clovis assemblage of over 100 lithic and osseous artifacts-all red-stained with ochre." },
+    { "title": "Billings Gazette: Remains of ancient child ceremoniously reburied (2014)", "url": "http://billingsgazette.com/news/state-and-regional/montana/remains-of-ancient-child-ceremoniously-reburied/article_3fcc174d-6f01-55b9-9923-96c9223ecda8.html/", "read": "page", "says": "Story and Photos by BRETT FRENCH Jun 28, 2014 ... the 12,600-year old remains of an infant boy were ceremoniously reburied on Saturday morning by American Indian tribal members." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Anzick site", "url": "https://en.wikipedia.org/wiki/Anzick_site" }
+  ],
+  "checked": "2026-12-24"
+}

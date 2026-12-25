@@ -1,0 +1,17 @@
+{
+  "name": "Polynesian voyages",
+  "kind": "people",
+  "certainty": "good",
+  "desc": "Voyagers from western Polynesia reached the Society Islands first. Within about three centuries people had settled Hawaii, Rapa Nui and Aotearoa, the last habitable lands on earth without people.",
+  "sources": [
+    { "title": "Proceedings of the National Academy of Sciences: High-precision radiocarbon dating shows recent and rapid initial human colonization of East Polynesia (2010)", "url": "https://doi.org/10.1073/pnas.1015876108", "gives": [1025, 1290], "read": "abstract", "says": "the colonization of East Polynesia occurred in two distinct phases: earliest in the Society Islands A.D. ∼1025-1120, four centuries later than previously assumed; then after 70-265 y, dispersal continued in one major pulse to all remaining islands A.D. ∼1190-1290." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Polynesia", "url": "https://en.wikipedia.org/wiki/Polynesia" }
+  ],
+  "lines": [
+    [[-172, -13.8, 1025], [-159.8, -21.2, 1043], [-149.5, -17.6, 1089], [-140, -9.5, 1199], [-155.5, 19.5, 1253]],
+    [[-149.5, -17.6, 1089], [-135, -23.1, 1199], [-109.4, -27.1, 1226]],
+    [[-149.5, -17.6, 1208], [-159.8, -21.2, 1244], [177, -37.8, 1290]]
+  ]
+}

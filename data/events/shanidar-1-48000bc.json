@@ -1,0 +1,16 @@
+{
+  "year": -48000,
+  "when": { "from": -53000, "to": -43000, "kind": "range", "method": "layers", "certainty": "approximate" },
+  "label": "Shanidar 1",
+  "tier": "minor",
+  "desc": "Shanidar 1 was found in 1957 by Ralph Solecki in Shanidar Cave in Iraqi Kurdistan. A crushing blow to the head early in life damaged his left eye and left him with a withered right arm and a limp, yet all of his injuries show signs of healing and he lived to between 35 and 45. His disabling injuries suggest that others in his group cared for him. Early dating results place him between about 55,000 and 45,000 years ago.",
+  "remains": { "kind": "neanderthal", "by": "form", "site": "Shanidar Cave, Iraqi Kurdistan", "at": [44.2, 36.8], "found": 1957 },
+  "sources": [
+    { "title": "Antiquity: New Neanderthal remains associated with the flower burial at Shanidar Cave (2020)", "url": "https://doi.org/10.15184/aqy.2019.207", "gives": [-53000, -43000], "read": "full", "says": "Shanidar Cave in Iraqi Kurdistan ... The disabling injuries exhibited by Shanidar 1, for example, suggest care for group members ... indicate that this individual, along with the other upper Neanderthal remains (Shanidar 1 and 3), date to c. 55 000–45 000 years ago." },
+    { "title": "Smithsonian Human Origins: Shanidar 1", "url": "https://humanorigins.si.edu/evidence/human-fossils/fossils/shanidar-1", "read": "page", "says": "Site: Shanidar, Iraq Year of Discovery: 1957 Discovered by: Ralph Solecki ... Species: Homo neanderthalensis ... Shanidar 1 experienced a crushing blow to his head. The blow damaged the left eye ... leading to a withered right arm ... enhanced his noticeable limp. All of Shanidar 1’s injuries show signs of healing, so none of them resulted in his death. In fact, scientists estimate he lived until 35–45 years of age." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Shanidar Cave", "url": "https://en.wikipedia.org/wiki/Shanidar_Cave" }
+  ],
+  "checked": "2026-12-24"
+}

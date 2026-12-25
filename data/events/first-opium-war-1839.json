@@ -1,0 +1,17 @@
+{
+  "year": 1839,
+  "label": "First Opium War",
+  "tier": "minor",
+  "desc": "China destroyed British merchants’ opium to enforce its ban on the trade, and war followed. The Treaty of Nanjing of 1842 opened five ports and ceded Hong Kong Island to Britain, the first of what China later called the unequal treaties.",
+  "sources": [
+    { "title": "MIT Visualizing Cultures: The First Opium War, part 1", "url": "https://visualizingcultures.mit.edu/opium_wars_01/ow1_essay01.html", "gives": [1839, 1842], "read": "page", "says": "The Opium Wars of 1839 to 1842 and 1856 to 1860 marked a new stage in China’s relations with the West. China’s military defeats in these wars forced its rulers to sign treaties opening many ports to foreign trade." },
+    { "title": "MIT Visualizing Cultures: The First Opium War, part 2", "url": "https://visualizingcultures.mit.edu/opium_wars_01/ow1_essay02.html", "read": "page", "says": "Beginning in early June, the opium was destroyed in a flamboyant public spectacle." },
+    { "title": "US Office of the Historian: The Opening to China", "url": "https://history.state.gov/milestones/1830-1860/china-1", "read": "page", "says": "it established five treaty ports as open for Chinese-Western trade (Guangzhou, Xiamen, Fuzhou, Ningbo, and Shanghai). ... came to be known as the “unequal treaties”" },
+    { "title": "Treaty of Nanking (1842)", "url": "https://en.wikisource.org/wiki/Treaty_of_Nanking", "read": "page", "says": "His Majesty the Emperor of China cedes to Her Majesty the Queen of Great Britain, &c., the Island of Hong-Kong, to be possessed in perpetuity" },
+    { "title": "MIT Visualizing Cultures: The First Opium War, part 3", "url": "https://visualizingcultures.mit.edu/opium_wars_01/ow1_essay03.html", "read": "page", "says": "ended in August 1842 with the first of the “unequal treaties” that England and the other Western powers expanded on" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: First Opium War", "url": "https://en.wikipedia.org/wiki/First_Opium_War" }
+  ],
+  "checked": "2026-12-23"
+}

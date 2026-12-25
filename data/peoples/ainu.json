@@ -1,0 +1,17 @@
+{
+  "name": "Ainu",
+  "group": "east-asia",
+  "certainty": "approximate",
+  "desc": "Indigenous people of Hokkaido, Sakhalin and the Kuril Islands, whose culture took shape in the 1200s. Large scale Japanese settlement of Hokkaido began only about 150 years ago.",
+  "sources": [
+    { "title": "American Journal of Physical Anthropology: Ethnic derivation of the Ainu inferred from ancient mitochondrial DNA data (2018)", "url": "https://doi.org/10.1002/ajpa.23338", "gives": [1200, null], "read": "full", "says": "the Ainu, the indigenous people living on the northernmost island of Japan, Hokkaido ... who started large-scale immigration into Hokkaido about 150 years ago ... it is generally agreed that the ethnic identity of the Ainu was established in the 13th century AD." },
+    { "title": "AlterNative: What does Ainu cultural revitalisation mean to Ainu and Wajin youth in the 21st century? Case study of Urespa as a place to learn Ainu culture in the city of Sapporo, Japan (2019)", "url": "https://doi.org/10.1177/1177180119846665", "gives": [null, 2026], "read": "abstract", "says": "living experiences of Ainu cultural practices by the students of Urespa." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Ainu people", "url": "https://en.wikipedia.org/wiki/Ainu_people" }
+  ],
+  "phases": [
+    { "from": 1200, "to": 1945, "shape": [[139.6, 41.4], [141.4, 41.2], [145.8, 43], [150, 45.6], [156.4, 50.6], [154.6, 50.6], [147, 46], [144.4, 45], [143.4, 49], [142.6, 50.6], [141.8, 48.6], [141.4, 45]] },
+    { "from": 1946, "to": 2026, "shape": [[139.6, 41.4], [141.4, 41.2], [145.8, 43], [145.4, 44.4], [142, 45.6], [141.2, 43.6]] }
+  ]
+}

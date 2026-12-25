@@ -1,0 +1,16 @@
+{
+  "year": 1258,
+  "label": "Sack of Baghdad",
+  "tier": "minor",
+  "desc": "Hülegü's Mongols conquered Baghdad, capital of the Abbasid Caliphate, in 1258, and the last Abbasid caliph died. One chronicle reports more than 800,000 dead. Yet the city's political, intellectual and institutional life recovered more than the old story of lasting ruin allows.",
+  "sources": [
+    { "title": "Medieval Worlds: The Mongols’ Baghdad: Knowledge Transmission through Manuscript Cultures before and after the Conquest, Introduction, by De Nicola and Löhr (2025)", "url": "https://doi.org/10.1553/medievalworlds_no22_2025s4", "gives": [1258], "read": "abstract", "says": "Although Hülegü’s conquest of the city in 1258 was remembered in Arabic historiography as a profound civilizational rupture, this introduction argues that Baghdad, under Ilkhanid rule (1258-1335), underwent a gradual reconfiguration and remarkable recovery of its political, intellectual, and institutional life." },
+    { "title": "Arabica: Al-awādi al-ğāmia: A Contemporary Account of the Mongol Conquest of Baghdad, 656/1258 (2011)", "url": "https://doi.org/10.1163/157005811x561569", "read": "abstract", "says": "It deals with the conquest of Baghdad by the Mongols and the death of the last Abbasid caliph al-Mustaʿṣim." },
+    { "title": "Medical History: Plague and the Mongol conquest of Baghdad (1258)? A reevaluation of the sources (2024)", "url": "https://doi.org/10.1017/mdh.2023.38", "read": "full", "says": "It was said that the number of dead in Baghdad was more than 800,000 souls" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Siege of Baghdad", "url": "https://en.wikipedia.org/wiki/Siege_of_Baghdad" },
+    { "title": "Wikipedia: Destruction under the Mongol Empire", "url": "https://en.wikipedia.org/wiki/Destruction_under_the_Mongol_Empire" }
+  ],
+  "checked": "2026-12-23"
+}

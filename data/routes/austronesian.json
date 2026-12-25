@@ -1,0 +1,18 @@
+{
+  "name": "Austronesian voyages",
+  "kind": "people",
+  "certainty": "approximate",
+  "desc": "Seafarers and farmers left Taiwan for the Philippines and then spread through the islands of Southeast Asia. Some crossed more than 2,000 km of open sea to the Mariana Islands.",
+  "sources": [
+    { "title": "Scientific Reports: Leveraging known Pacific colonisation times to test models for the ancestry of Southeast Asians (2025)", "url": "https://doi.org/10.1038/s41598-025-20856-3", "gives": [-4000, -1000], "read": "full", "says": "The most widely accepted model for the colonization of Remote Oceania by Austronesian-speaking bearers of the Lapita complex ~ 3 ka (3000 years ago) links it to a broader Neolithic expansion from China, via Taiwan, ~ 4.5-6 ka." },
+    { "title": "Science: Language Phylogenies Reveal Expansion Pulses and Pauses in Pacific Settlement (2009)", "url": "https://doi.org/10.1126/science.1166858", "gives": [-3230, null], "read": "abstract", "says": "the language trees place the Austronesian origin in Taiwan approximately 5230 years ago and reveal a series of settlement pauses and expansion pulses" },
+    { "title": "Antiquity: The first settlement of Remote Oceania: the Philippines to the Marianas (2011)", "url": "https://doi.org/10.1017/s0003598x00068393", "read": "abstract", "says": "a first human expansion into the open Pacific around 1500 BC. The Marianas are separated from the Philippines by 2300km of open sea" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Austronesian peoples", "url": "https://en.wikipedia.org/wiki/Austronesian_peoples" }
+  ],
+  "lines": [
+    [[121, 23.5, -3000], [121.8, 20.3, -2200], [121.5, 16.5, -2000], [123.5, 11, -1800], [122, 3, -1600], [119.5, -3, -1500], [113.5, -6, -1300], [106, -5, -1100]],
+    [[121.5, 16.5, -1700], [133, 16, -1550], [145.7, 15.1, -1500]]
+  ]
+}

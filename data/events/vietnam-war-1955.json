@@ -1,0 +1,43 @@
+{
+  "year": 1955,
+  "label": "Vietnam War",
+  "tier": "major",
+  "desc": "North Vietnam fights the South, where the United States joins in, in a war that runs from 1955 until tanks enter Saigon in April 1975. More than 3 million people are killed, over 58,000 of them Americans.",
+  "sources": [
+    {
+      "title": "American Journal of Human Biology: Parental absence during childhood and weight status in adulthood among middle‐aged community dwellers in rural Vietnam (2022)",
+      "url": "https://doi.org/10.1002/ajhb.23827",
+      "gives": [
+        1955,
+        1975
+      ],
+      "read": "abstract",
+      "says": "during and after the Vietnam War (1955-1975)"
+    },
+    {
+      "title": "US Office of the Historian: Ending the Vietnam War, 1969 to 1973",
+      "url": "https://history.state.gov/milestones/1969-1976/ending-vietnam",
+      "read": "page",
+      "says": "On April 30, 1975, NVA tanks rolled through the gate of the Presidential Palace in Saigon, effectively ending the war."
+    },
+    {
+      "title": "HISTORY: Vietnam War",
+      "url": "https://www.history.com/topics/vietnam-war/vietnam-war-history",
+      "says": "More than 3 million people (including over 58,000 Americans) were killed in the Vietnam War, and more than half of the dead were Vietnamese civilians.",
+      "read": "page"
+    },
+    {
+      "title": "National Archives: Vietnam War U.S. Military Fatal Casualty Statistics",
+      "url": "https://www.archives.gov/research/military/vietnam-war/casualty-statistics",
+      "says": "contains records of 58,220 U.S. military fatal casualties of the Vietnam War.",
+      "read": "page"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Vietnam War",
+      "url": "https://en.wikipedia.org/wiki/Vietnam_War"
+    }
+  ],
+  "checked": "2026-12-23"
+}

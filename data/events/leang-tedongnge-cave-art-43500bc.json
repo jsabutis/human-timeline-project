@@ -1,0 +1,12 @@
+{
+  "year": -43500,
+  "when": { "to": -43500, "kind": "minimum", "method": "uranium-series", "certainty": "good" },
+  "label": "Leang Tedongnge Cave Art",
+  "tier": "minor",
+  "desc": "A painting of a Sulawesi warty pig in Leang Tedongnge cave, Indonesia, is at least 45,500 years old. When published in 2021 it was thought to be the earliest known representational art, a record since passed by older dates from nearby caves.",
+  "sources": [
+    { "title": "Science Advances: Oldest cave art found in Sulawesi (2021)", "url": "https://doi.org/10.1126/sciadv.abd4648", "gives": [-43500], "read": "full", "says": "The oldest, with a minimum age of 45.5 ka, is from Leang Tedongnge." },
+    { "title": "Nature: Narrative cave art in Indonesia by 51,200 years ago (2024)", "url": "https://doi.org/10.1038/s41586-024-07541-7", "read": "full", "says": "Painted at least 51,200 years ago, this narrative composition, which depicts human-like figures interacting with a pig, is now the earliest known surviving example of representational art" }
+  ],
+  "checked": "2026-12-23"
+}

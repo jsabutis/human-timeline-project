@@ -1,0 +1,16 @@
+{
+  "year": -65000,
+  "when": { "to": -65000, "kind": "minimum", "method": "uranium-series", "certainty": "good" },
+  "label": "Callao Cave",
+  "tier": "minor",
+  "desc": "A third metatarsal found in 2007 in Callao Cave, in northern Luzon in the Philippines, was dated directly to a minimum of 66,700 years ago, plus or minus 1,000. Twelve more fossil pieces from at least three individuals were found in the same layer. In 2019 their mix of older and newer anatomical features led researchers to name a new species, Homo luzonensis.",
+  "remains": { "kind": "luzonensis", "by": "form", "site": "Callao Cave, Luzon, Philippines", "at": [121.8, 17.7], "found": 2007, "part": "A foot bone and twelve other fossil pieces from at least three people", "dated": "direct" },
+  "sources": [
+    { "title": "Nature: A new species of Homo from the Late Pleistocene of the Philippines (2019)", "url": "https://doi.org/10.1038/s41586-019-1067-9", "gives": [-65000], "read": "abstract", "says": "A hominin third metatarsal discovered in 2007 in Callao Cave (Northern Luzon, the Philippines) and dated to 67 thousand years ago ... this foot bone ... twelve additional hominin elements that represent at least three individuals that were found in the same stratigraphic layer of Callao Cave as the previously discovered metatarsal. These specimens display a combination of primitive and derived morphological features ... warrants their attribution to a new species, which we name Homo luzonensis" },
+    { "title": "Journal of Human Evolution: New evidence for a 67,000-year-old human presence at Callao Cave, Luzon, Philippines (2010)", "url": "https://doi.org/10.1016/j.jhevol.2010.04.008", "read": "abstract", "says": "Direct dating of the specimen using U-series ablation has provided a minimum age estimate of 66.7+/-1ka" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Callao Cave", "url": "https://en.wikipedia.org/wiki/Callao_Cave" }
+  ],
+  "checked": "2026-12-24"
+}

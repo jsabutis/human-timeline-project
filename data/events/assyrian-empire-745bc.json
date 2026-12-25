@@ -1,0 +1,16 @@
+{
+  "year": -745,
+  "label": "Assyrian Empire",
+  "tier": "major",
+  "desc": "Assyria begins to become a true empire under Tiglath-pileser III, who rules from 745 BC and adds large territories as new provinces. It grows into the largest empire the world had yet seen and is closely associated with mass deportation. Later King Ashurbanipal gathers a great royal library.",
+  "sources": [
+    { "title": "The Encyclopedia of Ancient History: Tiglath-pileser III (2022)", "url": "https://doi.org/10.1002/9781444338386.wbeah24207.pub2", "gives": [-745, null], "read": "abstract", "says": "Tiglath‐pileser III ruled Assyria from 745 to 727 bce. His massive territorial gains and implementation of a well‐organized system of new provinces mark the beginning of Assyria's transformation into a true empire." },
+    { "title": "The Encyclopedia of Empire: Neo-Assyrian Empire (2016)", "url": "https://doi.org/10.1002/9781118455074.wbeoe003", "read": "abstract", "says": "During the early first millennium bce (c.900–612 bce), Assyria was the largest and most powerful state in Southwest Asia ... It was the largest imperial polity in the history of the world, until eclipsed by the Achaemenid Empire of Cyrus the Great" },
+    { "title": "Bulletin of ASOR: Crime and Punishment, Deportation in the Levant in the Age of Assyrian Hegemony (2020)", "url": "https://doi.org/10.1086/710485", "read": "abstract", "says": "Assyrian imperialism is closely associated with the practice of mass deportation." },
+    { "title": "Iraq: The British Museum’s Ashurbanipal Library Project (2004)", "url": "https://doi.org/10.2307/4200559", "read": "abstract", "says": "the significant tablet collection that this Assyrian king assembled for his royal library." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Neo-Assyrian Empire", "url": "https://en.wikipedia.org/wiki/Neo-Assyrian_Empire" }
+  ],
+  "checked": "2026-12-23"
+}

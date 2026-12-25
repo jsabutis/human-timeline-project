@@ -1,0 +1,17 @@
+{
+  "name": "Early Maya",
+  "group": "mesoamerica",
+  "certainty": "good",
+  "same": ["Mayan City-States"],
+  "desc": "The first Maya towns and temples, long before the famous Classic cities. Aguada Fénix, raised between 1000 and 800 BC, is the oldest monumental building known in the Maya area.",
+  "sources": [
+    { "title": "Nature: Monumental architecture at Aguada Fénix and the rise of Maya civilization (2020)", "url": "https://doi.org/10.1038/s41586-020-2343-4", "gives": [-1000, -350], "read": "full", "says": "Middle Preclassic period (1000-350 BC; dates are calibrated throughout) ... We dated this construction to between 1000 and 800 BC using a Bayesian analysis of radiocarbon dates. To our knowledge, this is the oldest monumental construction ever found in the Maya area" },
+    { "title": "Science Advances: An early Maya calendar record from San Bartolo, Guatemala (2022)", "url": "https://doi.org/10.1126/sciadv.abl9290", "gives": [-400, 200], "read": "full", "says": "the Late Preclassic period (400 BCE to 200 CE)" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Preclassic Maya", "url": "https://en.wikipedia.org/wiki/Preclassic_Maya" }
+  ],
+  "phases": [
+    { "from": -1000, "to": -248, "shape": [[-92.4, 17.9], [-90.4, 18.8], [-88.2, 18.6], [-88.6, 16.4], [-89.6, 14.6], [-91.4, 14.6], [-91.6, 16.4]] }
+  ]
+}

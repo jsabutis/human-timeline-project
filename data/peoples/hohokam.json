@@ -1,0 +1,16 @@
+{
+  "name": "Hohokam",
+  "group": "north-america",
+  "certainty": "approximate",
+  "desc": "Desert farmers of southern Arizona who dug long irrigation canals. They farmed the Phoenix Basin for nearly a thousand years.",
+  "sources": [
+    { "title": "Journal of Environmental Quality: A critical evaluation of soil salinization, waterlogging, and agricultural productive capacity in Hohokam irrigation of the Phoenix Basin, Arizona, USA (2023)", "url": "https://doi.org/10.1002/jeq2.20486", "gives": [475, 1450], "read": "abstract", "says": "The Hohokam, who farmed the Phoenix Basin of Arizona, USA, for nearly a millennium (AD 475-1450)" },
+    { "title": "U.S. National Park Service: Casa Grande Ruins, history and culture", "url": "https://www.nps.gov/cagr/learn/historyculture/index.htm", "read": "page", "says": "developed wide-scale irrigation farming and extensive trade connections which lasted over a thousand years until about 1450 C.E." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Hohokam", "url": "https://en.wikipedia.org/wiki/Hohokam" }
+  ],
+  "phases": [
+    { "from": 475, "to": 1450, "shape": [[-113.6, 33.2], [-112, 34.3], [-110.4, 33], [-110.3, 31.2], [-111.8, 30.4], [-113.4, 31.8]] }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Clovis",
+  "group": "north-america",
+  "certainty": "good",
+  "desc": "Hunters who made large fluted spear points, found across much of North America within about 300 years. Other peoples lived in the Americas at the same time, and some came earlier.",
+  "sources": [
+    { "title": "Science Advances: The age of Clovis, 13,050 to 12,750 cal yr B.P. (2020)", "url": "https://doi.org/10.1126/sciadv.aaz0455", "gives": [-11100, -10800], "read": "full", "says": "These radiocarbon ages provide a maximum calibrated (cal) age range for Clovis of ~13,050 to ~12,750 cal yr B.P. ... at least three contemporary archaeological complexes in the Western Hemisphere" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Clovis culture", "url": "https://en.wikipedia.org/wiki/Clovis_culture" }
+  ],
+  "phases": [
+    { "from": -11100, "to": -10800, "shape": [[-122, 47], [-112, 48.6], [-100, 44], [-88, 42.6], [-76, 42.4], [-70, 43.6], [-74, 38.6], [-79.6, 32.4], [-82, 28], [-90, 30.4], [-98, 28], [-106, 28.6], [-112.6, 28.8], [-118, 34.4], [-121.6, 38.6]] }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "year": -31000,
+  "when": { "from": -31000, "to": -18000, "kind": "span", "method": "radiocarbon", "certainty": "good" },
+  "label": "Cosquer Cave",
+  "tier": "minor",
+  "desc": "A decorated cave near Marseille whose original entrance now lies 37 metres below the sea, which rose after the Ice Age. People decorated it on and off between about 33,000 and 20,000 years ago. Its walls carry hand stencils and many animals, horses most often.",
+  "sources": [
+    { "title": "Cosquer Méditerranée: The history of the cave", "url": "https://www.grotte-cosquer.com/en/the-history-of-the-cave/", "gives": [-31000, -17000], "read": "page", "says": "There was a long human occupation of the Cosquer Cave, from 33,000 BP to 19,000 BP ... located 37 metres beneath the sea level" },
+    { "title": "Bradshaw Foundation: Cave paintings of the Cosquer Cave", "url": "https://www.bradshawfoundation.com/cosquer/index.php", "read": "page", "says": "The animals most often represented are the horses (63)" },
+    { "title": "Radiocarbon: Radiocarbon Dating of the Decorated Cosquer Cave (France) (2016)", "url": "https://doi.org/10.1017/rdc.2016.87", "gives": [-31000, -18000], "read": "abstract", "says": "A total of 41 samples were dated with ages ranging from 33,000 to 20,000 cal BP. They show that the cave was intermittently decorated over about 10,000 yr." }
+  ],
+  "checked": "2026-12-23"
+}

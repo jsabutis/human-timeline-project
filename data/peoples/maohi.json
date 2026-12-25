@@ -1,0 +1,18 @@
+{
+  "name": "Māʻohi (Society Islands)",
+  "group": "southeast-asia",
+  "certainty": "approximate",
+  "desc": "Polynesians of Tahiti, Raʻiātea and their neighbors, settled by about 1100 AD. The great temple of Taputapuātea on Raʻiātea was a political, ceremonial and funerary center.",
+  "choice": "The start follows the radiocarbon study of East Polynesia, which puts the first settlement of the Society Islands between about 1025 and 1120.",
+  "sources": [
+    { "title": "Proceedings of the National Academy of Sciences: High-precision radiocarbon dating shows recent and rapid initial human colonization of East Polynesia (2010)", "url": "https://doi.org/10.1073/pnas.1015876108", "gives": [1025, 1120], "read": "abstract", "says": "earliest in the Society Islands A.D. ∼1025-1120, four centuries later than previously assumed" },
+    { "title": "Science: Message in a bottleneck: Nested founder effects from French Polynesia to Rapa Nui and Hawaiʻi (2026)", "url": "https://doi.org/10.1126/science.aec7662", "gives": [null, 2026], "read": "abstract", "says": "Using whole-genome sequences spanning Polynesia ... including a loss-of-function FAN1 mutation common in Eastern Polynesia" },
+    { "title": "UNESCO World Heritage List: Taputapuātea", "url": "https://whc.unesco.org/en/list/1529", "read": "page", "says": "At the heart of the property is the Taputapuātea marae complex, a political, ceremonial and funerary centre." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Society Islands", "url": "https://en.wikipedia.org/wiki/Society_Islands" }
+  ],
+  "phases": [
+    { "from": 1025, "to": 2026, "sea": true, "shape": [[-154.8, -15.6], [-151, -15.6], [-147.8, -17], [-148, -18.6], [-150.4, -18.4], [-154.6, -17]] }
+  ]
+}

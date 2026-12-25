@@ -1,0 +1,12 @@
+{
+  "year": -13000,
+  "when": { "from": -14031, "to": -11212, "kind": "span", "method": "radiocarbon", "certainty": "approximate" },
+  "label": "Font-de-Gaume Cave",
+  "tier": "minor",
+  "desc": "A cave in the Dordogne, France, with painted and engraved bison, horses, mammoths and deer, partly open to the public since 1902. Radiocarbon dates published in 2026 place some of its black drawings between about 13,000 and 16,000 years ago.",
+  "sources": [
+    { "title": "PNAS: Radiocarbon dating and chemical imaging of carbon black-based Paleolithic cave art in the Dordogne region (France) (2026)", "url": "https://doi.org/10.1073/pnas.2524751123", "gives": [-14031, -11212], "read": "full", "says": "the obtained dates are of 13461-13162 calBP for the Bison ... 15981-15121 calBP (upper lip) ... the cavern, which has been partly open to the public since 1902" },
+    { "title": "Scientific Reports: First discovery of charcoal based prehistoric cave art in Dordogne (2023)", "url": "https://doi.org/10.1038/s41598-023-47652-1", "read": "full", "says": "The creation periods of the cave art at Font-de-Gaume are mainly attributed to the Magdalenian period" }
+  ],
+  "checked": "2026-12-23"
+}

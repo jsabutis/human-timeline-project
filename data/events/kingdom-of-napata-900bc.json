@@ -1,0 +1,14 @@
+{
+  "year": -900,
+  "label": "Kingdom of Napata",
+  "tier": "minor",
+  "desc": "Napata, on the Nile in what is now Sudan, was a centre of the Kingdom of Kush, and its Napatan culture lasted from about 900 to 270 BC. In the 8th century BC its rulers took power in Egypt as the 25th Dynasty. Temples, palaces and tombs, some with pyramids, survive around the sacred hill of Gebel Barkal.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Gebel Barkal and the Sites of the Napatan Region", "url": "https://whc.unesco.org/en/list/1073", "gives": [-900, -270], "read": "page", "says": "testimony to the Napatan (900 to 270 BC) and Meroitic (270 BC to 350 AD) cultures, of the second kingdom of Kush. Tombs, with and without pyramids, temples, living complexes and palaces, are to be found on the site. ... the hill of Gebel Barkal has been strongly associated with religious traditions" },
+    { "title": "HISTORY: Ancient Egypt", "url": "https://www.history.com/articles/ancient-egypt", "read": "page", "says": "In the eighth century B.C., Nubian pharaohs beginning with Shabako, ruler of the Nubian kingdom of Kush, established their own dynasty–the 25th–at Thebes." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Kingdom of Kush", "url": "https://en.wikipedia.org/wiki/Kingdom_of_Kush" }
+  ],
+  "checked": "2026-12-23"
+}

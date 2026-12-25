@@ -1,0 +1,18 @@
+{
+  "name": "San",
+  "group": "south-africa",
+  "certainty": "approximate",
+  "desc": "Hunting and gathering peoples of southern Africa, whose way of life dominated the region until herders and farmers arrived about 2,000 years ago. About 100,000 live today in Botswana, Namibia and neighbouring countries.",
+  "sources": [
+    { "title": "Nature Ecology and Evolution: 9,000 years of genetic continuity in southernmost Africa demonstrated at Oakhurst rockshelter (2024)", "url": "https://doi.org/10.1038/s41559-024-02532-3", "gives": [-7000, 2026], "read": "full", "says": "9,000 years of genetic continuity in southernmost Africa ... some southern San in South Africa still preserve this ancient, Pleistocene-derived genetic signature, extending the period of genetic continuity until today." },
+    { "title": "BMC Biology: Male-biased migration from East Africa introduced pastoralism into southern Africa (2021)", "url": "https://doi.org/10.1186/s12915-021-01193-z", "read": "full", "says": "Hunter-gatherer lifestyles dominated the southern African landscape up to ~ 2000 years ago, when herding and farming groups started to arrive in the area." },
+    { "title": "Survival International: Bushmen", "url": "https://www.survivalinternational.org/tribes/bushmen", "read": "page", "says": "There are 100,000 Bushmen in Botswana, Namibia, South Africa, Angola and Zimbabwe. They are the indigenous people of southern Africa, and have lived there for tens of thousands of years." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: San peoples", "url": "https://en.wikipedia.org/wiki/San_people" }
+  ],
+  "phases": [
+    { "from": -7000, "to": -1, "shape": [[12, -17.4], [20, -17.6], [28, -17.8], [33, -20], [35, -24], [32.6, -28.4], [28, -33], [22, -34.4], [18.2, -34.4], [16.6, -29], [14.4, -23]] },
+    { "from": 1, "to": 2026, "shape": [[16.6, -18], [21.4, -17.8], [24.6, -19], [25, -22.6], [22.6, -26], [19.6, -26], [18, -21.6]] }
+  ]
+}

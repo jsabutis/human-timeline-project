@@ -1,0 +1,15 @@
+{
+  "year": -43000,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Murujuga Rock Art",
+  "tier": "minor",
+  "desc": "The Burrup Peninsula and the Dampier Archipelago in Western Australia hold an estimated one to two million rock engravings, one of the densest and most varied collections in the world. They record life there over the last 50,000 years. Some show animals now extinct, such as the thylacine.",
+  "sources": [
+    { "title": "Australian Government, DCCEEW: Murujuga Cultural Landscape", "url": "https://www.dcceew.gov.au/parks-heritage/heritage/places/world/murujuga-cultural-landscape", "gives": [-48000, 2026], "read": "page", "says": "There are an estimated 1-2 million stone carvings in the rocks known as petroglyphs. Murujuga has one of the most dense and diverse concentrations of petroglyphs anywhere in the world. These petroglyphs tell the stories of Ngardai-Ngarli over the last 50,000 years." },
+    { "title": "The Conversation: Why the rock art of Murujuga deserves World Heritage status (2018)", "url": "https://theconversation.com/explainer-why-the-rock-art-of-murujuga-deserves-world-heritage-status-102100", "read": "page", "says": "There are a number of engravings of animals that are now extinct, such as thylacines and a fat-tailed species of kangaroo" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Murujuga", "url": "https://en.wikipedia.org/wiki/Murujuga" }
+  ],
+  "checked": "2026-12-23"
+}

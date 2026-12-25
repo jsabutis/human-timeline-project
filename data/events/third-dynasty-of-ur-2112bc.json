@@ -1,0 +1,18 @@
+{
+  "year": -2112,
+  "label": "Third Dynasty of Ur",
+  "tier": "minor",
+  "desc": "After Akkad falls, the five kings of the Third Dynasty of Ur, from Ur-Nammu to Ibbi-Sin, rule southern Mesopotamia from about 2112 to 2004 BC. Ur-Nammu built the great ziggurat of Ur, and the first known written code of law appeared under this king. The dynasty fought several wars of conquest beyond the frontiers of their kingdom.",
+  "sources": [
+    { "title": "Ur III Period (2112 to 2004 BC)", "url": "https://doi.org/10.3138/9781442657069", "gives": [-2112, -2004], "read": "abstract", "says": "all known royal inscriptions of the five kings of the Third Dynasty of Ur (2112-2004 BC), from Ur-Nammu to Ibbi-Sin" },
+    { "title": "Cuneiform Digital Library Journal: The army of the kings of Ur, the textual evidence (2009)", "url": "https://cdli.earth/articles/cdlj/2009-5.pdf", "read": "full", "says": "rulers of the Third Dynasty of Ur (Ur III) conducted, from the heart of Sumer, several wars of conquest beyond the frontiers of their kingdom" },
+    { "title": "Livius: Ur", "url": "https://www.livius.org/articles/place/ur/", "read": "page", "says": "built by king Ur-Nammu" },
+    { "title": "HISTORY: Mesopotamia", "url": "https://www.history.com/topics/ancient-middle-east/mesopotamia", "read": "page", "says": "Under Ur-Namma, the first known written code of law, the Code of Ur-Nammu, appeared." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Third Dynasty of Ur", "url": "https://en.wikipedia.org/wiki/Third_Dynasty_of_Ur" },
+    { "title": "Wikipedia: Code of Ur-Nammu", "url": "https://en.wikipedia.org/wiki/Code_of_Ur-Nammu" },
+    { "title": "Wikipedia: Ziggurat of Ur", "url": "https://en.wikipedia.org/wiki/Ziggurat_of_Ur" }
+  ],
+  "checked": "2026-12-23"
+}

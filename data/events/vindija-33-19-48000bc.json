@@ -1,0 +1,16 @@
+{
+  "year": -48000,
+  "when": { "from": -63000, "to": -48000, "kind": "range", "method": "unstated", "certainty": "approximate" },
+  "label": "Vindija 33.19",
+  "tier": "minor",
+  "desc": "A female Neanderthal from Vindija Cave in Croatia had her genome sequenced to about 30-fold coverage. She carried 1.6 differences per 10,000 base pairs between the two copies of her genome, fewer than present-day humans, which suggests that Neanderthal populations were small. Her genome allows 10 to 20% more Neanderthal DNA to be identified in present-day humans.",
+  "remains": { "kind": "neanderthal", "by": "dna", "site": "Vindija Cave, Croatia", "at": [16.1, 46.3], "part": "A bone fragment" },
+  "sources": [
+    { "title": "Science: A high-coverage Neandertal genome from Vindija Cave in Croatia (2017)", "url": "https://doi.org/10.1126/science.aao1887", "gives": [-63000, -48000], "read": "abstract", "says": "We sequenced the genome of a female Neandertal from ~50,000 years ago from Vindija Cave, Croatia, to ~30-fold genomic coverage. She carried 1.6 differences per 10,000 base pairs between the two copies of her genome, fewer than present-day humans, suggesting that Neandertal populations were of small size. ... allowing 10 to 20% more Neandertal DNA to be identified in present-day humans ... 50,000- to 65,000-year-old samples from a Neandertal woman found in Vindija, Croatia" },
+    { "title": "Science: A high-coverage Neandertal genome from Vindija Cave in Croatia, full text on PubMed Central (2017)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6185897/", "read": "full", "says": "Vindija 33.19, one of 19 bone fragments from Vindija Cave determined to be of Neandertal origin" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Vindija Cave", "url": "https://en.wikipedia.org/wiki/Vindija_Cave" }
+  ],
+  "checked": "2026-12-24"
+}

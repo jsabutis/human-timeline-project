@@ -1,0 +1,10 @@
+{
+  "year": 1543,
+  "label": "Copernican Revolution",
+  "tier": "minor",
+  "desc": "Nicolaus Copernicus saw his book On the Revolutions in print in 1543. It put the Sun at the centre and set the Earth moving around it. The idea was very controversial, and Copernicus came to be seen as the initiator of the Scientific Revolution.",
+  "sources": [
+    { "title": "Stanford Encyclopedia of Philosophy: Nicolaus Copernicus", "url": "https://plato.stanford.edu/entries/copernicus/", "gives": [1543], "read": "page", "says": "proposed that the sun was stationary in the center of the universe and the earth revolved around it. ... At the time Copernicus’s heliocentric idea was very controversial; nevertheless, it was the start of a change in the way the world was viewed, and Copernicus came to be seen as the initiator of what is commonly known as the Scientific Revolution. ... on 24 May 1543 Copernicus held a copy of the finished work on his deathbed." }
+  ],
+  "checked": "2026-12-23"
+}

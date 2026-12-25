@@ -1,0 +1,16 @@
+{
+  "year": -31,
+  "label": "Battle of Actium",
+  "tier": "minor",
+  "desc": "Octavian defeats Mark Antony off western Greece, and Antony and Cleopatra take their own lives the next year. Egypt passes to Rome, and Octavian, named Augustus in 27 BC, leads the change from republic to empire.",
+  "sources": [
+    { "title": "Livius: Actium (31 BCE)", "url": "https://www.livius.org/articles/battle/actium-31-bce/", "gives": [-31], "read": "page", "says": "Naval Battle of Actium (31 BCE) ... Octavian defeated Mark Antony and founded the monarchy. ... The decisive battle was fought on 2 September 31 ... in 30, Octavian pursued his enemies to Egypt. When he laid siege to Alexandria, Mark Antony and Cleopatra committed suicide. Now, Octavian could start his one-man rule, calling himself Augustus." },
+    { "title": "Livius: Augustus", "url": "https://www.livius.org/articles/person/augustus/", "read": "page", "says": "Augustus: first emperor of the Roman world (27 BCE - 14 CE). ... 16 January 27: Imperator Caesar Divi filius Augustus" },
+    { "title": "HISTORY: Augustus", "url": "https://www.history.com/articles/emperor-augustus", "read": "page", "says": "Augustus led Rome’s transformation from republic to empire" },
+    { "title": "HISTORY: Ancient Egypt", "url": "https://www.history.com/articles/ancient-egypt", "read": "page", "says": "Cleopatra VII–surrendered Egypt to the armies of Octavian (later Augustus) in 31 B.C. Six centuries of Roman rule followed" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Battle of Actium", "url": "https://en.wikipedia.org/wiki/Battle_of_Actium" }
+  ],
+  "checked": "2026-12-23"
+}

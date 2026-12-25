@@ -1,0 +1,15 @@
+{
+  "year": -3360,
+  "when": { "from": -3360, "to": -2440, "kind": "span", "method": "radiocarbon", "certainty": "good" },
+  "label": "Skara Brae",
+  "tier": "minor",
+  "desc": "A Neolithic village in Orkney, Scotland, lived in from about 3360 to 2440 BC, possibly with a long break early on. Stone dressers and box beds survive in its houses, and it is the best preserved group of ancient houses in Western Europe.",
+  "sources": [
+    { "title": "Royal Society Open Science: Rodents: food or pests in Neolithic Orkney (2016)", "url": "https://doi.org/10.1098/rsos.160514", "gives": [-3360, -2440], "read": "full", "says": "inside the settlement complex, covering three phases (phase 0, 1 and 2) of human inhabitation, lasting from ca 3360 to ca 2440 cal BC, with a hiatus of some length (possibly as much as 300 years) between phase 0 and phase 1." },
+    { "title": "Historic Environment Scotland: Skara Brae", "url": "https://www.historicenvironment.scot/visit-a-place/places/skara-brae/", "read": "page", "says": "the best‑preserved group of ancient houses in Western Europe" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Skara Brae", "url": "https://en.wikipedia.org/wiki/Skara_Brae" }
+  ],
+  "checked": "2026-12-23"
+}

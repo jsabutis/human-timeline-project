@@ -1,0 +1,20 @@
+{
+  "name": "Indian Ocean slave trade",
+  "kind": "forced",
+  "certainty": "approximate",
+  "desc": "Captives from East Africa were shipped by force across the Indian Ocean to Arabia, South Asia and the island plantations. The trade grew in the 1800s, and illegal trading went on after Britain ended the legal traffic.",
+  "sources": [
+    { "title": "The American Journal of Human Genetics: The Genetic Legacy of the Indian Ocean Slave Trade: Recent Admixture and Post-admixture Selection in the Makranis of Pakistan (2017)", "url": "https://doi.org/10.1016/j.ajhg.2017.09.025", "gives": [700, null], "read": "abstract", "says": "From the eighth century onward, the Indian Ocean was the scene of extensive trade of sub-Saharan African slaves via sea routes controlled by Muslim Arab and Swahili traders." },
+    { "title": "Oxford Research Encyclopedia of African History: Financing the Indian Ocean Slave Trade (2022)", "url": "https://doi.org/10.1093/acrefore/9780190277734.013.907", "gives": [null, 1900], "read": "abstract", "says": "British anti-slavery activities ultimately put an end to the legal traffic of captives across the Indian Ocean, though illegal trades, new forms of bondage, and internal slaveries continued into the 20th century." },
+    { "title": "Nature: Entwined African and Asian genetic roots of medieval peoples of the Swahili coast (2023)", "url": "https://doi.org/10.1038/s41586-023-05754-w", "read": "full", "says": "In the nineteenth century, the growth of overseas trade, including in enslaved people, led to large-scale population movements from central regions of Africa" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Indian Ocean slave trade", "url": "https://en.wikipedia.org/wiki/Indian_Ocean_slave_trade" }
+  ],
+  "until": 1900,
+  "lines": [
+    [[39.2, -6.2, 700], [47, 2.5, 730], [52.5, 13.5, 760], [59.5, 22.5, 800], [56.5, 26.3, 820], [49.5, 29.5, 850]],
+    [[59.5, 22.5, 900], [66, 23.5, 1000], [72.5, 20, 1300]],
+    [[40.7, -15, 1720], [47, -19.5, 1735], [55.5, -21, 1750], [57.5, -20.2, 1760]]
+  ]
+}

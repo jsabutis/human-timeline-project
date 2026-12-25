@@ -1,0 +1,17 @@
+{
+  "name": "Nuragic Sardinia",
+  "group": "central-europe",
+  "certainty": "approximate",
+  "desc": "People of the island of Sardinia, named for the thousands of stone towers they built, called nuraghi. The towers were in use from about 1700 BC, and later served as places of ritual.",
+  "sources": [
+    { "title": "Nature Communications: Genetic history from the Middle Neolithic to present on the Mediterranean island of Sardinia (2020)", "url": "https://doi.org/10.1038/s41467-020-14523-6", "gives": [-1600, null], "read": "full", "says": "In the middle Bronze Age, about 1600 BCE, the “Nuragic” culture emerged, named for the thousands of distinctive stone towers, known as nuraghi" },
+    { "title": "Open Archaeology: Nuraghi as Ritual Monuments in the Sardinian Bronze and Iron Ages (circa 1700-700 BC) (2022)", "url": "https://doi.org/10.1515/opar-2022-0224", "gives": [-1700, -700], "read": "abstract", "says": "Nuraghi as Ritual Monuments in the Sardinian Bronze and Iron Ages (circa 1700–700 BC)" },
+    { "title": "PLOS ONE: Climbing the Giara: A quantitative reassessment of movement and visibility in the Nuragic landscape of the Gesturi plateau (South-Central Sardinia, Italy) (2023)", "url": "https://doi.org/10.1371/journal.pone.0289023", "read": "full", "says": "The function of nuraghi (ca. 1700-1100 BCE), the most prominent settled monument of the Sardinian Bronze Age" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Nuragic civilization", "url": "https://en.wikipedia.org/wiki/Nuragic_civilization" }
+  ],
+  "phases": [
+    { "from": -1600, "to": -700, "shape": [[8, 41.2], [9.4, 41.4], [9.9, 40.4], [9.7, 39], [8.6, 38.7], [8.2, 39.8]] }
+  ]
+}

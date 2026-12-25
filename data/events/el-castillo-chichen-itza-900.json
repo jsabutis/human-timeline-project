@@ -1,0 +1,38 @@
+{
+  "year": 900,
+  "when": {
+    "kind": "range",
+    "from": 900,
+    "to": 1000,
+    "method": "unstated",
+    "certainty": "approximate"
+  },
+  "label": "El Castillo, Chichen Itza",
+  "tier": "minor",
+  "desc": "A pyramid temple at the centre of the Great Terrace of Chichén Itzá in Yucatán, Mexico, with its final construction in the tenth century. That last phase is closely connected to the cult of the Feathered Serpent.",
+  "sources": [
+    {
+      "title": "Landscapes of the Itza: The Castillo-sub at Chichen Itza (2017)",
+      "url": "https://doi.org/10.5744/florida/9780813054964.003.0006",
+      "gives": [
+        900,
+        1000
+      ],
+      "read": "abstract",
+      "says": "the Castillo remains poorly documented and poorly understood. ... with the final construction (in the tenth century) giving the building a more public, calendrical role closely connected to the cult of the Feathered Serpent."
+    },
+    {
+      "title": "UNESCO World Heritage List: Pre-Hispanic City of Chichen-Itza",
+      "url": "https://whc.unesco.org/en/list/483",
+      "says": "Several buildings have survived, such as the Warriors’ Temple, El Castillo and the circular observatory known as El Caracol.",
+      "read": "page"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: El Castillo, Chichen Itza",
+      "url": "https://en.wikipedia.org/wiki/El_Castillo,_Chichen_Itza"
+    }
+  ],
+  "checked": "2026-12-23"
+}

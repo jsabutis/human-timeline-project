@@ -1,0 +1,16 @@
+{
+  "name": "Tairona",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "People of the Sierra Nevada on the Caribbean coast of Colombia, who built stone terraces and paved paths around Teyuna, also called Ciudad Perdida. The Kogi, Wiwa, Arhuaco and Kankuamo are believed to descend from them.",
+  "sources": [
+    { "title": "Scientific Reports: Ecological legacies of pre-Columbian settlements evident in palm clusters of neotropical mountain forests (2026)", "url": "https://doi.org/10.1038/s41598-026-45976-2", "gives": [1100, 1600], "read": "full", "says": "Teyuna is characterized by substantial engineered features, including terraced platforms and stone retaining walls ... Neguanje (200–1100 CE) and Tairona (1100–1600 CE)." },
+    { "title": "Microorganisms: Toxocara Seroprevalence and Risk Factor Analysis in Four Communities of the Wiwa, an Indigenous Tribe in Colombia (2021)", "url": "https://doi.org/10.3390/microorganisms9081768", "read": "full", "says": "the pre-Columbian culture of the Tairona, of which the Kankuamo, Kogi, and Arhuacos, as well as the Wiwa, are the believed direct descendants" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Tairona", "url": "https://en.wikipedia.org/wiki/Tairona" }
+  ],
+  "phases": [
+    { "from": 1100, "to": 1600, "shape": [[-74.3, 11.4], [-73.2, 11.4], [-73, 10.9], [-73.5, 10.4], [-74.2, 10.7]] }
+  ]
+}

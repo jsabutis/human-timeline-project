@@ -1,0 +1,17 @@
+{
+  "year": -48000,
+  "when": { "from": -188000, "to": -48000, "kind": "span", "method": "unstated", "certainty": "approximate" },
+  "label": "Homo floresiensis",
+  "tier": "minor",
+  "desc": "A human species about a metre tall, found in 2003 at Liang Bua cave on Flores, Indonesia, and nicknamed the Hobbit. Its bones date to between about 100,000 and 60,000 years ago, and stone tools linked to it continue until about 50,000 years ago.",
+  "remains": { "kind": "floresiensis", "by": "form", "site": "Liang Bua, Flores, Indonesia", "at": [120.5, -8.5], "found": 2003, "part": "A nearly complete female skeleton", "dated": "layer" },
+  "sources": [
+    { "title": "Smithsonian Human Origins: Homo floresiensis", "url": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-floresiensis", "gives": [-188000, -48000], "read": "page", "says": "Discovery Date: 2003 ... The fossils of H. floresiensis date to between about 100,000 and 60,000 years ago, and stone tools made by this species date to between about 190,000 and 50,000 years old. ... found LB-1 ... a nearly complete female skeleton of a tiny human ... in Liang Bua cave on the island of Flores, Indonesia." },
+    { "title": "Nature: A new small-bodied hominin from the Late Pleistocene of Flores, Indonesia (2004)", "url": "https://doi.org/10.1038/nature02999", "read": "abstract", "says": "an adult hominin with stature and endocranial volume approximating 1 m and 380 cm3 ... The combination of primitive and derived features assigns this hominin to a new species, Homo floresiensis." },
+    { "title": "Nature: Revised stratigraphy and chronology for Homo floresiensis at Liang Bua in Indonesia (2016)", "url": "https://doi.org/10.1038/nature17179", "gives": [-188000, -48000], "read": "abstract", "says": "the skeletal remains of H. floresiensis and the deposits containing them are dated to between about 100 and 60 kyr ago, whereas stone artefacts attributable to this species range from about 190 to 50 kyr in age." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Liang Bua", "url": "https://en.wikipedia.org/wiki/Liang_Bua" }
+  ],
+  "checked": "2026-12-24"
+}

@@ -1,0 +1,13 @@
+{
+  "year": -75000,
+  "when": { "from": -84000, "to": -66000, "kind": "range", "method": "luminescence", "certainty": "approximate" },
+  "label": "Tam Pa Ling",
+  "tier": "minor",
+  "desc": "A cave in northern Laos where a partial skull was found in 2009. Modern humans were in Southeast Asia by at least 46,000 years ago, and a frontal bone and a piece of shin bone from the deepest layers show them there by about 70,000 years ago. The layers in the cave span about 86,000 years.",
+  "remains": { "kind": "sapiens", "by": "form", "site": "Tam Pa Ling cave, Laos", "at": [103.4, 20.2], "found": 2009, "part": "A partial skull, a frontal bone and a piece of shin bone", "dated": "layer" },
+  "sources": [
+    { "title": "Nature Communications: Early presence of Homo sapiens in Southeast Asia by 86-68 kyr at Tam Pà Ling, Northern Laos (2023)", "url": "https://doi.org/10.1038/s41467-023-38715-y", "gives": [-84000, -66000], "read": "abstract", "says": "by 86-68 kyr at Tam Pà Ling, Northern Laos ... We report on a recently discovered frontal bone (TPL 6) and tibial fragment (TPL 7) found in the deepest layers of TPL. Bayesian modeling of luminescence dating of sediments and U-series and combined U-series-ESR dating of mammalian teeth reveals a depositional sequence spanning ~86 kyr. TPL 6 confirms the presence of H. sapiens by 70 ± 3 kyr, and TPL 7 extends this range to 77 ± 9 kyr" },
+    { "title": "PNAS: Anatomically modern human in Southeast Asia (Laos) by 46 ka (2012), full text in PubMed Central", "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3437904/", "read": "full", "says": "Radiocarbon and luminescence dating of the surrounding sediments provide a minimum age of 51-46 ka ... The cranium has a derived modern human morphology in features of the frontal, occipital, maxillae, and dentition. ... A partial cranium of an early modern human from Tam Pa Ling (TPL), northern Laos, which was discovered in 2009" }
+  ],
+  "checked": "2026-12-24"
+}

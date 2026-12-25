@@ -1,0 +1,20 @@
+{
+  "name": "Blackfoot (Niitsítapi)",
+  "group": "north-america",
+  "certainty": "approximate",
+  "desc": "Buffalo hunters of the northern Great Plains, who carved and painted on the cliffs of the Milk River. In Canada’s 2021 census, 18,485 people reported Blackfoot ancestry.",
+  "estimate": true,
+  "sources": [
+    { "title": "UNESCO World Heritage List: Writing-on-Stone / Áísínai’pi", "url": "https://whc.unesco.org/en/list/1597", "read": "page", "says": "The Blackfoot Confederacy (Siksikáíítsitapi) left engravings and paintings on the sandstone walls of the Milk River Valley ... This landscape is considered sacred to the Blackfoot people, and their centuries-old traditions are perpetuated through ceremonies" },
+    { "title": "Science Advances: Genomic analyses correspond with deep persistence of peoples of Blackfoot Confederacy from glacial times (2024)", "url": "https://doi.org/10.1126/sciadv.adl6595", "read": "full", "says": "Ancestors of the Blackfoot were mobile, specialized bison hunters who inhabited the Rocky Mountain Front and adjacent Northwestern Plains. ... The best-fitting model shows a split time of the present-day Blood/Blackfoot at 18,104 years ago" },
+    { "title": "The Canadian Encyclopedia: Niitsitapi (Blackfoot)", "url": "https://www.thecanadianencyclopedia.ca/en/article/blackfoot-nation", "read": "page", "says": "Their hunting area included the rich bison ranges of southern Alberta and northern Montana. In the 2021 census, 18,485 people identified as having Blackfoot ancestry." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Blackfoot Confederacy", "url": "https://en.wikipedia.org/wiki/Blackfoot_Confederacy" }
+  ],
+  "phases": [
+    { "from": 1000, "to": 1699, "certainty": "approximate", "shape": [[-114.6, 52.4], [-110, 52.8], [-107.6, 50.6], [-108.6, 47.2], [-112.4, 46.8], [-114, 49]] },
+    { "from": 1700, "to": 1886, "shape": [[-114.6, 52.4], [-110, 52.8], [-107.6, 50.6], [-108.6, 47.2], [-112.4, 46.8], [-114, 49]] },
+    { "from": 1887, "to": 2026, "shape": [[-114.2, 50.9], [-112.4, 50.9], [-112, 49.4], [-112.2, 48.2], [-113.5, 48.2], [-113.9, 49.6]] }
+  ]
+}

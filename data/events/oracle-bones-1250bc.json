@@ -1,0 +1,16 @@
+{
+  "year": -1250,
+  "label": "Oracle Bones",
+  "tier": "minor",
+  "desc": "Diviners of the late Shang court applied heat to cattle bones and turtle shells and read the cracks that formed, then carved divination records into them. Radiocarbon dates on the bones put King Wu Ding's reign at about 1254 to 1197 BC. The script on them is the earliest Chinese writing known.",
+  "sources": [
+    { "title": "Radiocarbon: Radiocarbon dating of oracle bones of late Shang period in ancient China (2020)", "url": "https://doi.org/10.1017/rdc.2020.90", "gives": [-1254, -1197], "read": "full", "says": "King Wu Ding (who is called Wu Ting in some literature) reigned during 1254 BC to 1197 BC ... Oracle bone script is the earliest Chinese writing known to date" },
+    { "title": "HISTORY: Shang Dynasty", "url": "https://www.history.com/topics/ancient-china/shang-dynasty", "read": "page", "says": "Chinese characters first appeared during the Shang Dynasty inscribed on cattle bone and tortoise shells." },
+    { "title": "Asia for Educators, Columbia University: Timelines, China", "url": "https://afe.easia.columbia.edu/timelines/china_timeline.htm", "read": "page", "says": "characterized by its writing system, practice of divination, walled cities, bronze technology" },
+    { "title": "Early China: 12. An Experiment in Making Late Shang Oracle Bones (1986)", "url": "https://doi.org/10.1017/s0362502800002996", "read": "abstract", "says": "drilling of burning-pits and application of heat, the reading by the diviners of the resulting cracks" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Oracle bone", "url": "https://en.wikipedia.org/wiki/Oracle_bone" }
+  ],
+  "checked": "2026-12-23"
+}

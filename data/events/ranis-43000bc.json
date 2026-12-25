@@ -1,0 +1,16 @@
+{
+  "year": -43000,
+  "when": { "from": -47590, "to": -40250, "kind": "range", "method": "radiocarbon", "certainty": "good" },
+  "label": "Ranis",
+  "tier": "minor",
+  "desc": "Eleven bone fragments from Ilsenhöhle cave in Ranis, Germany, come from modern humans who lived about 45,000 years ago. They were found in two digs, in 1932 to 1938 and in 2016 to 2022. DNA shows that at least some of these people belonged to a group closely linked by family ties, and that they were distant kin of the Zlatý kůň skull in Czechia.",
+  "remains": { "kind": "sapiens", "by": "dna", "site": "Ilsenhöhle cave, Ranis, Germany", "at": [11.6, 50.7], "found": 1932, "part": "Eleven bone fragments", "dated": "direct", "with": "A Lincombian-Ranisian-Jerzmanowician assemblage of artefacts" },
+  "sources": [
+    { "title": "Nature: Earliest modern human genomes constrain timing of Neanderthal admixture (2025)", "url": "https://doi.org/10.1038/s41586-024-08420-x", "gives": [-47590, -40250], "read": "full", "says": "approximately 45,000-year-old remains from Ilsenhöhle in Ranis, Germany ... 11 bone fragments that were found at Ilsenhöhle in Ranis, Germany (hereafter, 'Ranis'), in association with the LRJ during two separate excavations of the site (1932–1938 and 2016–2022). These bone fragments were directly radiocarbon-dated to between 42,200 and 49,540 calibrated years before the present (cal bp) ... the Ranis individuals belonged, at least partially, to a group closely linked by familial relationships" },
+    { "title": "Nature: Homo sapiens reached the higher latitudes of Europe by 45,000 years ago (2024)", "url": "https://doi.org/10.1038/s41586-023-06923-7", "read": "full", "says": "the Lincombian-Ranisian-Jerzmanowician (LRJ), which has been described in northwestern and central Europe ... human remains directly associated with an LRJ assemblage at the site Ilsenhöhle in Ranis (Germany). These human remains are among the earliest directly dated Upper Palaeolithic H. sapiens remains in Eurasia ... The site Ilsenhöhle in Ranis (50° 39.7563′ N, 11° 33.9139′ E, hereafter Ranis)" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Ranis", "url": "https://en.wikipedia.org/wiki/Ranis" }
+  ],
+  "checked": "2026-12-24"
+}

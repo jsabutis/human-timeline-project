@@ -1,0 +1,13 @@
+{
+  "year": 711,
+  "label": "Moorish Conquest of Iberia",
+  "tier": "minor",
+  "desc": "Armies of the Umayyad Caliphate cross the Strait of Gibraltar in 711 and overrun the Visigothic kingdom, though they never control the whole peninsula. Muslim ruled al-Andalus reaches its peak in the 10th century.",
+  "sources": [
+    { "title": "OpenStax World History: The Post-Roman West", "url": "https://openstax.org/books/world-history-volume-1/pages/13-1-the-post-roman-west-in-the-early-middle-ages", "gives": [711], "read": "page", "says": "In 711, however, the armies of the Umayyad Caliphate crossed the Strait of Gibraltar and overran the kingdom. The Umayyad armies that invaded Spain never succeeded in controlling the entire peninsula ... Al-Andalus reached its peak in the tenth century." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Muslim conquest of the Iberian Peninsula", "url": "https://en.wikipedia.org/wiki/Muslim_conquest_of_the_Iberian_Peninsula" }
+  ],
+  "checked": "2026-12-23"
+}

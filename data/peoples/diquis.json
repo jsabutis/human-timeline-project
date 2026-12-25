@@ -1,0 +1,15 @@
+{
+  "name": "Diquís",
+  "group": "mesoamerica",
+  "certainty": "approximate",
+  "desc": "Chiefdoms of southern Costa Rica who made near perfect stone spheres, the largest over 2.5 meters wide. What the spheres meant is still unknown.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Precolumbian Chiefdom Settlements with Stone Spheres of the Diquís", "url": "https://whc.unesco.org/en/list/1453", "gives": [500, 1500], "read": "page", "says": "social, economic and political systems of the period AD 500 to 1500. ... stone spheres, between 0.7 m and 2.57 m in diameter, whose meaning, use and production remain largely a mystery. The spheres are distinctive for their perfection" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Diquis", "url": "https://en.wikipedia.org/wiki/Diquis" }
+  ],
+  "phases": [
+    { "from": 500, "to": 1500, "shape": [[-84, 9.4], [-83.2, 9.5], [-82.7, 8.8], [-82.9, 8.2], [-83.8, 8.4]] }
+  ]
+}

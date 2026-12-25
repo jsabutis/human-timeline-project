@@ -1,0 +1,13 @@
+{
+  "year": -46000,
+  "when": { "to": -46000, "kind": "minimum", "method": "uranium-series", "certainty": "good" },
+  "label": "Leang Bulu' Sipong",
+  "tier": "minor",
+  "desc": "A painting in a Sulawesi cave shows figures that seem part human and part animal hunting wild pigs and dwarf buffaloes. A new dating method showed in 2024 that it is at least 48,000 years old, more than 4,000 years older than first thought.",
+  "choice": "We follow the 2024 Nature study, which dated the painting again with a better method, over the 2019 minimum of 43,900 years.",
+  "sources": [
+    { "title": "Nature: Earliest hunting scene in prehistoric art (2019)", "url": "https://doi.org/10.1038/s41586-019-1806-y", "gives": [-41900], "read": "abstract", "says": "portrays several figures that appear to represent therianthropes hunting wild pigs and dwarf bovids; this painting has been dated to at least 43.9 ka on the basis of uranium-series analysis of overlying speleothems." },
+    { "title": "Nature: Narrative cave art in Indonesia by 51,200 years ago (2024)", "url": "https://doi.org/10.1038/s41586-024-07541-7", "gives": [-46000], "read": "full", "says": "a hunting scene from Leang Bulu’ Sipong 4, which was originally dated using the previous approach to a minimum of 43,900 thousand years ago (ka)3, has a minimum age of 50.2 ± 2.2 ka, and so is at least 4,040 years older than thought. ... with a new minimum age of 48 ka." }
+  ],
+  "checked": "2026-12-23"
+}

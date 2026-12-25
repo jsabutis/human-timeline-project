@@ -1,0 +1,14 @@
+{
+  "year": 1980,
+  "label": "Iran-Iraq War",
+  "tier": "minor",
+  "desc": "Saddam Hussein's forces invade Iran in September 1980, starting a war that lasts nearly eight years. It ends in stalemate in 1988, after more than half a million soldiers and civilians are killed.",
+  "sources": [
+    { "title": "HISTORY: Iran-Iraq War", "url": "https://www.history.com/topics/middle-east/iran-iraq-war", "gives": [1980, 1988], "read": "page", "says": "In September 1980, Iraqi forces launched a full-scale invasion of neighboring Iran, beginning the Iran-Iraq War. ... the conflict ended in an effective stalemate and a cease-fire nearly eight years later, after more than half a million soldiers and civilians had been killed. ... In the spring of 1988, with Iran demoralized by its many failed offensives" },
+    { "title": "United Nations Peacekeeping: Iran-Iraq, UNIIMOG background", "url": "https://peacekeeping.un.org/mission/past/uniimogbackgr.html", "gives": [1980, 1988], "read": "page", "says": "the formal commencement of the ceasefire on 20 August 1988. ... Attempts by the United Nations to seek an end to the war dated back to 1980, when an outbreak of armed conflict between Iran and Iraq" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Iran-Iraq War", "url": "https://en.wikipedia.org/wiki/Iran%E2%80%93Iraq_War" }
+  ],
+  "checked": "2026-12-23"
+}

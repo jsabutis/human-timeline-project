@@ -1,0 +1,13 @@
+{
+  "year": 1562,
+  "label": "French Wars of Religion",
+  "tier": "minor",
+  "desc": "A series of civil wars between French Catholics and Huguenots, often counted as eight, ran from 1562 to 1598. In the St Bartholomew massacre of 1572 and the killings that followed across the country, some thousands of Huguenots died. The Edict of Nantes ended the wars, granting the Huguenots limited tolerance.",
+  "sources": [
+    { "title": "Musée protestant: The eight wars of religion", "url": "https://museeprotestant.org/en/notice/the-eight-wars-of-religion-1562-1598/", "gives": [1562, 1598], "read": "page", "says": "The eight wars of religion (1562-1598) ... Eight wars of religion were to succeed each other throughout 36 years, with periodic interruptions of fragile peace. The wars will cease with the Edict of Nantes (30th of April 1598), an edict that established a limited civil tolerance. ... a savage massacre that will go on until the 29th of August with some 4000 victims. The massacre spread throughout country areas and resulted in some 10.000." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: French Wars of Religion", "url": "https://en.wikipedia.org/wiki/French_Wars_of_Religion" }
+  ],
+  "checked": "2026-12-23"
+}

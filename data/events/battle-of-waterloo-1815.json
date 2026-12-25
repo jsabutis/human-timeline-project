@@ -1,0 +1,14 @@
+{
+  "year": 1815,
+  "label": "Battle of Waterloo",
+  "tier": "minor",
+  "desc": "Napoleon’s final defeat, on 18 June 1815, at the hands of a coalition led by Wellington and Blücher. He was exiled to Saint Helena, where he died in 1821.",
+  "sources": [
+    { "title": "National Army Museum: Battle of Waterloo", "url": "https://www.nam.ac.uk/explore/battle-waterloo", "gives": [1815], "read": "page", "says": "The Battle of Waterloo was fought on 18 June 1815 between Napoleon’s French Army and a coalition led by the Duke of Wellington and Marshal Blücher." },
+    { "title": "HISTORY: Napoleon Bonaparte", "url": "https://www.history.com/topics/european-history/napoleon", "read": "page", "says": "In October 1815, Napoleon was exiled to the remote, British-held island of Saint Helena in the South Atlantic Ocean. He died there on May 5, 1821," }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Napoleonic Wars", "url": "https://en.wikipedia.org/wiki/Napoleonic_Wars" }
+  ],
+  "checked": "2026-12-23"
+}

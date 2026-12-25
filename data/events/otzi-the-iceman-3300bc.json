@@ -1,0 +1,20 @@
+{
+  "year": -3300,
+  "when": { "from": -3400, "to": -3150, "kind": "range", "method": "unstated", "certainty": "good" },
+  "label": "Ötzi the Iceman",
+  "tier": "minor",
+  "desc": "A Copper Age man who died in the Alps about 5,300 years ago and was preserved in the ice. Hikers found him in 1991. An arrowhead lodged in his left shoulder and a deep wound there show that he was shot, and researchers treat his death as murder.",
+  "remains": { "kind": "sapiens", "by": "dna", "site": "Tisenjoch pass, Ötztal Alps, Italy", "at": [10.8, 46.8], "found": 1991, "part": "A body preserved naturally in the ice", "with": "His clothing and equipment, including an axe, a dagger and a bow", "now": "South Tyrol Museum of Archaeology, Bolzano, Italy, kept in a cold cell" },
+  "sources": [
+    { "title": "South Tyrol Museum of Archaeology: Ötzi the Iceman", "url": "https://www.iceman.it/en/the-iceman/", "gives": [-3300], "read": "page", "says": "He was discovered accidentally by hikers in 1991, together with his clothing and equipment, on the Schnalstal/Val Senales Valley glacier ... Over 5300 years ago, Ötzi was crossing Tisenjoch/Giogo di Tisa in the Schnalstal/Val Senales Valley, South Tyrol, where he was murdered and preserved naturally in the ice ... Ötzi and his artefacts have been exhibited at the South Tyrol Museum of Archaeology in Bolzano, Italy since 1998. The mummy is stored in a specially devised cold cell" },
+    { "title": "South Tyrol Museum of Archaeology: The discovery", "url": "https://www.iceman.it/en/the-discovery/", "read": "page", "says": "Only his axe was taken down to the valley ... Adjacent to the body was a dagger and nearby a long stick that was later identified as a bow ... Ötzi had been found only 92.56m from the border on the South Tyrol side in Italy" },
+    { "title": "Nature Communications: New insights into the Tyrolean Iceman's origin and phenotype as inferred by whole-genome sequencing (2012)", "url": "https://doi.org/10.1038/ncomms1701", "read": "abstract", "says": "was discovered in 1991 on the Tisenjoch Pass in the Italian part of the Ötztal Alps ... we report the complete genome sequence of the Iceman" },
+    { "title": "Scientific Reports: New insights on Ötzi’s injuries from a clinical perspective (2025)", "url": "https://doi.org/10.1038/s41598-025-27969-9", "gives": [-3400, -3150], "read": "full", "says": "He dates back to 5,350 to 5,100 years before the present." },
+    { "title": "International Journal of Legal Medicine: Ötzi the Iceman: forensic 3D reconstructions of a 5300-year-ago murder case (2025)", "url": "https://doi.org/10.1007/s00414-025-03510-5", "read": "abstract", "says": "A deep wound on his left shoulder and an arrowhead lodged between his rib cage and left scapula have been central to determining his final moments." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Ötzi", "url": "https://en.wikipedia.org/wiki/%C3%96tzi" },
+    { "title": "Wikipedia: Ötztaler Alpen (German)", "url": "https://de.wikipedia.org/wiki/%C3%96tztaler_Alpen" }
+  ],
+  "checked": "2026-12-24"
+}

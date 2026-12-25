@@ -1,0 +1,13 @@
+{
+  "year": -10600,
+  "when": { "from": -10600, "to": -9800, "kind": "range", "method": "unstated", "certainty": "approximate" },
+  "label": "Amazon Rock Art",
+  "tier": "major",
+  "desc": "Thousands of ochre paintings cover nearly 13 kilometres of rock in the Serranía de la Lindosa, Colombian Amazon, begun perhaps 12,600 years ago, though the paintings themselves have not been directly dated. Some researchers see Ice Age animals in them, such as giant sloths and relatives of elephants, although that reading is disputed.",
+  "sources": [
+    { "title": "Live Science: Canvas of ice age beasts discovered in Amazon rainforest (2020)", "url": "https://www.livescience.com/ice-age-rock-art-amazon.html", "gives": [-10600, -9800], "read": "page", "says": "spans nearly 8 miles (13 kilometers) of rock on the hills above three rock shelters in the Colombian Amazon ... Indigenous people likely started painting these images at the archaeological site of Serranía La Lindosa, on the northern edge of the Colombian Amazon, toward the end of the last ice age, about 12,600 to 11,800 years ago." },
+    { "title": "Philosophical Transactions B: Ice Age megafauna rock art in the Colombian Amazon (2022)", "url": "https://doi.org/10.1098/rstb.2020.0496", "read": "abstract", "says": "the identification of extinct megafauna from rock art is controversial. Here, we examine potential megafauna depictions in the rock art of Serranía de la Lindosa, Colombian Amazon, that includes a giant sloth, a gomphothere" },
+    { "title": "Arts: ‘A World of Knowledge’: Rock Art, Ritual, and Indigenous Belief at Serranía De La Lindosa in the Colombian Amazon (2024)", "url": "https://doi.org/10.3390/arts13040135", "read": "full", "says": "Attempts to directly date the parietal images are ongoing." }
+  ],
+  "checked": "2026-12-23"
+}

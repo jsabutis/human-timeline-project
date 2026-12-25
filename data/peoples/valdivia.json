@@ -1,0 +1,16 @@
+{
+  "name": "Valdivia",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "Early villages on the coast of Ecuador that made some of the oldest pottery in the region. Residues in their vessels show that they used cacao that came from across the Andes.",
+  "sources": [
+    { "title": "Scientific Reports: A revisited history of cacao domestication in pre-Columbian times revealed by archaeogenomic approaches (2024)", "url": "https://doi.org/10.1038/s41598-024-53010-6", "gives": [-3900, -1400], "read": "full", "says": "Valdivia 3900–1400 BC ... In samples from the Valdivia culture sites, dating to Phase III (2950-2600 BC), the presence of T. cacao genotypes originating from the Peruvian Marañon and Nanay groups suggests that people in this region had early long-standing contacts with the Peruvian Amazon." },
+    { "title": "Radiocarbon: Insights into the Earliest Formative Period of Coastal Ecuador: New Evidence and Radiocarbon Dates from the Real Alto Site (2016)", "url": "https://doi.org/10.1017/rdc.2015.23", "read": "abstract", "says": "Since the late 1950s, the earliest pottery has been attributed to the materials of the Early Formative Valdivia culture" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Valdivia culture", "url": "https://en.wikipedia.org/wiki/Valdivia_culture" }
+  ],
+  "phases": [
+    { "from": -3900, "to": -1400, "shape": [[-81.2, -2.8], [-80.9, -1], [-79.8, -1.1], [-79.6, -2.6], [-80.3, -3.3]] }
+  ]
+}

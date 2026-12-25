@@ -1,0 +1,13 @@
+{
+  "year": -63000,
+  "when": { "kind": "about", "method": "luminescence", "certainty": "disputed" },
+  "label": "Madjedbebe",
+  "tier": "major",
+  "desc": "A sandstone rock shelter in Arnhem Land, Australia, where a 2017 study dated the first human occupation to around 65,000 years ago. The finds include grinding stones, ground ochre and what are believed to be the oldest edge ground hatchet heads in the world. The date is disputed, and some researchers argue that an age above 50,000 years is unlikely to be valid.",
+  "sources": [
+    { "title": "Nature: Human occupation of northern Australia by 65,000 years ago (2017)", "url": "https://doi.org/10.1038/nature22968", "gives": [-63000], "read": "abstract", "says": "Human occupation began around 65,000 years ago, with a distinctive stone tool assemblage including grinding stones, ground ochres, reflective additives and ground-edge hatchet heads." },
+    { "title": "UW News: Artifacts suggest humans arrived in Australia earlier than thought (2017)", "url": "https://www.washington.edu/news/2017/07/19/artifacts-suggest-humans-arrived-in-australia-earlier-than-thought/", "read": "page", "says": "what are believed to be the world’s oldest edge-ground hatchets" },
+    { "title": "PNAS: When did Homo sapiens first reach Southeast Asia and Sahul (2018)", "url": "https://doi.org/10.1073/pnas.1808385115", "read": "abstract", "argued": true, "says": "We find that an age estimate of >50 ka for this site is unlikely to be valid." }
+  ],
+  "checked": "2026-12-23"
+}

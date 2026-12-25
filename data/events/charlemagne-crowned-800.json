@@ -1,0 +1,13 @@
+{
+  "year": 800,
+  "label": "Charlemagne Crowned",
+  "tier": "minor",
+  "desc": "On Christmas Day, Pope Leo III crowns Charlemagne Emperor of the Romans. His empire stretched from modern France to Germany and northern Italy, uniting western Europe for the first time since the collapse of Roman authority.",
+  "sources": [
+    { "title": "OpenStax World History: The Post-Roman West", "url": "https://openstax.org/books/world-history-volume-1/pages/13-1-the-post-roman-west-in-the-early-middle-ages", "gives": [800], "read": "page", "says": "uniting western Europe for the first time since the collapse of Roman authority. On Christmas Day in the year 800, Charlemagne was crowned Emperor of the Romans by Pope Leo III." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Charlemagne", "url": "https://en.wikipedia.org/wiki/Charlemagne" }
+  ],
+  "checked": "2026-12-23"
+}

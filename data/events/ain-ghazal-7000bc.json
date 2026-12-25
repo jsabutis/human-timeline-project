@@ -1,0 +1,16 @@
+{
+  "year": -7000,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Ain Ghazal",
+  "tier": "minor",
+  "desc": "One of the largest early Neolithic villages in the Near East, in what is now Amman, Jordan, first settled about 7250 BC and covering some ten hectares. Excavators found a cache of human statues and busts made of lime plaster. They are among the earliest known large human figures.",
+  "sources": [
+    { "title": "Denise Schmandt-Besserat, University of Texas: Ain Ghazal", "url": "https://sites.utexas.edu/dsb/tokens/ain-ghazal/", "gives": [-7250, -5000], "read": "page", "says": "‘Ain Ghazal was first settled about 7250 B.C. ... The site was abandoned in the Yarmoukian period ca. 5000 BC." },
+    { "title": "Paléorient: Ritual and Ceremony at Neolithic Ain Ghazal (Jordan) (1983)", "url": "https://doi.org/10.3406/paleo.1983.4339", "read": "abstract", "says": "Ain Ghazal is one of the largest Early Neolithic villages in the Near East, covering some ten to eleven hectares in extent. In 1983 a cache of twenty-two human statues and busts was discovered" },
+    { "title": "Archaeology International: The statues of 'Ain Ghazal: discovery, recovery and reconstruction (2001)", "url": "https://doi.org/10.5334/ai.0514", "read": "abstract", "says": "a cache of 28 lime-plaster statues that are among the earliest known large-scale human figures" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Ayn Ghazal (archaeological site)", "url": "https://en.wikipedia.org/wiki/Ayn_Ghazal_(archaeological_site)" }
+  ],
+  "checked": "2026-12-23"
+}

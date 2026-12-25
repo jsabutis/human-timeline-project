@@ -1,0 +1,15 @@
+{
+  "year": 1096,
+  "label": "The Crusades Begin",
+  "tier": "major",
+  "desc": "In 1095 Pope Urban II speaks at the Council of Clermont, and the First Crusade that follows reaches Jerusalem in 1099. Crusader states survive in the region until Acre, the last of them, falls in 1291.",
+  "sources": [
+    { "title": "OpenStax World History: The Crusading Movement", "url": "https://openstax.org/books/world-history-volume-1/pages/13-4-the-crusading-movement", "read": "page", "says": "The First Crusade finally reached Jerusalem in the summer of 1099. ... When the port city of Acre in present-day Israel fell in 1291, the last of the Crusader States fell with it." },
+    { "title": "Fordham Internet Medieval Sourcebook: Urban II, Speech at Council of Clermont, 1095", "url": "https://sourcebooks.fordham.edu/source/urban2-5vers.asp", "read": "page", "says": "Medieval Sourcebook: Urban II (1088-1099): Speech at Council of Clermont, 1095" },
+    { "title": "The Encyclopedia of War: Crusade, First (1096 to 1099) (2011)", "url": "https://doi.org/10.1002/9781444338232.wbeow151", "gives": [1096, 1099], "read": "abstract", "says": "Crusade, First (1096–1099) ... The First Crusade is probably the single most famous military episode of the Middle Ages." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: First Crusade", "url": "https://en.wikipedia.org/wiki/First_Crusade" }
+  ],
+  "checked": "2026-12-23"
+}

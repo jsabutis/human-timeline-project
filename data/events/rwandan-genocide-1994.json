@@ -1,0 +1,11 @@
+{
+  "year": 1994,
+  "label": "Rwandan Genocide",
+  "tier": "minor",
+  "desc": "Over about 100 days in 1994, Hutu extremists lead the killing of some 800,000 to one million people, mostly Tutsi. The outside world largely stays on the sidelines.",
+  "sources": [
+    { "title": "Holocaust Encyclopedia: The Rwanda Genocide", "url": "https://encyclopedia.ushmm.org/content/en/article/the-rwanda-genocide", "gives": [1994], "read": "page", "says": "Over a period of 100 days, from April to July 1994, as many as one million people, mostly Tutsis, were massacred." },
+    { "title": "HISTORY: Rwandan Genocide", "url": "https://www.history.com/articles/rwandan-genocide", "read": "page", "says": "Within three months, some 800,000 people had been slaughtered. ... the international community largely remained on the sidelines during the Rwandan genocide." }
+  ],
+  "checked": "2026-12-23"
+}

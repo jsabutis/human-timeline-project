@@ -1,0 +1,15 @@
+{
+  "year": -9500,
+  "when": { "from": -9500, "to": -8200, "kind": "span", "method": "radiocarbon", "certainty": "good" },
+  "label": "Göbekli Tepe Built",
+  "tier": "major",
+  "desc": "Circles of T-shaped limestone pillars up to 5.5 metres high, raised in southern Turkey from about 9500 BC, thousands of years before writing. Many are carved with wild animals. They are among the oldest known monumental buildings.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Göbekli Tepe", "url": "https://whc.unesco.org/en/list/1572", "gives": [-9600, -8200], "read": "page", "says": "this property presents monumental round-oval and rectangular megalithic structures erected by hunter-gatherers in the Pre-Pottery Neolithic age between 9,600 and 8,200 BCE. ... Distinctive T-shaped pillars are carved with images of wild animals" },
+    { "title": "PLOS ONE: Cereal processing at Early Neolithic Göbekli Tepe, southeastern Turkey (2019)", "url": "https://doi.org/10.1371/journal.pone.0215214", "gives": [-9500, null], "read": "full", "says": "from the second half of the 10th millennium BC onwards, early Neolithic groups constructed several monumental circular limestone buildings up to 20 m in diameter and with pillars that were up to 5.5 m high and often richly decorated" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Göbekli Tepe", "url": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe" }
+  ],
+  "checked": "2026-12-23"
+}

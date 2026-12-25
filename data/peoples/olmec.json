@@ -1,0 +1,18 @@
+{
+  "name": "Olmec",
+  "group": "mesoamerica",
+  "certainty": "approximate",
+  "same": ["Olmec Civilization"],
+  "desc": "Builders of San Lorenzo and La Venta on the Gulf coast of Mexico. San Lorenzo is known for its giant stone heads.",
+  "sources": [
+    { "title": "Science: Olmec Civilization, Veracruz, Mexico: Dating of the San Lorenzo Phase (1967)", "url": "https://doi.org/10.1126/science.155.3768.1399", "gives": [-1200, -900], "read": "abstract", "says": "Five of six radiocarbon dates for the San Lorenzo phase fall within the 1200-900 B.C. span. The San Lorenzo phase therefore marks the beginning of Olmec civilization" },
+    { "title": "Science: Olmec Settlement Data from La Venta, Tabasco, Mexico (1988)", "url": "https://doi.org/10.1126/science.242.4875.102", "gives": [-1150, -500], "read": "abstract", "says": "between 1150 and 800 B.C. developed into a major temple-town complex. Local development peaked at La Venta and along the river levees between 800 and 500 B.C." },
+    { "title": "The Oxford Handbook of the Olmecs: San Lorenzo (2025)", "url": "https://doi.org/10.1093/oxfordhb/9780190900304.013.0015", "read": "abstract", "says": "San Lorenzo is the largest Olmec site and the first Olmec regional center. ... ten colossal heads" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Olmecs", "url": "https://en.wikipedia.org/wiki/Olmecs" }
+  ],
+  "phases": [
+    { "from": -1200, "to": -651, "shape": [[-96, 19], [-94.6, 18.3], [-92.8, 18.6], [-92.9, 17.3], [-94.9, 16.9], [-95.9, 17.9]] }
+  ]
+}

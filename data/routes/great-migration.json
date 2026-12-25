@@ -1,0 +1,18 @@
+{
+  "name": "Great Migration",
+  "kind": "people",
+  "certainty": "good",
+  "desc": "About six million Black Americans left the rural South for cities in the North, Midwest and West. They were escaping segregation and violence, and looking for work in factories.",
+  "sources": [
+    { "title": "U.S. National Archives: The Great Migration", "url": "https://www.archives.gov/research/african-americans/migrations/great-migration", "gives": [1910, 1970], "read": "page", "says": "Approximately six million Black people moved from the American South to Northern, Midwestern, and Western states roughly from the 1910s until the 1970s. The driving force behind the mass movement was to escape racial violence, pursue economic and educational opportunities, and obtain freedom from the oppression of Jim Crow." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Great Migration (African American)", "url": "https://en.wikipedia.org/wiki/Great_Migration_(African_American)" }
+  ],
+  "until": 1970,
+  "lines": [
+    [[-90, 32.5, 1910], [-89.8, 35.2, 1914], [-89, 39, 1916], [-87.7, 41.8, 1918]],
+    [[-81.5, 33, 1910], [-78, 36.5, 1914], [-75.3, 39.9, 1917], [-73.9, 40.8, 1920]],
+    [[-93.5, 32, 1940], [-101, 33.5, 1942], [-111, 33.5, 1943], [-118.2, 34, 1945]]
+  ]
+}

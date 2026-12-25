@@ -1,0 +1,13 @@
+{
+  "year": 410,
+  "label": "Sack of Rome",
+  "tier": "minor",
+  "desc": "Visigoths under Alaric attack Rome over three days in 410. The sack does little physical damage but takes much of the city's wealth, and it is remembered as a seminal moment in the decline of the empire.",
+  "sources": [
+    { "title": "OpenStax World History: The Eastward Shift", "url": "https://openstax.org/books/world-history-volume-1/pages/10-1-the-eastward-shift", "gives": [410], "read": "page", "says": "Alaric then invaded Italy, attacking Rome over the course of three days in 410. Remembered as a seminal moment in the empire’s decline, this “sacking” of the city of Rome itself produced little physical damage but plundered a good deal of the city’s wealth" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Sack of Rome (410)", "url": "https://en.wikipedia.org/wiki/Sack_of_Rome_(410)" }
+  ],
+  "checked": "2026-12-23"
+}

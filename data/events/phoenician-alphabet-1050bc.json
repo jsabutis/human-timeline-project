@@ -1,0 +1,18 @@
+{
+  "year": -1050,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Phoenician Alphabet",
+  "tier": "major",
+  "desc": "The Phoenician alphabet wrote consonants only, with 22 signs. It grew out of older alphabetic writing that appears by the 19th century BC. Phoenician merchants carried it to Greece, Sicily and Etruria, and the Greek alphabet descends from it. The year 1050 BC is our estimate.",
+  "estimate": true,
+  "sources": [
+    { "title": "Antiquity: Early alphabetic writing in the ancient Near East: the ‘missing link’ from Tel Lachish (2021)", "url": "https://doi.org/10.15184/aqy.2020.157", "read": "full", "says": "dated to the nineteenth century BC ... Later, this early alphabet would spread to the Southern Levant, where it was transformed into the Phoenician alphabet, from which the Greek alphabet subsequently derived" },
+    { "title": "The Encyclopedia of Ancient History: Alphabet, Greek (2012)", "url": "https://doi.org/10.1002/9781444338386.wbeah04023", "read": "abstract", "says": "The Greek alphabet is a clever adaptation of the standard Semitic alphabet of the first millennium bce, which was a purely consonantal script of twenty‐two signs" },
+    { "title": "UNESCO World Heritage List: Byblos", "url": "https://whc.unesco.org/en/list/295", "read": "page", "says": "Byblos is also directly associated with the history and diffusion of the Phoenician alphabet." },
+    { "title": "Livius: Phoenicians", "url": "https://www.livius.org/articles/people/phoenicians/", "read": "page", "says": "The Phoenician merchants took the alphabet with them. Invented in Egypt or the Sinai, it had been in use by the Ugarites, and was now brought to Greece, Sicily, and Etruria." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Phoenician alphabet", "url": "https://en.wikipedia.org/wiki/Phoenician_alphabet" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,15 @@
+{
+  "year": -4000,
+  "when": { "to": -4000, "kind": "minimum", "method": "unstated", "certainty": "approximate" },
+  "label": "Gavrinis",
+  "tier": "minor",
+  "desc": "A Neolithic passage tomb on a small island in the Gulf of Morbihan, Brittany, put up more than 6,000 years ago. Carvings cover 23 of the upright slabs along its walls. The roof slab of the chamber is part of an older carved standing stone, and another part of it roofs the Table des Marchands at Locmariaquer.",
+  "sources": [
+    { "title": "Musée de Préhistoire de Carnac: Cairn de Gavrinis", "url": "https://www.museedecarnac.com/cairn-de-gavrinis", "gives": [-4000], "read": "page", "says": "Erigé il y a plus de 6000 ans" },
+    { "title": "Paysages de Mégalithes, Morbihan: Cairn de Gavrinis", "url": "https://www.megalithes-morbihan.fr/cairn-de-gavrinis", "read": "page", "says": "gravures qui couvrent la surface de 23 de ses orthostates ... la dalle de couverture de la chambre constitue une partie d’un monolithe ... Ce fragment de menhir gravé raccorde exactement à la pierre de couverture de la Table des Marchands" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Gavrinis", "url": "https://en.wikipedia.org/wiki/Gavrinis" }
+  ],
+  "checked": "2026-12-23"
+}

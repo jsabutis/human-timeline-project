@@ -1,0 +1,13 @@
+{
+  "year": -38000,
+  "when": { "from": -188000, "to": -8000, "kind": "range", "method": "unstated", "certainty": "approximate" },
+  "label": "Penghu 1",
+  "tier": "minor",
+  "desc": "Penghu 1 is a jaw dredged by a fishing net from the Penghu submarine channel, 25 km off the western shore of Taiwan. When it was described in 2015 it was called an archaic Homo mandible that survived unexpectedly late, younger than 450 but most likely 190 to 10 thousand years ago. In 2025 ancient protein analysis identified it as a male Denisovan, and it was dated to 10,000 to 70,000 years ago or 130,000 to 190,000 years ago.",
+  "remains": { "kind": "denisovan", "by": "protein", "site": "Penghu submarine channel, off western Taiwan", "part": "A lower jaw", "now": "National Museum of Natural Science, Taichung" },
+  "sources": [
+    { "title": "Science: A male Denisovan mandible from Pleistocene Taiwan (2025)", "url": "https://doi.org/10.1126/science.ads3888", "gives": [-188000, -8000], "read": "abstract", "says": "We identified a hominin mandible (Penghu 1) from Taiwan (10,000 to 70,000 years ago or 130,000 to 190,000 years ago) as belonging to a male Denisovan by applying ancient protein analysis." },
+    { "title": "Nature Communications: The first archaic Homo from Taiwan (2015)", "url": "https://doi.org/10.1038/ncomms7037", "gives": [-188000, -8000], "read": "full", "says": "Here we describe a newly discovered archaic Homo mandible from Taiwan (Penghu 1) ... Penghu 1 revealed an unexpectedly late survival (younger than 450 but most likely 190-10 thousand years ago) ... Repository, National Museum of Natural Science, Taichung) that was dredged by a fishing net from the ... Penghu submarine channel, 25 km off the western shore of Taiwan" }
+  ],
+  "checked": "2026-12-24"
+}

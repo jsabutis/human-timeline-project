@@ -1,0 +1,17 @@
+{
+  "name": "Steppe herders into Europe",
+  "kind": "people",
+  "certainty": "good",
+  "desc": "Yamnaya herders moved west from the grasslands north of the Black Sea. Ancient DNA shows their descendants deep in central Europe, and many researchers link them to Indo-European languages.",
+  "sources": [
+    { "title": "Nature: The genetic origin of the Indo-Europeans (2025)", "url": "https://doi.org/10.1038/s41586-024-08531-5", "gives": [-3300, null], "read": "full", "says": "The Yamnaya archaeological complex appeared around 3300 BC across the steppes north of the Black and Caspian Seas, and by 3000 BC it reached its maximal extent, ranging from Hungary in the west" },
+    { "title": "Nature: Massive migration from the steppe was a source for Indo-European languages in Europe (2015)", "url": "https://doi.org/10.1038/nature14317", "gives": [null, -2500], "read": "full", "says": "Western and Eastern Europe came into contact ∼4,500 years ago, as the Late Neolithic Corded Ware people from Germany traced ∼75% of their ancestry to the Yamnaya" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Yamnaya culture", "url": "https://en.wikipedia.org/wiki/Yamnaya_culture" }
+  ],
+  "lines": [
+    [[44, 48.5, -3300], [35, 47.5, -3150], [28.5, 45.5, -3000], [21, 47, -2850]],
+    [[35, 47.5, -3150], [29, 50, -2950], [20, 51.5, -2800], [11, 51.5, -2500]]
+  ]
+}

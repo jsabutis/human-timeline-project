@@ -1,0 +1,11 @@
+{
+  "sapiens": { "name": "Modern humans", "one": "Modern human", "formal": "Homo sapiens" },
+  "neanderthal": { "name": "Neanderthals", "one": "Neanderthal", "formal": "Homo neanderthalensis", "people": "neanderthals" },
+  "denisovan": { "name": "Denisovans", "one": "Denisovan", "formal": "Denisovans", "people": "denisovans" },
+  "floresiensis": { "name": "Homo floresiensis", "one": "Homo floresiensis", "formal": "Homo floresiensis", "people": "homo-floresiensis" },
+  "luzonensis": { "name": "Homo luzonensis", "one": "Homo luzonensis", "formal": "Homo luzonensis", "people": "homo-luzonensis" },
+  "naledi": { "name": "Homo naledi", "one": "Homo naledi", "formal": "Homo naledi" },
+  "erectus": { "name": "Homo erectus", "one": "Homo erectus", "formal": "Homo erectus" },
+  "afarensis": { "name": "Australopithecus afarensis", "one": "Australopithecus afarensis", "formal": "Australopithecus afarensis" },
+  "africanus": { "name": "Australopithecus africanus", "one": "Australopithecus africanus", "formal": "Australopithecus africanus" }
+}

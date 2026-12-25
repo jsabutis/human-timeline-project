@@ -1,0 +1,15 @@
+{
+  "year": 1939,
+  "label": "World War II",
+  "tier": "major",
+  "desc": "The deadliest conflict in history, with 60 to 80 million dead, most of them civilians. It leads to the founding of the United Nations and sees the first atomic bombs dropped, opening the nuclear age.",
+  "sources": [
+    { "title": "Holocaust Encyclopedia: World War II in Europe", "url": "https://encyclopedia.ushmm.org/content/en/article/world-war-ii-in-europe", "gives": [1939], "read": "page", "says": "Germany started World War II by invading Poland on September 1, 1939." },
+    { "title": "United Nations: History of the United Nations", "url": "https://www.un.org/en/about-us/history-of-the-un", "read": "page", "says": "the United Nations officially began, on 24 October 1945" },
+    { "title": "HISTORY: World War II", "url": "https://www.history.com/topics/world-war-ii/world-war-ii-history", "read": "page", "says": "World War II, the largest and deadliest conflict in human history, involved more than 50 nations ... By the end of World War II, an estimated 60 to 80 million people had died, including up to 55 million civilians," }
+  ],
+  "reading": [
+    { "title": "Wikipedia: World War II", "url": "https://en.wikipedia.org/wiki/World_War_II" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Liangzhu",
+  "group": "east-asia",
+  "certainty": "good",
+  "desc": "Rice farmers of the Yangtze delta who built a walled city, dams and canals near today’s Hangzhou. Fine carved jade in the richest graves points to an early state.",
+  "sources": [
+    { "title": "Frontiers in Earth Science: A preliminary study on the mechanism of the Liangzhu culture’s migration across the Yangtze river (2023)", "url": "https://doi.org/10.3389/feart.2023.1121469", "gives": [-3350, -2250], "read": "full", "says": "The Liangzhu culture (5300–4200 cal BP) was the most famous Neolithic culture" },
+    { "title": "UNESCO World Heritage List: Archaeological Ruins of Liangzhu City", "url": "https://whc.unesco.org/en/list/1592", "gives": [-3300, -2300], "read": "page", "says": "the archaeological ruins of Liangzhu (about 3,300-2,300 BCE) reveal an early regional state with a unified belief system based on rice cultivation" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Liangzhu culture", "url": "https://en.wikipedia.org/wiki/Liangzhu_culture" }
+  ],
+  "phases": [
+    { "from": -3300, "to": -2300, "shape": [[119.2, 30.2], [118.8, 31.6], [120, 32.6], [122.2, 31.4], [121.8, 30.2], [120.4, 29.8]] }
+  ]
+}

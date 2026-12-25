@@ -1,0 +1,17 @@
+{
+  "year": -5300,
+  "when": { "from": -5300, "to": -4500, "kind": "span", "method": "radiocarbon", "certainty": "good" },
+  "label": "Vinča Culture",
+  "tier": "minor",
+  "desc": "A Neolithic culture of Serbia and the central Balkans, about 5300 to 4500 BC, with unusually large villages and dark burnished pottery. Its people marked pots with uniform signs, which some researchers think could have been a form of writing.",
+  "sources": [
+    { "title": "PLOS ONE: Of herds and societies: Seasonal aspects of Vinča culture herding and land use practices revealed using sequential stable isotope analysis of animal teeth (2021)", "url": "https://doi.org/10.1371/journal.pone.0258230", "gives": [-5300, -4500], "read": "full", "says": "Late Neolithic Vinča communities, spread over much of central and northern Balkans during the late sixth to mid-fifth millennium BC and characterised by unusually large and densely population centres ... During the Late Neolithic (5300/5200 to 4600/4500 cal BC), much of the central Balkans and southeast parts of the Vojvodina and Transylvania regions were occupied by Vinča communities which produced dark burnished ceramics" },
+    { "title": "Journal of World Prehistory: Between the Vinča and Linearbandkeramik Worlds: The Diversity of Practices and Identities in the 54th to 53rd Centuries cal BC in Southwest Hungary and Beyond (2016)", "url": "https://doi.org/10.1007/s10963-016-9096-x", "gives": [-5500, -4500], "read": "full", "says": "The Vinča culture or network broadly belongs to the latter part of the sixth millennium cal BC and the first half of the fifth millennium cal BC" },
+    { "title": "Documenta Praehistorica: If the Vinča script once really existed who could have written or read it? (2005)", "url": "https://doi.org/10.4312/dp.32.19", "read": "abstract", "says": "many of the signs and sign groups are uniform, just as in organized writing. Consequently, such a complex notation system could have been a form of written communication" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Vinča culture", "url": "https://en.wikipedia.org/wiki/Vin%C4%8Da_culture" },
+    { "title": "Wikipedia: Vinča symbols", "url": "https://en.wikipedia.org/wiki/Vin%C4%8Da_symbols" }
+  ],
+  "checked": "2026-12-23"
+}

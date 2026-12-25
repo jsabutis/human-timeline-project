@@ -1,0 +1,15 @@
+{
+  "year": -2334,
+  "label": "Akkadian Empire",
+  "tier": "major",
+  "desc": "Sargon of Akkad conquers the city states of southern Mesopotamia around 2300 BC and builds what is often called the first empire. Under Sargon's line it reached north to the sources of the Euphrates and Tigris, into highland Iran and to the Persian Gulf. It is often dated from 2334 BC.",
+  "sources": [
+    { "title": "The Ancient Near East: 4. The Akkadian Empire, 2334 to 2193 bce (2013)", "url": "https://doi.org/10.1093/actrade/9780195377996.003.0004", "gives": [-2334, -2193], "read": "abstract", "says": "The Akkadian Empire, 2334–2193 bce" },
+    { "title": "The Encyclopedia of Empire: Akkadian Empire (2016)", "url": "https://doi.org/10.1002/9781118455074.wbeoe395", "gives": [-2300, -2142], "read": "abstract", "says": "At the end of the 24th century, c.2300 ±30 bce, Sargon of Akkade ... campaigned as far as highland Iran in the east and the Arabian Gulf in the south ... Dudu and Shudurul (2177–2142 ±30 bce) presided over an Akkadian resurgence, but the Guteans successively conquered central and northern Babylonia and thus eliminated Akkade" },
+    { "title": "Geology: Oman corals suggest that a stronger winter shamal season caused the Akkadian Empire (Mesopotamia) collapse (2019)", "url": "https://doi.org/10.1130/G46604.1", "read": "abstract", "says": "The Akkadian Empire was the first united empire in Mesopotamia" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Akkadian Empire", "url": "https://en.wikipedia.org/wiki/Akkadian_Empire" }
+  ],
+  "checked": "2026-12-23"
+}

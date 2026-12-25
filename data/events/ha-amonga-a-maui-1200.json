@@ -1,0 +1,27 @@
+{
+  "year": 1200,
+  "when": {
+    "kind": "about",
+    "method": "unstated",
+    "certainty": "approximate"
+  },
+  "label": "Ha'amonga 'a Maui",
+  "tier": "minor",
+  "desc": "A stone trilithon in Tonga, where stone buildings of quarried slabs cluster in the east of Tongatapu. Tradition has the first monumental stonework there built by the 11th Tu'i Tonga around 1250.",
+  "estimate": true,
+  "sources": [
+    {
+      "title": "Networks and Monumentality in the Pacific: Stone architecture of the ancient Tongan state on Tongatapu Island, Kingdom of Tonga (2020)",
+      "url": "https://doi.org/10.2307/jj.15135889.8",
+      "says": "Recent work has increased the number of stone structures recorded in previous archaeological survey. This shows that their distribution is strongly focused on the east of the island where traditional history has the first monumental stonework constructed by the 11th Tu’i Tonga around AD 1250.",
+      "read": "abstract"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Haʻamonga ʻa Maui",
+      "url": "https://en.wikipedia.org/wiki/Ha%CA%BBamonga_%CA%BBa_Maui"
+    }
+  ],
+  "checked": "2026-12-23"
+}

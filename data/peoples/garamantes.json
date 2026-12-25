@@ -1,0 +1,18 @@
+{
+  "name": "Garamantes",
+  "group": "north-africa",
+  "certainty": "approximate",
+  "desc": "A Saharan people of the Fezzan in southern Libya who watered their fields through underground foggara channels. They controlled trade across the desert, including a trade in enslaved people to the Roman world.",
+  "sources": [
+    { "title": "American Journal of Physical Anthropology: Activity patterns in the Sahara Desert: An interpretation based on cross-sectional geometric properties (2011)", "url": "https://doi.org/10.1002/ajpa.21597", "gives": [-900, 500], "read": "abstract", "says": "The Garamantian civilization flourished in modern Fezzan, Libya, between 900 BC and 500 AD, during which the aridification of the Sahara was well established. Study of the archaeological remains suggests a population successful at coping with a harsh environment of high and fluctuating temperatures and reduced water and food resources." },
+    { "title": "American Journal of Physical Anthropology: Sahara: Barrier or corridor? Nonmetric cranial traits and biological affinities of North African late holocene populations (2012)", "url": "https://doi.org/10.1002/ajpa.21645", "read": "abstract", "says": "The Garamantes flourished in southwestern Libya, in the core of the Sahara Desert ~3,000 years ago and largely controlled trans-Saharan trade." },
+    { "title": "Ecology and Evolution: Genetic erosion in domesticated barley and a hypothesis of a North African centre of diversity (2024)", "url": "https://doi.org/10.1002/ece3.70068", "read": "full", "says": "the barley of the Garamantes was hulled and 6‐rowed ... cultivated under a sophisticated arable regime relying on ‘foggara’ irrigation" },
+    { "title": "PLOS ONE: Genetic histories of individuals from multi-faith medieval Sicily (2026)", "url": "https://doi.org/10.1371/journal.pone.0350298", "read": "full", "says": "Sub-Saharan Africans were enslaved and forcibly transported by the Garamantes to the Roman world already by the first century CE" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Garamantes", "url": "https://en.wikipedia.org/wiki/Garamantes" }
+  ],
+  "phases": [
+    { "from": -900, "to": 500, "shape": [[11, 27.8], [15.2, 28.2], [16.4, 25.8], [14.8, 24.2], [11.4, 24.4], [10, 26]] }
+  ]
+}

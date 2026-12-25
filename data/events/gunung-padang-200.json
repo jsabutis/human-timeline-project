@@ -1,0 +1,15 @@
+{
+  "year": 200,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Gunung Padang",
+  "tier": "minor",
+  "desc": "Stone terraces at Gunung Padang in West Java, Indonesia. A 2023 paper claimed a buried pyramid 9,000 or more years old, but the journal retracted it in 2024 because the dated soil was not linked to anything made by people, and the authors disagree. The year shown here is our estimate.",
+  "estimate": true,
+  "sources": [
+    { "title": "Archaeological Prospection: Notice of retraction for Geo-Archaeological prospecting of Gunung Padang buried prehistoric pyramid in West Java, Indonesia (2024)", "url": "https://doi.org/10.1002/arp.1932", "read": "abstract", "says": "the radiocarbon dating was applied to soil samples that were not associated with any artifacts or features that could be reliably interpreted as anthropogenic or “man-made.” Therefore, the interpretation that the site is an ancient pyramid built 9000 or more years ago is incorrect ... all of whom disagree with the retraction." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Gunung Padang", "url": "https://en.wikipedia.org/wiki/Gunung_Padang" }
+  ],
+  "checked": "2026-12-23"
+}

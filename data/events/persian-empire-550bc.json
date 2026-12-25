@@ -1,0 +1,17 @@
+{
+  "year": -550,
+  "label": "Persian Empire",
+  "tier": "major",
+  "desc": "Cyrus the Great founds the Achaemenid Persian Empire around 550 BC, the first great multicultural empire in Western Asia. It grew to span the lands from Egypt to the Indus, with a royal road of about 2,500 km from Sardis to Susa. The Cyrus Cylinder has been called a charter of human rights, a reading that ignores how conventional its text is.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Pasargadae", "url": "https://whc.unesco.org/en/list/1106", "read": "page", "says": "Pasargadae was the capital of the first great multicultural empire in Western Asia. Spanning the Eastern Mediterranean and Egypt to the Hindus River" },
+    { "title": "Livius: Cyrus the Great", "url": "https://www.livius.org/articles/person/cyrus-the-great/", "gives": [-550], "read": "page", "says": "They revolted in 550 (or 554/553 according to another chronology)." },
+    { "title": "Livius: Royal road", "url": "https://www.livius.org/articles/concept/royal-road/", "read": "page", "says": "the number of kilometers from Sardes to the palace of Memnon is 2500." },
+    { "title": "Livius: Cyrus Cylinder", "url": "https://www.livius.org/sources/content/cyrus-cylinder/", "read": "page", "says": "There is no evidence that Cyrus inaugurated a new policy of tolerance. ... the Cyrus Cylinder was called the \"world's human rights charter\". This interpretation ignores the stereotypical nature of the document." },
+    { "title": "The Encyclopedia of Ancient History: Achaemenid Dynasty (2019)", "url": "https://doi.org/10.1002/9781444338386.wbeah01001", "gives": [-559, -530], "read": "abstract", "says": "It is traditional, however, to refer to Cyrus II (r. 559–530), who descends from a separate royal line, as the founder of the Achaemenid Empire." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Cyrus Cylinder", "url": "https://en.wikipedia.org/wiki/Cyrus_Cylinder" }
+  ],
+  "checked": "2026-12-23"
+}

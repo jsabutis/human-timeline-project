@@ -1,0 +1,11 @@
+{
+  "year": 1928,
+  "label": "Penicillin Discovered",
+  "tier": "minor",
+  "desc": "Alexander Fleming notices a mould stopping bacteria from growing on a culture plate. He does not see its full importance for years, and in 1940 Howard Florey and Ernst Chain show that penicillin can treat disease. The three share a Nobel Prize in 1945.",
+  "sources": [
+    { "title": "NobelPrize.org: Sir Alexander Fleming, Biographical", "url": "https://www.nobelprize.org/prizes/medicine/1945/fleming/biographical/", "gives": [1928], "read": "page", "says": "In 1928, while working on influenza virus, he observed that mould had developed accidently on a staphylococcus culture plate and that the mould had created a bacteria-free circle around itself." },
+    { "title": "Science History Institute: Alexander Fleming", "url": "https://www.sciencehistory.org/education/scientific-biographies/alexander-fleming/", "read": "page", "says": "he did not realize the full significance of his discovery for at least another decade. ... It was left to his fellow Nobelists, Howard Florey and Ernst Chain, to demonstrate in 1940 that penicillin could be used as a therapeutic agent" }
+  ],
+  "checked": "2026-12-23"
+}

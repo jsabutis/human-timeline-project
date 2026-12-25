@@ -1,0 +1,11 @@
+{
+  "year": -322,
+  "label": "Maurya Empire",
+  "tier": "major",
+  "desc": "In the late 320s BC Chandragupta Maurya begins an empire that grows to cover nearly all of India, the first of its kind in South Asia. His grandson Ashoka turns to Buddhist principles after the bloodshed of the Kalinga war. His edicts order medical care for people and animals and claim his message reached Greek kings, as far off as Egypt.",
+  "sources": [
+    { "title": "The Encyclopedia of Empire: Mauryan Empire (2015)", "url": "https://doi.org/10.1002/9781118455074.wbeoe096", "gives": [-324, -185], "read": "abstract", "says": "The Maurya Dynasty (c.324–185 bce), with no known royal pedigree, established a vast empire, the first of its kind in the ancient South Asian subcontinent. ... during the reigns of its first three rulers, Chandragupta Maurya, Bindusara, and Asoka. Nearly pan‐Indian in extent" },
+    { "title": "Access to Insight: The Edicts of King Asoka, translated by S. Dhammika", "url": "https://www.accesstoinsight.org/lib/authors/dhammika/wheel386.html", "read": "page", "says": "after the war Asoka dedicated the rest of his life trying to apply Buddhist principles ... medical treatment for humans and medical treatment for animals. ... the Greek king Antiochos rules, beyond there where the four kings named Ptolemy, Antigonos, Magas and Alexander rule ... Ptolemy II Philadelphos of Egypt" }
+  ],
+  "checked": "2026-12-23"
+}

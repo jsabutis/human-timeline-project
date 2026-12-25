@@ -1,0 +1,12 @@
+{
+  "year": 2003,
+  "label": "Human Genome Sequenced",
+  "tier": "minor",
+  "desc": "The Human Genome Project finishes in April 2003 with a sequence covering 92 percent of human DNA, which runs to about 3 billion base pairs. The last gaps are not filled until 2022. The work speeds up the study of human biology and improves medicine.",
+  "sources": [
+    { "title": "National Human Genome Research Institute: Human Genome Project Fact Sheet", "url": "https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project", "gives": [2003], "read": "page", "says": "In April 2003, the consortium announced that it had generated an essentially complete human genome sequence, which was significantly improved from the draft sequence. Specifically, it accounted for 92% of the human genome" },
+    { "title": "Science: The complete sequence of a human genome (2022)", "url": "https://doi.org/10.1126/science.abj6987", "read": "abstract", "says": "Addressing the remaining 8% of the genome, the Telomere-to-Telomere (T2T) Consortium presents a complete 3.055 billion" },
+    { "title": "National Human Genome Research Institute: The Human Genome Project", "url": "https://www.genome.gov/human-genome-project", "read": "page", "says": "which has since accelerated the study of human biology and improved the practice of medicine." }
+  ],
+  "checked": "2026-12-23"
+}

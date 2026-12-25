@@ -1,0 +1,37 @@
+{
+  "year": 1618,
+  "label": "Thirty Years' War",
+  "tier": "major",
+  "desc": "A religious war fought mainly in central Europe from 1618 to 1648, in which battle, famine and disease caused more than 8 million casualties. The Peace of Westphalia ended it, though its fame as the birth of the modern state system is disputed.",
+  "sources": [
+    {
+      "title": "German History in Documents and Images: From the Reformations to the Thirty Years’ War, introduction",
+      "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/introduction",
+      "gives": [
+        1618,
+        1648
+      ],
+      "read": "page",
+      "says": "The war of 1618-48 disrupted these developments, of course, but also demonstrated the power of the incomplete reform of Imperial governance to resist a settlement of the incomplete religious reformation by force."
+    },
+    {
+      "title": "International Organization: Sovereignty, International Relations, and the Westphalian Myth, by Andreas Osiander (2001)",
+      "url": "https://doi.org/10.1162/00208180151140577",
+      "says": "it regards that event as the beginning of the international system with which it has traditionally dealt. ... I contend that IR, unwittingly, in fact judges current trends against the backdrop of a past that is largely imaginary",
+      "read": "abstract"
+    },
+    {
+      "title": "HISTORY: Thirty Years’ War",
+      "url": "https://www.history.com/topics/european-history/thirty-years-war",
+      "read": "page",
+      "says": "with more than 8 million casualties resulting from military battles as well as from the famine and disease caused by the conflict."
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Thirty Years’ War",
+      "url": "https://en.wikipedia.org/wiki/Thirty_Years%27_War"
+    }
+  ],
+  "checked": "2026-12-23"
+}

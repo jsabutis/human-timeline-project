@@ -1,0 +1,16 @@
+{
+  "year": 600,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Tonina",
+  "tier": "minor",
+  "desc": "A Maya city in Chiapas, Mexico, with a pyramid 74 metres high, taller than the Pyramid of the Sun at Teotihuacan. The last known Maya monument with a Long Count date was made here in 909 AD. The year shown here is our estimate.",
+  "estimate": true,
+  "sources": [
+    { "title": "Penn Museum Expedition: Time, Kingship, and the Maya Universe, Maya Calendars", "url": "https://www.penn.museum/sites/expedition/time-kingship-and-the-maya-universe-maya-calendars/", "read": "page", "says": "it endured for the next six centuries, with the last such example produced at the city of Tonina in 909 CE." },
+    { "title": "INAH: Zona Arqueológica de Toniná", "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-de-tonina", "read": "page", "says": "Una pirámide de 74 metros de altura, más grande que la del Sol en Teotihuacán" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Toniná", "url": "https://en.wikipedia.org/wiki/Tonin%C3%A1" }
+  ],
+  "checked": "2026-12-23"
+}

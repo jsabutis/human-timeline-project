@@ -1,0 +1,17 @@
+{
+  "name": "Thule journey east",
+  "kind": "people",
+  "certainty": "good",
+  "desc": "Ancestors of the Inuit moved from Alaska east across the Arctic coast. They settled into the eastern Arctic from the 1200s, reaching as far as Greenland.",
+  "sources": [
+    { "title": "American Antiquity: The Timing of the Thule Migration: New Dates from the Western Canadian Arctic (2008)", "url": "https://doi.org/10.1017/s0002731600046850", "gives": [1200, null], "read": "full", "says": "demonstrate that neither site was occupied before the thirteenth century A.D. The new dates have profound implications for Arctic archaeology, because they strengthen the case for a thirteenth-century migration" },
+    { "title": "Oxford Handbooks Online: Classic Thule [Classic Precontact Inuit] (2016)", "url": "https://doi.org/10.1093/oxfordhb/9780199766956.013.41", "gives": [1200, 1500], "read": "abstract", "says": "During the thirteenth to fifteenth centuries A.D., the ancestors of modern Inuit settled into the Eastern Arctic" },
+    { "title": "Science: The genetic prehistory of the New World Arctic (2014)", "url": "https://doi.org/10.1126/science.1255832", "read": "abstract", "says": "interrupted by the arrival of a new population, representing the ancestors of present-day Inuit" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Thule people", "url": "https://en.wikipedia.org/wiki/Thule_people" }
+  ],
+  "lines": [
+    [[-166, 67.5, 1200], [-155, 71, 1216], [-135, 69.6, 1241], [-115, 69, 1266], [-96, 72.5, 1291], [-82, 75, 1305], [-69, 77.3, 1320], [-53, 70.5, 1350], [-46, 60.8, 1400]]
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Shaft tomb builders",
+  "group": "mesoamerica",
+  "certainty": "approximate",
+  "desc": "Peoples of western Mexico who buried their dead in chambers at the foot of deep shafts, with many clay figures. The tradition is linked with the round stepped pyramids around Guachimontones.",
+  "estimate": true,
+  "sources": [
+    { "title": "Ancient Mesoamerica: Geoelectric Signatures of Shaft Tombs in the Guachimontones Region, Western Mexico (2025)", "url": "https://doi.org/10.1017/s0956536125100631", "read": "abstract", "says": "characterized by concentric circular pyramids associated with the shaft-tombs tradition. Shaft tombs are characterized by vertical shafts and horizontal chambers." },
+    { "title": "Penn Museum Expedition: On the Dilemma of a Horn", "url": "https://www.penn.museum/sites/expedition/?p=8480", "read": "page", "says": "Innumerable clay fig­urines, in varying attitudes, postures, and degrees of sophisti­cation, were brought out of shaft tombs, some as deep as 16 meters" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Western Mexico shaft tomb tradition", "url": "https://en.wikipedia.org/wiki/Western_Mexico_shaft_tomb_tradition" }
+  ],
+  "phases": [
+    { "from": -300, "to": 400, "shape": [[-105.4, 22.4], [-104.2, 22.2], [-102.9, 20.6], [-103.2, 18.8], [-104.4, 18.9], [-105.6, 20.4]] }
+  ]
+}

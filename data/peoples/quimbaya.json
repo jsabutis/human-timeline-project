@@ -1,0 +1,16 @@
+{
+  "name": "Quimbaya",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "Goldsmiths of the middle Cauca valley in Colombia, whose early gold work has smooth, plain forms and striking female figures. It points to a complex society with individual leaders.",
+  "estimate": true,
+  "sources": [
+    { "title": "Instituto Colombiano de Antropología e Historia: Quimbaya. Orfebrería temprana (2022)", "url": "https://doi.org/10.22380/9786287512320", "read": "abstract", "says": "A través de las formas sobrias y sin adornos, características del estilo quimbaya temprano, se puede deducir que fueron producto de una sociedad compleja, con líderes individuales. Si bien sus representaciones diferencian lo humano, lo animal y lo vegetal, sobresalen figuras femeninas" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Quimbaya", "url": "https://en.wikipedia.org/wiki/Quimbaya" }
+  ],
+  "phases": [
+    { "from": -500, "to": 600, "shape": [[-76.2, 4.3], [-75.4, 4.4], [-75.2, 5.6], [-75.2, 7], [-75.9, 7], [-76.1, 5.6]] }
+  ]
+}

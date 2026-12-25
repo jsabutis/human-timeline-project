@@ -1,0 +1,15 @@
+{
+  "year": -44,
+  "label": "Julius Caesar Assassinated",
+  "tier": "minor",
+  "desc": "On the Ides of March, 44 BC, senators stab Julius Caesar 23 times on the Senate floor, in a plot that about 60 people had joined. Civil wars follow, ending the Roman Republic and bringing his heir Augustus to power as emperor.",
+  "sources": [
+    { "title": "PNAS: Extreme climate after massive eruption of Alaska’s Okmok volcano in 43 BCE and effects on the late Roman Republic and Ptolemaic Kingdom (2020)", "url": "https://doi.org/10.1073/pnas.2002722117", "gives": [-44], "read": "abstract", "says": "The assassination of Julius Caesar in 44 BCE triggered a power struggle that ultimately ended the Roman Republic and, eventually, the Ptolemaic Kingdom, leading to the rise of the Roman Empire." },
+    { "title": "Suetonius: The Lives of the Twelve Caesars, Project Gutenberg", "url": "https://www.gutenberg.org/files/6400/6400-h/6400-h.htm", "read": "page", "says": "About sixty persons were engaged in the conspiracy against him ... He was stabbed with three and twenty wounds" },
+    { "title": "HISTORY: Julius Caesar", "url": "https://www.history.com/topics/ancient-rome/julius-caesar", "read": "page", "says": "On the Ides of March (March 15, 44 B.C.), the senators ... stabbed Caesar 23 times, ending both his reign and his life as he fell bleeding onto the Senate floor ... a cycle of civil wars resulting in the downfall of the Roman Republic and the rise to power of his grandnephew and heir Gaius Octavius (Octavian)—later known as Augustus Caesar" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Assassination of Julius Caesar", "url": "https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar" }
+  ],
+  "checked": "2026-12-23"
+}

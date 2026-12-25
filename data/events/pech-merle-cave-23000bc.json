@@ -1,0 +1,12 @@
+{
+  "year": -23000,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Pech Merle Cave",
+  "tier": "minor",
+  "desc": "A cave in the Lot, France, known for its spotted horses, painted about 25,000 years ago, and for its hand stencils. Ancient DNA shows that horses with such spotted coats did live at the time.",
+  "sources": [
+    { "title": "PNAS: Genotypes of predomestic horses match phenotypes painted in Paleolithic works of cave art (2011)", "url": "https://doi.org/10.1073/pnas.1108982108", "gives": [-23000], "read": "abstract", "says": "The famous paintings \"The Dappled Horses of Pech-Merle,\" depicting spotted horses on the walls of a cave in Pech-Merle, France, date back ~25,000 y" },
+    { "title": "National Geographic: Were the first artists mostly women (2013)", "url": "https://www.nationalgeographic.com/adventure/article/131008-women-handprints-oldest-neolithic-cave-art", "read": "page", "says": "a colorful hand stencil from the famous Pech Merle cave in southern France" }
+  ],
+  "checked": "2026-12-23"
+}

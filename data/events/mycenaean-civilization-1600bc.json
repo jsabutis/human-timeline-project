@@ -1,0 +1,12 @@
+{
+  "year": -1600,
+  "label": "Mycenaean Civilization",
+  "tier": "minor",
+  "desc": "A Bronze Age civilisation of mainland Greece that rose around 1600 BC and dominated the eastern Mediterranean from the 15th to the 12th century BC. Its elite were buried in shaft graves with goods of gold, silver and bronze. Its great cities, Mycenae and Tiryns, are bound up with the Iliad and the Odyssey of Homer.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Archaeological Sites of Mycenae and Tiryns", "url": "https://whc.unesco.org/en/list/941", "read": "page", "says": "the Mycenaean civilization, which dominated the eastern Mediterranean world from the 15th to the 12th century B.C. ... These two cities are indissolubly linked to the Homeric epics, the Iliad and the Odyssey" },
+    { "title": "HISTORY: Mycenae", "url": "https://www.history.com/articles/mycenae", "gives": [-1600, null], "read": "page", "says": "In 1600 B.C., inhabitants constructed Grave Circle A ... funerary artifacts unearthed at the Grave Circles were made of precious metals (gold, silver, and bronze)" },
+    { "title": "The Encyclopedia of Ancient History: Mycenae (2012)", "url": "https://doi.org/10.1002/9781444338386.wbeah02131", "gives": [-1700, -1100], "read": "abstract", "says": "the material culture of the Late Bronze Age of central and southern mainland Greece (ca. 1700–1100" }
+  ],
+  "checked": "2026-12-23"
+}

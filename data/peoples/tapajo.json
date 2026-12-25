@@ -1,0 +1,16 @@
+{
+  "name": "Tapajó",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "One of the largest polities of the late precolonial Amazon, centered where the city of Santarém now stands. A study argues that power was shared among many places rather than held by one chief.",
+  "estimate": true,
+  "sources": [
+    { "title": "Amazônica - Revista de Antropologia: Towards an understanding of the socio-political organization of the Tapajó during late precolonial times, Lower Amazon (2021)", "url": "https://doi.org/10.18542/amazonica.v13i1.8726", "read": "abstract", "says": "this region was populated by one of the largest Amazonian polities during late precolonial times. ... Based on new data, this work concludes that the Tapajó organization was heterarchical." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Tapajó people", "url": "https://en.wikipedia.org/wiki/Tapaj%C3%B3_people" }
+  ],
+  "phases": [
+    { "from": 1000, "to": 1700, "shape": [[-55.6, -2], [-54, -1.9], [-53.6, -2.8], [-54.4, -3.6], [-55.4, -3.4]] }
+  ]
+}

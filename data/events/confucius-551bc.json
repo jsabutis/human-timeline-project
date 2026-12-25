@@ -1,0 +1,10 @@
+{
+  "year": -551,
+  "label": "Confucius",
+  "tier": "minor",
+  "desc": "Confucius was born in what is now Shandong, China, by tradition in 551 BC. His thought turned on proper conduct in family and official life. He is arguably the most significant thinker in East Asian history.",
+  "sources": [
+    { "title": "Stanford Encyclopedia of Philosophy: Confucius", "url": "https://plato.stanford.edu/entries/confucius/", "gives": [-551], "read": "page", "says": "make him arguably the most significant thinker in East Asian history. ... Confucius was born in the domain of Zou, in modern Shandong Province, south of the larger kingdom of Lu. A date of 551 BCE is given for his birth ... abstracted classical ideals of proper conduct in family and official contexts" }
+  ],
+  "checked": "2026-12-23"
+}

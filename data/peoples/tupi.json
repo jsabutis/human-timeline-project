@@ -1,0 +1,17 @@
+{
+  "name": "Tupi",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "Farming peoples who spread from the Amazon and reached much of the Brazilian coast long before the Portuguese. European colonization killed most Indigenous people, and the Tupi still make up about a fifth of those in Brazil.",
+  "estimate": true,
+  "sources": [
+    { "title": "PLOS ONE: Archaeological expansions in tropical South America during the late Holocene: Assessing the role of demic diffusion (2020)", "url": "https://doi.org/10.1371/journal.pone.0232367", "read": "full", "says": "rapidly reaching the Paraná basin at ca. 2200 cal BP and the Atlantic coast at least ca. 1600 cal BP" },
+    { "title": "American Journal of Biological Anthropology: A multidisciplinary overview on the Tupi-speaking people expansion (2025)", "url": "https://doi.org/10.1002/ajpa.24876", "read": "full", "says": "the Tupi still account for roughly 20% of the country's overall indigenous population" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Tupi people", "url": "https://en.wikipedia.org/wiki/Tupi_people" }
+  ],
+  "phases": [
+    { "from": 1000, "to": 1600, "shape": [[-46.2, -0.8], [-41, -2], [-37.4, -3.2], [-34.6, -4.6], [-34.2, -8], [-36.4, -11.6], [-38.2, -13.4], [-38.2, -18], [-40.2, -22.6], [-44.6, -24], [-47.4, -25.2], [-48, -23.8], [-44.4, -21.8], [-41.6, -18], [-40.6, -13.4], [-37.8, -9.6], [-37.6, -6.8], [-41.4, -4.4], [-46.2, -2.6]] }
+  ]
+}

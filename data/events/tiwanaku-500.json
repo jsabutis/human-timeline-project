@@ -1,0 +1,14 @@
+{
+  "year": 500,
+  "label": "Tiwanaku",
+  "tier": "minor",
+  "desc": "A city near Lake Titicaca in Bolivia, capital of a powerful state that dominated a large area of the southern Andes and was at its height from about 500 to 900 AD. Radiocarbon dating puts a rapid collapse across the city at about 1010 AD.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Tiwanaku", "url": "https://whc.unesco.org/en/list/567", "gives": [500, 900], "read": "page", "says": "capital of a powerful pre-Hispanic empire that dominated a large area of the southern Andes and beyond, reached its apogee between 500 and 900 AD." },
+    { "title": "PLOS ONE: The center cannot hold: A Bayesian chronology for the collapse of Tiwanaku (2023)", "url": "https://doi.org/10.1371/journal.pone.0288798", "read": "full", "says": "~AD 1010 (970-1050, 95%). This major inflection point was followed by visitors who used the same ceramics until ~AD 1040. ... These four events suggest a rapid, city-wide collapse at ~AD 1010" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Gate of the Sun", "url": "https://en.wikipedia.org/wiki/Gate_of_the_Sun" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,15 @@
+{
+  "year": 1337,
+  "label": "Hundred Years' War",
+  "tier": "major",
+  "desc": "England and France remained at war from 1337 to 1453, apart from a brief peace from 1360 to 1369. In 1429 Joan of Arc, a peasant of 17, led an army to end the siege of Orléans. The English later captured her, and she was burned at the stake in 1431.",
+  "sources": [
+    { "title": "The Encyclopedia of War: Hundred Years' War (1337 to 1453), by Rogers (2011)", "url": "https://doi.org/10.1002/9781444338232.wbeow290", "gives": [1337, 1453], "read": "abstract", "says": "except for a brief peace that lasted from 1360 to 1369, England and France remained at war from 1337 to 1453" },
+    { "title": "Journal of Nervous and Mental Disease: Undiagnosing St Joan (2023)", "url": "https://doi.org/10.1097/nmd.0000000000001654", "read": "abstract", "says": "her brief life that includes leading an army in defense of France at the age of 17 and ending with her death at the stake at the age of 19." },
+    { "title": "HISTORY: Hundred Years' War", "url": "https://www.history.com/articles/hundred-years-war", "read": "page", "says": "In 1429, Joan of Arc, a 17-year-old peasant ... to end the Siege of Orleans ... she was captured by the English and burned at the stake in 1431" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Joan of Arc", "url": "https://en.wikipedia.org/wiki/Joan_of_Arc" }
+  ],
+  "checked": "2026-12-23"
+}

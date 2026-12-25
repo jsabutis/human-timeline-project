@@ -1,0 +1,15 @@
+{
+  "name": "Vinča",
+  "group": "east-europe",
+  "certainty": "good",
+  "desc": "Farmers of the central Balkans who built some of the largest settlements of their day. They made dark polished pottery and figurines.",
+  "sources": [
+    { "title": "PLOS ONE: Of herds and societies, Seasonal aspects of Vinča culture herding and land use practices revealed using sequential stable isotope analysis of animal teeth (2021)", "url": "https://doi.org/10.1371/journal.pone.0258230", "gives": [-5300, -4500], "read": "full", "says": "unusually large and densely population centres ... During the Late Neolithic (5300/5200 to 4600/4500 cal BC), much of the central Balkans and southeast parts of the Vojvodina and Transylvania regions were occupied by Vinča communities which produced dark burnished ceramics and figurines" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Vinča culture", "url": "https://en.wikipedia.org/wiki/Vin%C4%8Da_culture" }
+  ],
+  "phases": [
+    { "from": -5300, "to": -4500, "shape": [[18.4, 45.4], [21, 46.2], [23.4, 46], [23, 43.6], [21.6, 41.8], [19.4, 43]] }
+  ]
+}

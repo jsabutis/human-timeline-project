@@ -1,0 +1,17 @@
+{
+  "year": -7100,
+  "when": { "from": -7100, "to": -5950, "kind": "span", "method": "radiocarbon", "certainty": "good" },
+  "label": "Çatalhöyük",
+  "tier": "minor",
+  "desc": "A large Neolithic settlement in central Turkey, lived in from about 7100 to 5950 BC. It had no streets: houses stood packed together and people came in through the roof. As many as 8,000 people may have lived there at one time. They buried their dead beneath the floors. A western mound carried the story on into the Chalcolithic.",
+  "sources": [
+    { "title": "Scientific Reports: New insights on commemoration of the dead through mortuary and architectural use of pigments at Neolithic Çatalhöyük, Turkey (2022)", "url": "https://doi.org/10.1038/s41598-022-07284-3", "gives": [-7100, -5950], "read": "abstract", "says": "Neolithic Çatalhöyük (Turkey, 7100-5950 cal BC)" },
+    { "title": "Proceedings of the National Academy of Sciences: Mobility and kinship in the world’s first village societies (2023)", "url": "https://doi.org/10.1073/pnas.2209480119", "read": "full", "says": "subfloor burial of the dead" },
+    { "title": "UNESCO World Heritage List: Neolithic Site of Çatalhöyük", "url": "https://whc.unesco.org/en/list/1405", "gives": [-7400, -5200], "read": "page", "says": "eighteen levels of Neolithic occupation between 7400 bc and 6200 bc ... The western mound shows the evolution of cultural practices in the Chalcolithic period, from 6200 bc to 5200 bc. ... a unique streetless settlement of houses clustered back to back with roof access into the buildings." },
+    { "title": "HISTORY: Neolithic Revolution", "url": "https://www.history.com/topics/pre-history/neolithic-revolution", "read": "page", "says": "They estimate that as many as 8,000 people may have lived here at one time." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Çatalhöyük", "url": "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,13 @@
+{
+  "year": 1898,
+  "label": "Spanish-American War",
+  "tier": "minor",
+  "desc": "The United States defeated Spain in 1898. Spain gave up its claims to Cuba and handed over Puerto Rico, Guam and the Philippines, and the United States became a Pacific power.",
+  "sources": [
+    { "title": "US Office of the Historian: The Spanish-American War, 1898", "url": "https://history.state.gov/milestones/1866-1898/spanish-american-war", "gives": [1898], "read": "page", "says": "The Spanish-American War of 1898 ended ... secured the position of the United States as a Pacific power. U.S. victory in the war produced a peace treaty that compelled the Spanish to relinquish claims on Cuba, and to cede sovereignty over Guam, Puerto Rico, and the Philippines to the United States." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Spanish-American War", "url": "https://en.wikipedia.org/wiki/Spanish%E2%80%93American_War" }
+  ],
+  "checked": "2026-12-23"
+}

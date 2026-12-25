@@ -1,0 +1,15 @@
+{
+  "year": -447,
+  "label": "Parthenon Built",
+  "tier": "minor",
+  "desc": "A temple to Athena on the Acropolis in Athens, built between 447 and 438 BC to a design credited to Ictinus. It later served as a Christian church and then, under the Ottomans, as a mosque. In 1687 it was being used to store ammunition when bombardment set off an explosion that wrecked much of it.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Acropolis, Athens", "url": "https://whc.unesco.org/en/list/404", "gives": [-450, -400], "read": "page", "says": "In the second half of the fifth century bc, Athens ... The most important monuments were built during that time: the Parthenon, built by Ictinus" },
+    { "title": "Livius: Athens", "url": "https://www.livius.org/articles/place/athens/", "gives": [-447, -438], "read": "page", "says": "The Parthenon, the main temple of Athens, dedicated to the goddess Athena, was built between 447 and 438; the decoration was finished in 432. ... Several churches (e.g., in the Parthenon" },
+    { "title": "HISTORY: Parthenon", "url": "https://www.history.com/topics/ancient-greece/parthenon", "read": "page", "says": "The Parthenon remained a Christian church until 1458 A.D., when the Muslim Ottoman Empire seized Athens. The Ottoman Turks converted the Parthenon into a mosque ... In 1687, facing attack from the Christian Holy League (an alliance of European powers against the Ottoman Empire), the Ottomans converted the Parthenon into an ammunitions depot and shelter ... The structure was bombarded with cannonballs and its ammunition stores exploded causing hundreds of deaths" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Parthenon", "url": "https://en.wikipedia.org/wiki/Parthenon" }
+  ],
+  "checked": "2026-12-23"
+}

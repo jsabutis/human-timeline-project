@@ -1,0 +1,10 @@
+{
+  "year": -218,
+  "label": "Second Punic War",
+  "tier": "major",
+  "desc": "Hannibal crosses the Alps with war elephants and wins great victories in Italy, at the river Trebia, Lake Trasimene and Cannae. Rome recovers, and Scipio defeats him at Zama in 202 BC. Peace follows in 201 BC.",
+  "sources": [
+    { "title": "Livius: Hannibal", "url": "https://www.livius.org/articles/person/hannibal-3-barca/", "gives": [-218, -201], "read": "page", "says": "the Second Punic War (218-202) ... Rome declared the Second Punic War ... Hannibal won a second victory at the river Trebia ... was defeated and killed in an ambush between the hills and the Trasimene lake. ... the armies of Scipio and Hannibal clashed at Zama (19 October 202). ... In 201, peace was signed." }
+  ],
+  "checked": "2026-12-23"
+}

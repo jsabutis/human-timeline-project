@@ -1,0 +1,14 @@
+{
+  "year": -12400,
+  "when": { "kind": "about", "method": "radiocarbon", "certainty": "disputed" },
+  "label": "Monte Verde",
+  "tier": "minor",
+  "desc": "A camp in southern Chile with hearths and remains of seaweed, long seen as strong proof of people in South America before the Clovis culture. A 2026 study argues that it is less than 8,200 years old, while other archaeologists stand by an age of about 14,400 years.",
+  "choice": "We follow the 2026 PaleoAmerica reply, which holds that decades of work at the site support an age of about 14,400 years.",
+  "sources": [
+    { "title": "Science: A mid-Holocene age for Monte Verde challenges the timeline of human colonization of South America (2026)", "url": "https://doi.org/10.1126/science.adw9217", "gives": [-6250, -2250], "read": "abstract", "says": "reported to date to ~14,500 years before the present (B.P.) and regarded as one of the most secure pre-Clovis archeological sites. ... suggest that Monte Verde cannot be older than the Middle Holocene (8200 to 4200 years B.P.)." },
+    { "title": "PaleoAmerica: Evaluation of the Geoarchaeological Study that Proposes a Middle Holocene Age for Monte Verde II, Chile (2026)", "url": "https://doi.org/10.1080/20555563.2026.2699013", "gives": [-12400], "read": "abstract", "says": "evidence from decades of investigation supports a ∼14.4 ka age for MV-II." },
+    { "title": "Science: Monte Verde, seaweed, food, medicine and the peopling of South America (2008)", "url": "https://doi.org/10.1126/science.1156533", "gives": [-12270, -12030], "read": "abstract", "says": "Remains of nine species of marine algae were recovered from hearths and other features at Monte Verde II, an upper occupational layer, and were directly dated between 14,220 and 13,980 calendar years before the present" }
+  ],
+  "checked": "2026-12-23"
+}

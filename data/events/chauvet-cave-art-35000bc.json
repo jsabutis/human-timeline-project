@@ -1,0 +1,12 @@
+{
+  "year": -35000,
+  "when": { "from": -35000, "to": -31500, "kind": "span", "method": "radiocarbon", "certainty": "good" },
+  "label": "Chauvet Cave Art",
+  "tier": "major",
+  "desc": "A cave in the Ardèche, France, with more than 1,000 images, including mammoths, lions, rhinos and bears, drawn with shading and a sense of movement. People used it from about 37,000 to 33,500 years ago and again later. A rockfall sealed it until its discovery in 1994.",
+  "sources": [
+    { "title": "PNAS: A high-precision chronological model for the decorated Upper Paleolithic cave of Chauvet-Pont d’Arc, Ardèche, France (2016)", "url": "https://doi.org/10.1073/pnas.1523158113", "gives": [-35000, -31500], "read": "abstract", "says": "there were two distinct periods of human activity in the cave, one from 37 to 33,500 y ago, and the other from 31 to 28,000 y ago." },
+    { "title": "UNESCO World Heritage List: Decorated Cave of Pont d’Arc", "url": "https://whc.unesco.org/en/list/1426", "read": "page", "says": "The cave was closed off by a rock fall approximately 20,000 years BP and remained sealed until its discovery in 1994 ... Over 1,000 images have so far been inventoried on its walls" }
+  ],
+  "checked": "2026-12-23"
+}

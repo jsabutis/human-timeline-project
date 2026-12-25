@@ -1,0 +1,18 @@
+{
+  "name": "Inuit",
+  "group": "north-america",
+  "certainty": "approximate",
+  "desc": "Ancestors of the Inuit, called Thule by archaeologists, spread east from coastal Alaska to Greenland. Modern Inuit descend from them.",
+  "sources": [
+    { "title": "American Antiquity: The Dorset-Thule Succession in Arctic North America: Assessing Claims for Culture Contact (1993)", "url": "https://doi.org/10.2307/281966", "gives": [1000, null], "read": "abstract", "says": "the people of the Thule culture, who arrived in the eastern Arctic approximately 1,000 years ago" },
+    { "title": "American Journal of Physical Anthropology: Molecular analysis of an ancient Thule population at Nuvuk, Point Barrow, Alaska (2019)", "url": "https://doi.org/10.1002/ajpa.23746", "gives": [null, 2026], "read": "abstract", "says": "We selected 44 individuals from Nuvuk with calibrated dates between 981 AD and 1885 AD ... closest to the ancient Thule and modern Inuit of Canada ... the Thule who later spread east" },
+    { "title": "The Canadian Encyclopedia: Early Inuit (Thule Culture)", "url": "https://www.thecanadianencyclopedia.ca/en/article/thule-culture", "read": "page", "says": "Early Inuit groups from northern Alaska moved into the Eastern North American Arctic (i.e., Canada and Greenland) around 800 years ago (ca. 1200 CE). ... these early Inuit represent the direct ancestors of Inuit today." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Thule people", "url": "https://en.wikipedia.org/wiki/Thule_people" }
+  ],
+  "phases": [
+    { "from": 1000, "to": 1199, "shape": [[-167.5, 65], [-166, 69.2], [-156.5, 71.5], [-141, 70.2], [-141, 68.6], [-156, 69.4], [-162, 66.4], [-164, 63], [-166.5, 62]] },
+    { "from": 1200, "to": 2026, "shape": [[-167.5, 65], [-166, 69.2], [-156.5, 71.5], [-128, 70.8], [-124, 75], [-95, 76], [-72, 80.5], [-55, 82.6], [-20, 82], [-20, 70], [-42, 59.5], [-52, 64], [-60, 67], [-56, 52.5], [-66, 57], [-78, 55], [-95, 61], [-97, 67], [-125, 68.6], [-141, 68.6], [-156, 69.4], [-162, 66.4], [-164, 63], [-166.5, 62]] }
+  ]
+}

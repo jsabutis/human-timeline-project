@@ -1,0 +1,12 @@
+{
+  "year": 2020,
+  "label": "COVID-19 Pandemic",
+  "tier": "major",
+  "desc": "More than 7 million COVID-19 deaths have been reported, and the true toll is higher, with about 14.9 million excess deaths in 2020 and 2021 alone. Vaccines are ready within a year, when the fastest before had taken four.",
+  "sources": [
+    { "title": "World Health Organization: Coronavirus disease fact sheet", "url": "https://www.who.int/news-room/fact-sheets/detail/coronavirus-disease-(covid-19)", "read": "page", "says": "Nearly 780 million COVID-19 cases and more than 7.1 million deaths have been reported worldwide since December 2019, but the actual number is thought to be higher." },
+    { "title": "World Health Organization: 14.9 million excess deaths in 2020 and 2021", "url": "https://www.who.int/news/item/05-05-2022-14.9-million-excess-deaths-were-associated-with-the-covid-19-pandemic-in-2020-and-2021", "gives": [2020], "read": "page", "says": "between 1 January 2020 and 31 December 2021 was approximately 14.9 million (range 13.3 million to 16.6 million)." },
+    { "title": "Nature: The lightning-fast quest for COVID vaccines, and what it means for other diseases (2020)", "url": "https://doi.org/10.1038/d41586-020-03626-1", "read": "abstract", "says": "vaccine were ready by mid-December. ... When scientists began seeking a vaccine for the SARS-CoV-2 coronavirus in early 2020 ... The fastest any vaccine had previously been developed, from viral sampling to approval, was four years, for mumps in the 1960s." }
+  ],
+  "checked": "2026-12-23"
+}

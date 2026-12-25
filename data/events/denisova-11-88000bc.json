@@ -1,0 +1,17 @@
+{
+  "year": -88000,
+  "when": { "from": -138000, "to": -78000, "kind": "range", "method": "unstated", "certainty": "approximate" },
+  "label": "Denisova 11",
+  "tier": "minor",
+  "desc": "Denisova 11 is a bone fragment from Denisova Cave, Russia, found among material excavated in 2014. Its genome shows a female with a Neanderthal mother and a Denisovan father, and the thickness of the bone shows she was at least 13 years old at death. The bone, like all Neanderthal fossils at the site, dates to between 80,000 and 140,000 years ago.",
+  "remains": { "kind": "denisovan", "by": "dna", "site": "Denisova Cave, Altai, Russia", "at": [84.7, 51.4], "found": 2014, "part": "A fragment of a long bone" },
+  "sources": [
+    { "title": "Nature: Age estimates for hominin fossils and the onset of the Upper Palaeolithic at Denisova Cave (2019)", "url": "https://doi.org/10.1038/s41586-018-0870-z", "gives": [-138000, -78000], "read": "abstract", "says": "All Neanderthal fossils-as well as Denisova 11, the daughter of a Neanderthal and a Denisovan4-date to between 80,000 and 140,000 years ago." },
+    { "title": "Nature: The genome of the offspring of a Neanderthal mother and a Denisovan father (2018)", "url": "https://doi.org/10.1038/s41586-018-0455-x", "read": "full", "says": "Here we present the genome of 'Denisova 11', a bone fragment from Denisova Cave (Russia)3 and show that it comes from an individual who had a Neanderthal mother and a Denisovan father. ... A fragment of a long bone ... we infer that Denisova 11 was at least 13 years old at death ... indicating that Denisova 11 was a female" },
+    { "title": "Scientific Reports: Identification of a new hominin bone from Denisova Cave, Siberia using collagen fingerprinting and mitochondrial DNA analysis (2016)", "url": "https://doi.org/10.1038/srep23559", "read": "full", "says": "a single hominin bone (Denisova 11) was identified ... These non-diagnostic bones were selected from amongst material excavated from the cave’s East Gallery in 2014." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Denisova Cave", "url": "https://en.wikipedia.org/wiki/Denisova_Cave" }
+  ],
+  "checked": "2026-12-24"
+}

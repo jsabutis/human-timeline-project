@@ -1,0 +1,18 @@
+{
+  "name": "Saladoid",
+  "group": "mesoamerica",
+  "certainty": "approximate",
+  "desc": "Farmers from the Orinoco, known for white on red painted pottery, who sailed north through the Lesser Antilles to Puerto Rico. Plant remains show they ate maize, sweet potato, chili peppers and peanuts.",
+  "choice": "The end follows a 2023 study in PLOS ONE, which dates the change of the last Saladoid pottery style in Puerto Rico to AD 600.",
+  "sources": [
+    { "title": "Scientific Reports: Faces Divulge the Origins of Caribbean Prehistoric Inhabitants (2020)", "url": "https://doi.org/10.1038/s41598-019-56929-3", "gives": [-500, null], "read": "full", "says": "migration from the mouth of the Orinoco River (Venezuela/Guiana) through the Lesser Antilles to Puerto Rico around 500 BC." },
+    { "title": "PLOS ONE: Revision of the cultural chronology of precolonial Puerto Rico: A Bayesian approach (2023)", "url": "https://doi.org/10.1371/journal.pone.0282052", "gives": [null, 600], "read": "full", "says": "This Cuevas style transformed, by AD 600, into the Monserrate style ... characterized by the primary use of white-on-red painted anthropomorphic and curvilinear designs" },
+    { "title": "PLOS ONE: Edible flora in pre-Columbian Caribbean coprolites: Expected and unexpected data (2023)", "url": "https://doi.org/10.1371/journal.pone.0292077", "read": "full", "says": "two pre-Columbian cultures (Huecoid and Saladoid) from Vieques, Puerto Rico ... diverse diet consisting of maize (Zea mays), sweet potato (Ipomoea batatas), chili peppers (Capsicum annuum), peanuts" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Saladoid", "url": "https://en.wikipedia.org/wiki/Saladoid" }
+  ],
+  "phases": [
+    { "from": -500, "to": 600, "sea": true, "shape": [[-67.4, 18.7], [-64.4, 18.8], [-61.4, 17.4], [-60.4, 14.4], [-60.4, 10.6], [-61, 8.4], [-64.4, 7.8], [-65, 9.6], [-62.6, 11.4], [-62, 14.6], [-63.6, 17.4], [-67.4, 17.7]] }
+  ]
+}

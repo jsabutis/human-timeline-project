@@ -1,0 +1,27 @@
+{
+  "year": 732,
+  "when": {
+    "kind": "about",
+    "method": "unstated",
+    "certainty": "approximate"
+  },
+  "label": "Temple I, Tikal",
+  "tier": "minor",
+  "desc": "A funerary pyramid at Tikal in Guatemala, raised over the tomb of a king who died about 722 AD and was buried with ceramics, jade and jaguar pelt. It was built after his death, facing its partner, Temple II, across the plaza.",
+  "estimate": true,
+  "sources": [
+    {
+      "title": "Penn Museum Expedition: Tikal, Guatemala",
+      "url": "https://www.penn.museum/sites/expedition/tikal-guatemala/",
+      "says": "He died ca. 9.14.11.17.3, or A.D. 722 ... Ruler A was buried with rich offerings of ceramics, jade, cloth, jaguar pelt, and carved hones. ... Although the Tikal temple was built after the ruler’s death ... Temple I must have been planned as its partner across the plaza.",
+      "read": "page"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Tikal Temple I",
+      "url": "https://en.wikipedia.org/wiki/Tikal_Temple_I"
+    }
+  ],
+  "checked": "2026-12-23"
+}

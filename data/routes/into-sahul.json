@@ -1,0 +1,17 @@
+{
+  "name": "Into Sahul",
+  "kind": "people",
+  "certainty": "approximate",
+  "desc": "People reached Sahul, the single land of Australia and New Guinea, by at least two routes. A rock shelter in the north was in use by about 65,000 years ago, though some researchers prefer a later date.",
+  "sources": [
+    { "title": "Nature: Human occupation of northern Australia by 65,000 years ago (2017)", "url": "https://doi.org/10.1038/nature22968", "gives": [-63000], "read": "abstract", "says": "Human occupation of northern Australia by 65,000 years ago" },
+    { "title": "Science Advances: Genomic evidence supports the “long chronology” for the peopling of Sahul (2025)", "url": "https://doi.org/10.1126/sciadv.ady9493", "gives": [-63000, -45000], "read": "full", "argued": true, "says": "remains highly contentious. The so-called \"long chronology\" posits the first main arrivals at ~60 to 65 ka, whereas a \"short chronology\" proposes 47 to 51 ka. ... suggesting settlement by ~60 ka via at least two distinct routes into Sahul." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Sahul", "url": "https://en.wikipedia.org/wiki/Sahul" }
+  ],
+  "lines": [
+    [[107, -3, -63000], [118, -3, -62950], [127, -4, -62900], [133, -4, -62850], [134, -12.5, -62800], [137, -20, -56412], [139, -31, -49000]],
+    [[127, -4, -62900], [133, -4, -62850], [143, -6, -49824]]
+  ]
+}

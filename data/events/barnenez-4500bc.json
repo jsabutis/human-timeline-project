@@ -1,0 +1,14 @@
+{
+  "year": -4500,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Barnenez",
+  "tier": "major",
+  "desc": "A great stone cairn in Finistère, Brittany, 72 metres long and holding 11 passage tombs. The oldest of them were built around 4500 BC. It is one of the most imposing Neolithic monuments on the Atlantic coast of Europe.",
+  "sources": [
+    { "title": "Centre des monuments nationaux: Barnenez, monumental architecture", "url": "https://www.barnenez.fr/en/discover/monumental-architecture", "gives": [-4500], "read": "page", "says": "The Barnenez Cairn is one of the most imposing megalithic structures of the Neolithic period on Europe's Atlantic coast. ... this mausoleum is 72 m long ... This necropolis comprises 11 corridor dolmens, the oldest of which were built around 4,500 BC" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Barnenez", "url": "https://en.wikipedia.org/wiki/Barnenez" }
+  ],
+  "checked": "2026-12-23"
+}

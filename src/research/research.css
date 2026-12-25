@@ -1,0 +1,21 @@
+/* The research page: the blocks of the method page and the citations of a record page. */
+@import '../record/record.css';
+
+.m-text .btn { text-decoration: none; }
+.tools-list { list-style: none; grid-column: 6 / span 7; border-top: 1px solid var(--ink); }
+.tools-list li { padding: 8px 0 16px; border-bottom: 1px solid var(--line); }
+.tools-list a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-underline-offset: 3px; }
+.tools-list a:hover { color: var(--accent); }
+.dl-text { max-width: 36em; text-wrap: pretty; }
+.dl-size { display: block; font: 400 13px/1.6 var(--mono); color: var(--muted); margin-top: 4px; }
+
+.fields { grid-column: 6 / span 7; min-width: 0; }
+.fields h3 { font: 500 13px/1.4 var(--mono); padding-bottom: 10px; }
+.fields h3:not(:first-child) { margin-top: 40px; }
+/* Column names are long, so each sits over its meaning. */
+.fields .keys div { grid-template-columns: 1fr; gap: 4px; }
+.fields .keys dt { overflow-wrap: anywhere; font-weight: 500; }
+
+@media (max-width: 899px) {
+  .tools-list, .fields { margin-top: 20px; }
+}

@@ -1,0 +1,13 @@
+{
+  "year": 1588,
+  "label": "Spanish Armada",
+  "tier": "minor",
+  "desc": "Philip II of Spain sent a fleet of about 130 ships in 1588 as part of a plan to invade England. The English outfought it, and storms wrecked many ships on the way home. Spain rebuilt its fleet, and the war ended in stalemate in 1604.",
+  "sources": [
+    { "title": "HISTORY: Spanish Armada", "url": "https://www.history.com/topics/european-history/spanish-armada", "gives": [1588], "read": "page", "says": "an enormous 130-ship naval fleet dispatched by Spain in 1588 as part of a planned invasion of England. ... Spain’s “Invincible Armada” set sail that May, but it was outfoxed by the English, then battered by storms while limping back to Spain ... later rebuilt his fleet ... It wasn’t until 1604 ... a peace treaty was finally signed ending the Anglo-Spanish War as a stalemate." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Spanish Armada", "url": "https://en.wikipedia.org/wiki/Spanish_Armada" }
+  ],
+  "checked": "2026-12-23"
+}

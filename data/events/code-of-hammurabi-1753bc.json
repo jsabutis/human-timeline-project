@@ -1,0 +1,15 @@
+{
+  "year": -1753,
+  "label": "Code of Hammurabi",
+  "tier": "major",
+  "desc": "During the reign of Hammurabi of Babylon, between 1792 and 1750 BC, the king's laws, usually counted as 282, were carved on a stone stele 2.25 metres tall of basalt. It is one of the earliest and most complete written law codes. Its first laws punish accusations that cannot be proved, and it includes eye for an eye penalties.",
+  "sources": [
+    { "title": "Louvre collections: Code de Hammurabi stele, SB 8", "url": "https://collections.louvre.fr/en/ark:/53355/cl010174436", "gives": [-1792, -1750], "read": "page", "says": "Hauteur : 225 cm ; Largeur : 79 cm ; Epaisseur : 47 cm Materials and techniques Matériau : basalte ... Date 1ère dynastie de Babylone : Hammurabi (-1792 - -1750)" },
+    { "title": "Avalon Project, Yale Law School: Code of Hammurabi, translated by L. W. King", "url": "https://avalon.law.yale.edu/ancient/hamcode.asp", "read": "page", "says": "If any one ensnare another, putting a ban upon him, but he can not prove it, then he that ensnared him shall be put to death. ... 282. If a slave say to his master" },
+    { "title": "HISTORY: Code of Hammurabi", "url": "https://www.history.com/articles/hammurabi", "read": "page", "says": "The Code of Hammurabi, one of the earliest and most complete written legal codes" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Code of Hammurabi", "url": "https://en.wikipedia.org/wiki/Code_of_Hammurabi" }
+  ],
+  "checked": "2026-12-23"
+}

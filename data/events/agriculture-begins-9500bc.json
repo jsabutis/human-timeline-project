@@ -1,0 +1,13 @@
+{
+  "year": -9500,
+  "when": { "to": -9500, "kind": "minimum", "method": "unstated", "certainty": "approximate" },
+  "label": "Agriculture Begins",
+  "tier": "major",
+  "desc": "People in southwest Asia were managing wild plants and animals by at least 11,500 years ago, on the way to domesticating them. Farming of wheat, barley and other crops developed at different times in different parts of the region. The move from foraging to farming reshaped human life.",
+  "sources": [
+    { "title": "Current Anthropology: The Origins of Agriculture in the Near East (2011)", "url": "https://doi.org/10.1086/659307", "gives": [-9500], "read": "abstract", "says": "initial management of morphologically wild future plant and animal domesticates reaching back to at least 11,500 cal BP, if not earlier." },
+    { "title": "PNAS: Regional diversity on the timing for the initial appearance of cereal cultivation and domestication in southwest Asia (2016)", "url": "https://doi.org/10.1073/pnas.1612797113", "read": "abstract", "says": "We propose that the cultivation of wild and domesticated cereals developed at different times across southwest Asia" },
+    { "title": "PLOS ONE: Reticulated Origin of Domesticated Emmer Wheat Supports a Dynamic Model for the Emergence of Agriculture in the Fertile Crescent (2013)", "url": "https://doi.org/10.1371/journal.pone.0081955", "read": "full", "says": "Agricultural origins in southwest Asia are traditionally associated with eight founder crops including three cereals, einkorn wheat (Triticum monococcum L.), emmer wheat (T. turgidum L.) and barley (Hordeum vulgare L.)" }
+  ],
+  "checked": "2026-12-23"
+}

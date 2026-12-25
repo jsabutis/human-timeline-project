@@ -1,0 +1,11 @@
+{
+  "year": -100,
+  "label": "Antikythera Mechanism",
+  "tier": "minor",
+  "desc": "A geared astronomical calculator built around the end of the 2nd century BC, which could predict eclipses of the Sun and Moon. It was found in a shipwreck in 1901, and only a third survives, including 30 bronze gears. No known device matched its complexity for at least a thousand years.",
+  "sources": [
+    { "title": "Nature: Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism (2006)", "url": "https://doi.org/10.1038/nature05357", "gives": [-200, -100], "read": "full", "says": "constructed around the end of the second century bc ... is technically more complex than any known device for at least a millennium afterwards ... The mechanism predicted lunar and solar eclipses" },
+    { "title": "Scientific Reports: A Model of the Cosmos in the ancient Greek Antikythera Mechanism (2021)", "url": "https://doi.org/10.1038/s41598-021-84310-w", "read": "full", "says": "since its discovery in 1901. Now split into 82 fragments, only a third of the original survives, including 30 corroded bronze gearwheels." }
+  ],
+  "checked": "2026-12-23"
+}

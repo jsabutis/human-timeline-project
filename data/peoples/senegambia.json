@@ -1,0 +1,15 @@
+{
+  "name": "Stone circle builders",
+  "group": "west-africa",
+  "certainty": "approximate",
+  "desc": "Communities along the Gambia River who raised more than 1,000 stone monuments, linked with burial grounds, over more than 1,500 years.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Stone Circles of Senegambia", "url": "https://whc.unesco.org/en/list/1226", "gives": [-300, 1600], "read": "page", "says": "represent an extraordinary concentration of over 1,000 monuments in a band 100 km wide along some 350 km of the River Gambia. ... suggest dates between 3rd century BC and 16th century AD. ... created over more than 1,500 years." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Senegambian stone circles", "url": "https://en.wikipedia.org/wiki/Senegambian_stone_circles" }
+  ],
+  "phases": [
+    { "from": -300, "to": 1500, "shape": [[-16.2, 14.1], [-14.4, 14.2], [-13.3, 13.8], [-13.6, 13.1], [-16, 13.4]] }
+  ]
+}

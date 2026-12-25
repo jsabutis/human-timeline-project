@@ -1,0 +1,16 @@
+{
+  "name": "Chavín",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "A religious center and style in the Peruvian Andes, known for public rituals that used psychoactive plants. The site of Chavín was one of the earliest and best known places of worship in the region.",
+  "sources": [
+    { "title": "PNAS: Pre-Hispanic ritual use of psychoactive plants at Chavín de Huántar, Peru (2025)", "url": "https://doi.org/10.1073/pnas.2425125122", "gives": [-1200, -400], "read": "full", "says": "At the Middle-Late Formative Period (ca. 1200-400 BCE) monumental center of Chavín de Huántar" },
+    { "title": "UNESCO World Heritage List: Chavin (Archaeological Site)", "url": "https://whc.unesco.org/en/list/330", "gives": [-1500, -300], "read": "page", "says": "the culture that developed between 1500 and 300 B.C. in this high valley of the Peruvian Andes ... This former place of worship is one of the earliest and best-known pre-Columbian sites." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Chavín culture", "url": "https://en.wikipedia.org/wiki/Chav%C3%ADn_culture" }
+  ],
+  "phases": [
+    { "from": -900, "to": -400, "shape": [[-80, -6.4], [-78.6, -6.3], [-76.6, -9.2], [-75.4, -12.4], [-76.6, -13.4], [-78.6, -10], [-79.6, -7.8]] }
+  ]
+}

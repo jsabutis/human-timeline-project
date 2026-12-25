@@ -1,0 +1,11 @@
+{
+  "year": 2007,
+  "label": "iPhone Introduced",
+  "tier": "minor",
+  "desc": "Steve Jobs unveils the iPhone in January 2007, combining a mobile phone, an iPod and an internet device. By 2026 about nine in ten American adults own a smartphone, up from 35 percent in 2011.",
+  "sources": [
+    { "title": "Apple: Apple Reinvents the Phone with iPhone (2007)", "url": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/", "gives": [2007], "read": "page", "says": "January 9, 2007—Apple® today introduced iPhone, combining three products—a revolutionary mobile phone, a widescreen iPod® with touch controls, and a breakthrough Internet communications device" },
+    { "title": "Pew Research Center: Mobile Fact Sheet", "url": "https://www.pewresearch.org/internet/fact-sheet/mobile/", "read": "page", "says": "About nine-in-ten (91%) own a smartphone, up from just 35% in the Center’s first survey of smartphone ownership conducted in 2011." }
+  ],
+  "checked": "2026-12-23"
+}

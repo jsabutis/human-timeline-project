@@ -1,0 +1,17 @@
+{
+  "name": "Homo floresiensis",
+  "group": "southeast-asia",
+  "certainty": "approximate",
+  "desc": "A small human species, about one metre tall, known from Liang Bua cave on Flores, Indonesia, with stone tools from about 190,000 years ago, long before the line begins. Its bones are 100,000 to 60,000 years old, and tools linked to it last until about 50,000 years ago.",
+  "sources": [
+    { "title": "Nature: Revised stratigraphy and chronology for Homo floresiensis at Liang Bua in Indonesia (2016)", "url": "https://doi.org/10.1038/nature17179", "gives": [-188000, -48000], "read": "abstract", "says": "the skeletal remains of H. floresiensis and the deposits containing them are dated to between about 100 and 60 kyr ago, whereas stone artefacts attributable to this species range from about 190 to 50 kyr in age." },
+    { "title": "Smithsonian Human Origins: Homo floresiensis", "url": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-floresiensis", "gives": [-188000, -48000], "read": "page", "says": "The fossils of H. floresiensis date to between about 100,000 and 60,000 years ago, and stone tools made by this species date to between about 190,000 and 50,000 years old." },
+    { "title": "Nature: A new small-bodied hominin from the Late Pleistocene of Flores, Indonesia (2004)", "url": "https://doi.org/10.1038/nature02999", "read": "abstract", "says": "an adult hominin with stature and endocranial volume approximating 1 m and 380 cm3" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Homo floresiensis", "url": "https://en.wikipedia.org/wiki/Homo_floresiensis" }
+  ],
+  "phases": [
+    { "from": -100000, "to": -48000, "shape": [[119.8, -8.2], [121, -8.15], [122.2, -8.2], [123.2, -8.1], [123.2, -8.6], [122.3, -8.95], [121.2, -8.95], [120.2, -8.9], [119.8, -8.7]] }
+  ]
+}

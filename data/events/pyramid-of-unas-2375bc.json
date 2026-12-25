@@ -1,0 +1,14 @@
+{
+  "year": -2375,
+  "label": "Pyramid of Unas",
+  "tier": "minor",
+  "desc": "Built at Saqqara for King Unas of the Fifth Dynasty, who reigned about 2375 to 2345 BC. Its burial chamber is the oldest in any pyramid to be decorated with texts, the Pyramid Texts, meant to protect the dead king on his journey to the afterlife.",
+  "sources": [
+    { "title": "Egyptian Ministry of Tourism and Antiquities: Pyramid of Unas", "url": "https://egymonuments.gov.eg/en/monuments/pyramid-of-unas/", "read": "page", "says": "Despite its size, this pyramid is very significant for having the first example of funerary texts known as Pyramid Texts." },
+    { "title": "Egyptian Ministry of Tourism and Antiquities: Saqqara", "url": "https://egymonuments.gov.eg/en/archaeological-sites/saqqara/", "gives": [-2375, -2345], "read": "page", "says": "the pyramid of Unas (also known as Wenis; (c.2375–2345 BC), features the oldest pyramid burial chamber decorated with texts. These are the so-called Pyramid Texts" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Pyramid of Unas", "url": "https://en.wikipedia.org/wiki/Pyramid_of_Unas" }
+  ],
+  "checked": "2026-12-23"
+}

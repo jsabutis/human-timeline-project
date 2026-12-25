@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!--META:map-->
+    <link rel="stylesheet" href="/src/map/map.css" />
+    <link rel="preload" href="/map-data/base.json" as="fetch" crossorigin />
+    <link rel="preload" href="/map-data/states.json" as="fetch" crossorigin />
+    <link rel="preload" href="/map-data/peoples.json" as="fetch" crossorigin />
+  </head>
+  <body class="page-map">
+    <a class="skip" href="#year">Skip to the year control</a>
+    <!--HEADER:map-->
+    <main>
+      <h1 class="sr-only">Map of peoples: who lived where, in every year on record</h1>
+      <section
+        id="map"
+        class="map"
+        tabindex="0"
+        role="application"
+        aria-roledescription="map"
+        aria-label="World map. Arrow keys move the map, plus and minus zoom, 0 shows the whole world."
+        aria-describedby="caption"
+      >
+        <canvas id="world" aria-hidden="true"></canvas>
+      </section>
+
+      <div class="dial">
+        <p class="dial-year" id="dial-year" aria-hidden="true">500 AD</p>
+        <div class="dial-caption" id="caption">
+          <p class="dial-name" id="cap-name" hidden></p>
+          <p class="dial-note" id="cap-note">Loading the map and its borders.</p>
+        </div>
+        <button class="btn" type="button" id="btn-retry" hidden>Try loading it again</button>
+      </div>
+
+      <div class="zoom" role="group" aria-label="Zoom" aria-controls="map">
+        <button class="btn btn-zoom" type="button" id="btn-in" aria-label="Zoom in">+</button>
+        <button class="btn btn-zoom" type="button" id="btn-out" aria-label="Zoom out">&minus;</button>
+        <button class="btn" type="button" id="btn-fit" aria-label="Fit the whole world"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M1 6V1h5M12 1h5v5M17 12v5h-5M6 17H1v-5" /></svg></button>
+      </div>
+
+      <div class="view" role="group" aria-label="Map view">
+        <div class="tools">
+          <div class="tool" data-tip="Layers"><button class="btn" type="button" id="btn-layers" aria-label="Layers" aria-expanded="false" aria-controls="menu-layers"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M9 1.5 17 6 9 10.5 1 6ZM1 9.25l8 4.5 8-4.5M1 12.5 9 17l8-4.5" /></svg></button></div>
+          <div class="tool" data-tip="Export"><button class="btn" type="button" id="btn-export" aria-label="Export" aria-expanded="false" aria-controls="menu-export"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><path d="M9 1v11M4.5 7.5 9 12l4.5-4.5M1 12v5h16v-5" /></svg></button></div>
+          <div class="menu" id="menu-layers" role="group" aria-labelledby="menu-layers-name" hidden>
+            <p class="menu-name" id="menu-layers-name">Layers</p>
+            <label class="menu-check"><input type="checkbox" data-layer="heritage" />World Heritage sites</label>
+            <label class="menu-check"><input type="checkbox" data-layer="routes" />Movements of people</label>
+            <label class="menu-check"><input type="checkbox" data-layer="finds" />Dated finds</label>
+            <label class="menu-check"><input type="checkbox" data-layer="coast" />Old coasts and ice</label>
+            <label class="menu-check"><input type="checkbox" data-layer="modern" />Modern borders</label>
+            <button class="menu-item" type="button" id="btn-about">About the layers and search</button>
+          </div>
+          <div class="menu" id="menu-export" role="group" aria-labelledby="menu-export-name" hidden>
+            <p class="menu-name" id="menu-export-name">Export this view</p>
+            <button class="menu-item" type="button" data-format="svg">SVG <span>drawing, any size</span></button>
+            <button class="menu-item" type="button" data-format="png">PNG <span>image</span></button>
+            <button class="menu-item" type="button" data-format="jpeg">JPEG <span>smaller image</span></button>
+            <button class="menu-item" type="button" data-format="pdf">PDF <span>one page</span></button>
+            <button class="menu-item" type="button" data-format="csv">CSV <span>list of who is shown</span></button>
+          </div>
+          <p class="sr-only" id="export-said" role="status"></p>
+        </div>
+      </div>
+
+      <section class="panel" id="panel" aria-labelledby="panel-title" hidden>
+        <div class="panel-bar">
+          <p class="panel-kicker"></p>
+          <button class="panel-close" type="button" id="panel-close">Close</button>
+        </div>
+        <div class="panel-body"></div>
+      </section>
+
+      <div class="time">
+        <button class="btn" type="button" id="btn-play">Play</button>
+        <div class="track">
+          <div
+            id="year"
+            class="year"
+            tabindex="0"
+            role="slider"
+            aria-label="Year"
+            aria-valuemin="-100000"
+            aria-valuemax="2026"
+            aria-valuenow="500"
+            aria-valuetext="500 AD"
+          >
+            <canvas id="scrub" aria-hidden="true"></canvas>
+          </div>
+          <div class="moments" id="moments" role="toolbar" aria-label="Moments in history"></div>
+          <p class="moment-tip" id="moment-tip" aria-hidden="true" hidden></p>
+        </div>
+        <form class="jump" id="jump" novalidate>
+          <label class="sr-only" for="jump-year">Go to a year, such as 500 AD or 1200 BC</label>
+          <input id="jump-year" type="text" autocomplete="off" spellcheck="false" placeholder="1200 BC" aria-describedby="jump-error" />
+          <button class="btn" type="submit" aria-label="Go to this year">Go</button>
+          <p class="jump-error" id="jump-error" role="alert"></p>
+        </form>
+      </div>
+
+      <p class="credit">
+        <span>Borders: <a href="https://github.com/Seshat-Global-History-Databank/cliopatria">Cliopatria</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, shapes simplified</span>
+        <span>Dotted outlines are ours. More credits in Layers</span>
+        <span>Land, lakes and rivers: <a href="https://www.naturalearthdata.com/">Natural Earth</a></span>
+      </p>
+
+      <section class="sr-only" aria-labelledby="alive-title">
+        <h2 id="alive-title">States and peoples in this year</h2>
+        <ul id="alive"></ul>
+      </section>
+    </main>
+    <script type="module" src="/src/map/main.ts"></script>
+  </body>
+</html>

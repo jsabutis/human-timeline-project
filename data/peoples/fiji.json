@@ -1,0 +1,16 @@
+{
+  "name": "Fijians (iTaukei)",
+  "group": "southeast-asia",
+  "certainty": "approximate",
+  "desc": "Islanders descended from Lapita seafarers and from later arrivals out of the islands to the west. Ancient DNA shows at least two such waves reached Fiji.",
+  "sources": [
+    { "title": "Cell: Ancient genomes reveal distinct human dispersals and social stratification in the settlement history of western Remote Oceania (2026)", "url": "https://doi.org/10.1016/j.cell.2026.07.044", "gives": [-1000, null], "read": "abstract", "says": "Initial settlement ∼3,000 years ago by Lapita-associated, Southeast Asian-related groups was followed by Papuan-related expansions and later sea voyages from Polynesia. ... reached Fiji through at least two distinct human dispersals" },
+    { "title": "Asia Pacific Journal of Public Health: Dietary Patterns of iTaukei (indigenous) Fijians: Preliminary Findings From a Five-Day Dietary Record in Rural Communities (2023)", "url": "https://doi.org/10.1177/10105395231212796", "gives": [null, 2026], "read": "abstract", "says": "This article presents the preliminary findings from a five-day dietary record of 105 iTaukei (indigenous) Fijians in seven rural communities on remote islands, Fiji." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Fijians", "url": "https://en.wikipedia.org/wiki/Fijians" }
+  ],
+  "phases": [
+    { "from": -1000, "to": 2026, "sea": true, "shape": [[176.6, -16.6], [179, -15.9], [-178.6, -16.6], [-178.4, -19], [178.6, -19.4], [176.8, -18.4]] }
+  ]
+}

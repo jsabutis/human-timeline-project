@@ -1,0 +1,18 @@
+{
+  "name": "Zenú",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "Farmers of the Caribbean lowlands of Colombia who built a system of canals that controlled floods for 1,300 years. They were also goldsmiths, and the Zenú are still an Indigenous people in Colombia.",
+  "choice": "The museum encyclopedia of Banco de la República dates the old Zenú tradition to 200 BC to 1600 AD, and the map runs on to today because the Zenú people still live there.",
+  "sources": [
+    { "title": "Banco de la República, Colombia: Zenú", "url": "https://enciclopedia.banrepcultural.org/index.php?title=Zen%C3%BA", "gives": [-200, null], "read": "page", "says": "Desde el 200 a.C., cacicazgos de agricultores construyeron un sistema hidráulico que por 1.300 años controló las inundaciones en las cálidas llanuras del Caribe." },
+    { "title": "Revista Avances en Salud: Conocimientos y prácticas sobre parásitos intestinales en una comunidad del pueblo indígena Zenú, Colombia, 2019 (2021)", "url": "https://doi.org/10.21897/25394622.2342", "gives": [null, 2026], "read": "abstract", "says": "Describe knowledge and practices related to intestinal parasites of the Zenú indigenous community located in the Berlin - San Andrés de Sotavento neighborhood." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Zenú", "url": "https://en.wikipedia.org/wiki/Zen%C3%BA" }
+  ],
+  "phases": [
+    { "from": -200, "to": 1100, "shape": [[-76.3, 9.4], [-75.2, 9.6], [-74.5, 8.9], [-74.9, 7.9], [-75.9, 7.9]] },
+    { "from": 1101, "to": 2026, "shape": [[-76.3, 9.4], [-75.4, 9.7], [-75.2, 9], [-75.7, 8], [-76.2, 8.2]] }
+  ]
+}

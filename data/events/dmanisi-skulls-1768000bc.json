@@ -1,0 +1,18 @@
+{
+  "year": -1768000,
+  "when": { "kind": "about", "method": "layers", "certainty": "good" },
+  "label": "Dmanisi skulls",
+  "tier": "minor",
+  "desc": "At Dmanisi in Georgia a human jaw was found in 1991. The site has since given five skulls and other bones of early Homo, dated to about 1.77 million years ago. The skulls differ widely in shape, which a 2013 study read as evidence for a single early Homo lineage.",
+  "remains": { "kind": "erectus", "by": "form", "site": "Dmanisi, Georgia", "at": [44.4, 41.3], "found": 1991, "part": "A jaw, five skulls and other bones", "dated": "layer" },
+  "sources": [
+    { "title": "PNAS: Earliest human occupations at Dmanisi (Georgian Caucasus) dated to 1.85 to 1.78 Ma (2011)", "url": "https://doi.org/10.1073/pnas.1106638108", "gives": [-1768000], "read": "abstract", "says": "The early Pleistocene colonization of temperate Eurasia by Homo erectus was not only a significant biogeographic event but also a major evolutionary threshold. ... Dmanisi's rich collection of hominin fossils, revealing a population that was small-brained with both primitive and derived skeletal traits, has been dated to the earliest Upper Matuyama chron (ca. 1.77 Ma)." },
+    { "title": "Science: Earliest Pleistocene Hominid Cranial Remains from Dmanisi, Republic of Georgia: Taxonomy, Geological Setting, and Age (2000)", "url": "https://doi.org/10.1126/science.288.5468.1019", "read": "abstract", "says": "Archaeological excavations at the site of Dmanisi in the Republic of Georgia have uncovered two partial early Pleistocene hominid crania. The new fossils consist of a relatively complete cranium and a second relatively complete calvaria from the same site and stratigraphic unit that yielded a hominid mandible in 1991." },
+    { "title": "Science: A Complete Skull from Dmanisi, Georgia, and the Evolutionary Biology of Early Homo (2013)", "url": "https://doi.org/10.1126/science.1238484", "read": "abstract", "says": "has yielded an impressive sample of hominid cranial and postcranial remains ... The Dmanisi sample, which now comprises five crania, provides direct evidence for wide morphological variation within and among early Homo paleodemes. This implies the existence of a single evolving lineage of early Homo" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Dmanisi", "url": "https://en.wikipedia.org/wiki/Dmanisi" },
+    { "title": "Wikipedia: Dmanisi hominins", "url": "https://en.wikipedia.org/wiki/Dmanisi_hominins" }
+  ],
+  "checked": "2026-12-24"
+}

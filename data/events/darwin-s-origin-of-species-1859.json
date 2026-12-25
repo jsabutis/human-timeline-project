@@ -1,0 +1,14 @@
+{
+  "year": 1859,
+  "label": "Darwin's Origin of Species",
+  "tier": "major",
+  "desc": "Charles Darwin published On the Origin of Species in November 1859, arguing that species evolve by natural selection. The book has shaped evolutionary biology ever since.",
+  "sources": [
+    { "title": "Darwin Online: On the Origin of Species, introduction by R. B. Freeman", "url": "https://darwin-online.org.uk/EditorialIntroductions/Freeman_OntheOriginofSpecies.html", "gives": [1859], "read": "page", "says": "The first edition was published on November 24th, and all copies sold first day. ... 1859. On the origin of species by means of natural selection, or the preservation of favoured races in the struggle for life. London: Murray." },
+    { "title": "Stanford Encyclopedia of Philosophy: Darwinism", "url": "https://plato.stanford.edu/entries/darwinism/", "read": "page", "says": "Darwin’s own contribution has constrained the conceptual and empirical development of evolutionary biology ever after." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: On the Origin of Species", "url": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species" }
+  ],
+  "checked": "2026-12-23"
+}

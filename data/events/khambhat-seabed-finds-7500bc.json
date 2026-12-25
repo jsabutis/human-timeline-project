@@ -1,0 +1,15 @@
+{
+  "year": -7500,
+  "when": { "kind": "unknown", "method": "unstated", "certainty": "approximate" },
+  "label": "Khambhat Seabed Finds",
+  "tier": "minor",
+  "desc": "In 2001 sonar surveys off Gujarat, India, picked out geometric shapes about 36 metres down in the Gulf of Cambay, and they were announced as a lost city. Dredged debris was reported as nearly 9,500 years old. Archaeologists said far more work was needed, and some of the supposed artefacts look like natural formations.",
+  "sources": [
+    { "title": "BBC News: Lost city could rewrite history (2002)", "url": "http://news.bbc.co.uk/2/hi/south_asia/1768109.stm", "read": "page", "says": "they identified huge geometrical structures at a depth of 120ft. Debris recovered from the site - including construction material, pottery, sections of walls, beads, sculpture and human bones and teeth has been carbon dated and found to be nearly 9,500 years old. ... archaeologist Justin Morris from the British Museum said more work would need to be undertaken" },
+    { "title": "Hall of Maat: Artifacts or Geofacts? Alternative Interpretations of Items from the Gulf of Cambay, by Paul Heinrich (2002)", "url": "https://www.hallofmaat.com/wsog/artifacts-or-geofacts-alternative-interpretations-of-items-from-the-gulf-of-cambay-2/", "read": "page", "says": "these artifacts naturally attracted my attention. However, an examination of the artifacts illustrated by Hancock (2002b) generated a considerable skepticism" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Marine archaeology in the Gulf of Khambhat", "url": "https://en.wikipedia.org/wiki/Marine_archaeology_in_the_Gulf_of_Khambhat" }
+  ],
+  "checked": "2026-12-23"
+}

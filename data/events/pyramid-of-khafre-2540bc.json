@@ -1,0 +1,14 @@
+{
+  "year": -2540,
+  "label": "Pyramid of Khafre",
+  "tier": "minor",
+  "desc": "Built at Giza for Pharaoh Khafre, Khufu's son, who ruled about 2558 to 2532 BC. It is the second largest of the three great pyramids. It stands on higher ground, so it looks the largest, and it alone keeps some of its upper casing stones. The Great Sphinx crouches beside its valley temple.",
+  "sources": [
+    { "title": "BBC History: Khaefre's pyramid and Sphinx", "url": "https://www.bbc.co.uk/history/ancient/egyptians/pyramid_gallery_07.shtml", "read": "page", "says": "Khaefre, Khufu's son, built beside his father's pyramid. His is the smaller pyramid, but as it is built on higher ground, and has a slightly steeper angle, it appears the larger. ... his is the only pyramid to retain some of its upper casing stones. The Great Sphinx crouches beside Khaefre's Valley Temple." },
+    { "title": "HISTORY: Egyptian Pyramids", "url": "https://www.history.com/articles/the-egyptian-pyramids", "gives": [-2558, -2532], "read": "page", "says": "The middle pyramid at Giza was built for Khufu’s son Pharaoh Khafre (2558-2532 B.C). The Pyramid of Khafre is the second tallest pyramid at Giza" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Pyramid of Khafre", "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khafre" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,13 @@
+{
+  "year": 1066,
+  "label": "Norman Conquest",
+  "tier": "minor",
+  "desc": "William, Duke of Normandy, wins the Battle of Hastings on 14 October 1066 and is crowned King of England on Christmas Day. In the decades that follow, government, language and customs in England are transformed.",
+  "sources": [
+    { "title": "English Heritage: 1066 and the Norman Conquest", "url": "https://www.english-heritage.org.uk/learn/1066-and-the-norman-conquest/", "gives": [1066], "read": "page", "says": "1066 was a momentous year for England. ... the Battle of Hastings on 14 October – and the Norman Conquest of England. ... crowned King of England on Christmas Day. ... In the decades that followed, all aspects of life in England were transformed, from organisation and governance to language and customs" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Norman Conquest", "url": "https://en.wikipedia.org/wiki/Norman_Conquest" }
+  ],
+  "checked": "2026-12-23"
+}

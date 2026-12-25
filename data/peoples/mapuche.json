@@ -1,0 +1,19 @@
+{
+  "name": "Mapuche",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "People of south central Chile who rose against Spanish rule and won recognition of their autonomy in their own lands. They are the largest Indigenous people in Chile today, about 600,000.",
+  "estimate": true,
+  "sources": [
+    { "title": "Frontiers in Psychology: Dual educational rationality and acculturation in Mapuche people in Chile (2023)", "url": "https://doi.org/10.3389/fpsyg.2023.1112778", "read": "abstract", "says": "Even though Mapuche people represent the largest indigenous population in Chile" },
+    { "title": "PNAS: Disentangling the last 1,000 years of human-environment interactions along the eastern side of the southern Andes (34-52°S lat.) (2022)", "url": "https://doi.org/10.1073/pnas.2119813119", "read": "full", "says": "Spanish conquest of the Chilean coast beginning in the late 16th century and later conflicts in the 18th and 19th centuries may have increased the translocation of Mapuche peoples to east of the Andes." },
+    { "title": "Museo Chileno de Arte Precolombino: History, Mapuche", "url": "https://chileprecolombino.cl/en/pueblos-originarios/mapuche/historia", "read": "page", "says": "The Mapuche people rebelled against Spanish subjugation and burned the cities built by the European colonizers south of the Bío Bío River. This rebellion marked the beginning of the Arauco War, in which Spain was forced to maintain a professional army to guard its territorial borders and to recognize Mapuche autonomy within indigenous lands. ... Today, there are around 600,000 Mapuche in the country" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Mapuche", "url": "https://en.wikipedia.org/wiki/Mapuche" }
+  ],
+  "phases": [
+    { "from": -500, "to": 1599, "shape": [[-72.6, -34.6], [-70.8, -34.8], [-71, -38], [-71.8, -41.4], [-72.8, -43.2], [-74.4, -43.2], [-74, -39.6], [-73.8, -36.8]] },
+    { "from": 1600, "to": 2026, "shape": [[-73.8, -36.8], [-71.4, -36.6], [-66.4, -36], [-65.2, -38.4], [-67.4, -40.4], [-71.4, -41.6], [-72.8, -43.2], [-74.4, -43.2], [-74, -39.6]] }
+  ]
+}

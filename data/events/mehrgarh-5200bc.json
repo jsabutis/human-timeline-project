@@ -1,0 +1,14 @@
+{
+  "year": -5200,
+  "when": { "from": -5200, "to": -4900, "kind": "range", "method": "radiocarbon", "certainty": "disputed" },
+  "label": "Mehrgarh",
+  "tier": "minor",
+  "desc": "A farming village in what is now Pakistan, with early evidence of farming and herding in South Asia. It was long dated to about 8000 BC. Radiocarbon dates published in 2025 put the start of its Neolithic cemetery much later, between 5200 and 4900 BC.",
+  "sources": [
+    { "title": "Scientific Reports: New radiocarbon dates of human tooth enamel reveal a late appearance of farming life in the Indus Valley (2025)", "url": "https://doi.org/10.1038/s41598-025-92621-5", "gives": [-5200, -4900], "read": "full", "argued": true, "says": "the aceramic Neolithic cemetery at Mehrgarh started between 5200 and 4900 BCE and lasted for a period of between two and five centuries. ... the chronology of the Neolithic period at Mehrgarh remains a topic of considerable debate. J.-F. Jarrige, the director of the fieldwork at the site, proposed that the earliest Neolithic occupation period, Period I, commenced around 8000 BCE" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Mehrgarh", "url": "https://en.wikipedia.org/wiki/Mehrgarh" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,14 @@
+{
+  "year": -3000,
+  "label": "Stonehenge Begins",
+  "tier": "minor",
+  "desc": "Work begins in Wiltshire, England, with a circular ditch and bank about 3000 BC. The great sarsen stones went up around 2500 BC, and most of them probably came from West Woods, about 25 km to the north. The last pits around the stones were dug between 1800 and 1500 BC.",
+  "sources": [
+    { "title": "English Heritage: History of Stonehenge", "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/", "gives": [-3000], "read": "page", "says": "the earliest known major event was the construction of a circular ditch with an inner and outer bank, built about 3000 BC. ... In about 2500 BC the stones were set up in the centre of the monument. ... radiocarbon dated by antlers within them to between 1800 and 1500 BC." },
+    { "title": "Science Advances: Origins of the sarsen megaliths at Stonehenge (2020)", "url": "https://doi.org/10.1126/sciadv.abc0133", "read": "abstract", "says": "we identify West Woods, Wiltshire, 25 km north of Stonehenge, as the most probable source area for the majority of sarsens at the monument" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Stonehenge", "url": "https://en.wikipedia.org/wiki/Stonehenge" }
+  ],
+  "checked": "2026-12-23"
+}

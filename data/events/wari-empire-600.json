@@ -1,0 +1,31 @@
+{
+  "year": 600,
+  "label": "Wari Empire",
+  "tier": "minor",
+  "desc": "A state based in the Ayacucho basin of Peru flourishes from about 600 AD and spreads across a wide area of the Andean highlands and coast. Its control wanes around the end of the first millennium.",
+  "sources": [
+    {
+      "title": "American Journal of Physical Anthropology: Genetic continuity after the collapse of the Wari empire: Mitochondrial DNA profiles from Wari and post‐Wari populations in the ancient Andes (2009)",
+      "url": "https://doi.org/10.1002/ajpa.21037",
+      "gives": [
+        600,
+        1000
+      ],
+      "read": "abstract",
+      "says": "The Wari empire flourished in the central, highland Peruvian Andes from AD 600-1000, and although the events that led to its demise are unknown, archaeological evidence indicates that Wari control waned at the end of the first millennium."
+    },
+    {
+      "title": "PLOS ONE: Ancient DNA Analysis Suggests Negligible Impact of the Wari Empire Expansion in Peru’s Central Coast during the Middle Horizon (2016)",
+      "url": "https://doi.org/10.1371/journal.pone.0155508",
+      "says": "expanding from its political and urban center (i.e. Wari capital city) located in Ayacucho, Central highland Peru. The empire eventually covered a vast area of the Peruvian territory",
+      "read": "full"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Wari Empire",
+      "url": "https://en.wikipedia.org/wiki/Wari_Empire"
+    }
+  ],
+  "checked": "2026-12-23"
+}

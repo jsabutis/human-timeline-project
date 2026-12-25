@@ -1,0 +1,10 @@
+{
+  "year": -508,
+  "label": "Democracy in Athens",
+  "tier": "minor",
+  "desc": "Around 508 BC Cleisthenes brings in reforms in Athens that give power to the demos, the people's assembly, which met on the Pnyx hill. He is regarded as the founder of Athenian democracy.",
+  "sources": [
+    { "title": "Livius: Cleisthenes", "url": "https://www.livius.org/articles/person/cleisthenes/", "gives": [-508, -507], "read": "page", "says": "founder of the Athenian democracy. ... who secured his election for the archonship in 508/507. ... Cleisthenes introduced reforms, which gave power to the demos, the people's assembly, which met on the Pnyx hill." }
+  ],
+  "checked": "2026-12-23"
+}

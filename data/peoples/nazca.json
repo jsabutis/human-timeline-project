@@ -1,0 +1,18 @@
+{
+  "name": "Nazca",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "A culture of the dry south coast of Peru, famous for the vast figures scratched into the desert floor. Its people may have begun the puquios, underground channels that still bring water to these valleys.",
+  "sources": [
+    { "title": "Scientific Reports: Ice-core evidence of earliest extensive copper metallurgy in the Andes 2700 years ago (2017)", "url": "https://doi.org/10.1038/srep41855", "gives": [-100, 650], "read": "full", "says": "the Nazca culture centred in southern coastal Peru emerged (~100 BC–650 AD)" },
+    { "title": "Cell: A Paleogenomic Reconstruction of the Deep Population History of the Andes (2020)", "url": "https://doi.org/10.1016/j.cell.2020.04.015", "gives": [-100, 750], "read": "full", "says": "spanning the demise of the Nasca culture (∼2,050–1,200 BP)" },
+    { "title": "UNESCO World Heritage List: Lines and Geoglyphs of Nasca and Palpa", "url": "https://whc.unesco.org/en/list/700", "read": "page", "says": "These lines, which were scratched on the surface of the ground between 500 B.C. and A.D. 500, are among archaeology's greatest enigmas" },
+    { "title": "Latin American Antiquity: The Puquios of Nasca (1995)", "url": "https://doi.org/10.2307/971674", "read": "abstract", "says": "At present 36 puquios function in these three valleys ... We suggest that the initial construction and use of the puquios may have occurred as early as Nasca 5 times, and probably not later than Late Nasca (Early Intermediate Period 6-7) times." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Nazca culture", "url": "https://en.wikipedia.org/wiki/Nazca_culture" }
+  ],
+  "phases": [
+    { "from": -100, "to": 750, "shape": [[-76.4, -13.2], [-75.2, -13.5], [-74, -15], [-73.7, -16], [-74.6, -16.2], [-76, -14.6]] }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Sámi",
+  "group": "central-europe",
+  "certainty": "approximate",
+  "desc": "Indigenous people of Sápmi, across northern Norway, Sweden, Finland and northwestern Russia. They hunted and herded reindeer, and many retreated north as settlers arrived.",
+  "estimate": true,
+  "sources": [
+    { "title": "PLOS ONE: Buried in water, burdened by nature: Resilience carried the Iron Age people through Fimbulvinter (2020)", "url": "https://doi.org/10.1371/journal.pone.0231787", "read": "full", "says": "nearly a hundred Iron Age (ca. AD 300–800) individuals were buried in water in Levänluhta ... people with mainly Sámi-related genetic heritage (Levänluhta)" },
+    { "title": "BMC Genomics: Bioarchaeological analysis illustrates the life of a 16th-century Sámi individual from Kitka, Kuusamo, northern Finland (2026)", "url": "https://doi.org/10.1186/s12864-026-12962-x", "read": "full", "says": "the Sámi, the indigenous people of northern Fennoscandia, to agriculture brought by Finnish settlers. ... The core Sámi region, Sápmi, covers the northernmost parts of modern Norway, Sweden, Finland and northwestern Russia." },
+    { "title": "Nature Communications: Ancient Fennoscandian genomes reveal origin and spread of Siberian ancestry in Europe (2018)", "url": "https://doi.org/10.1038/s41467-018-07483-5", "read": "full", "says": "There are also documents of intermarriage, although many of the indigenous people retreated to the north" },
+    { "title": "Scientific Reports: Investigating the domestication and early management of reindeer (Rangifer tarandus) in the Sámi archaeological context from teeth geometric morphometrics (2023)", "url": "https://doi.org/10.1038/s41598-023-33422-6", "read": "full", "says": "For centuries, reindeer herding has been an integral part of the subsistence, lifeways, economy and cosmology of the Sámi of northern Fennoscandia." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Sámi people", "url": "https://en.wikipedia.org/wiki/S%C3%A1mi_people" }
+  ],
+  "phases": [
+    { "from": 1, "to": 1699, "shape": [[12, 64], [13.6, 67], [18.6, 70], [25.6, 71.2], [31.6, 70.2], [41, 67.2], [39, 66], [32, 65], [28, 63.4], [20, 63.8], [14, 62.4]] },
+    { "from": 1700, "to": 2026, "shape": [[12, 64], [13.6, 67], [18.6, 70], [25.6, 71.2], [31.6, 70.2], [38, 68], [34, 67.2], [28, 67.4], [22, 67], [17, 64.6], [13.4, 62.2]] }
+  ]
+}

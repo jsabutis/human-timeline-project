@@ -1,0 +1,14 @@
+{
+  "year": -814,
+  "label": "Carthage Founded",
+  "tier": "minor",
+  "desc": "Settlers from the Phoenician city of Tyre found Carthage, near modern Tunis, in 814 or 813 BC by one ancient account. Legend names a princess, Elissa, as their leader. Radiocarbon dates now put the oldest finds in the last quarter of the 9th century BC. It grew into a great trading empire until Rome destroyed it in 146 BC.",
+  "sources": [
+    { "title": "Livius: Punic Carthage", "url": "https://www.livius.org/articles/place/carthage/", "gives": [-814], "read": "page", "says": "Carthage was founded as a Phoenician colony near modern Tunis. ... According to the Greek historian Timaeus of Tauromenion, Carthage was founded in 814 or 813 ... the oldest finds in Carthage can now be dated to the last quarter of the ninth century. ... The first settlers were people from Tyre in Phoenicia. According to legend (text), their leader was a princess named Elissa" },
+    { "title": "UNESCO World Heritage List: Archaeological Site of Carthage", "url": "https://whc.unesco.org/en/list/37", "gives": [-900, -800], "read": "page", "says": "Carthage was founded in the 9th century B.C. on the Gulf of Tunis. From the 6th century onwards, it developed into a great trading empire ... Rome, which finally destroyed its rival in 146 B.C." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Carthage", "url": "https://en.wikipedia.org/wiki/Carthage" }
+  ],
+  "checked": "2026-12-23"
+}

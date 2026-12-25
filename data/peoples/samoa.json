@@ -1,0 +1,16 @@
+{
+  "name": "Samoans",
+  "group": "southeast-asia",
+  "certainty": "approximate",
+  "desc": "People of the islands often called the birthplace of Polynesian chiefdoms. Great stone walls went up on ʻUpolu between about 900 and 600 years ago, as the population grew and ranks took shape.",
+  "sources": [
+    { "title": "Proceedings of the National Academy of Sciences: Evolutionary history of modern Samoans (2020)", "url": "https://doi.org/10.1073/pnas.1913157117", "gives": [-880, 2026], "read": "full", "says": "Archaeological studies estimate the initial settlement of Samoa at 2,750 to 2,880 y ago ... to analyze 1,197 Samoan high-coverage whole genomes." },
+    { "title": "PLOS ONE: Collective action problems led to the cultural transformation of Sāmoa 800 years ago (2024)", "url": "https://doi.org/10.1371/journal.pone.0304850", "read": "full", "says": "the often-labelled 'birthplace' of the Polynesian chiefdoms. ... the construction of large rock walls, some several hundred meters long, began approximately 900-600 years ago, shortly after rapid population rise in Sāmoa." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Samoans", "url": "https://en.wikipedia.org/wiki/Samoans" }
+  ],
+  "phases": [
+    { "from": -800, "to": 2026, "sea": true, "shape": [[-173.4, -13], [-171.4, -13.2], [-168.8, -13.9], [-169, -14.8], [-171.4, -14.6], [-173.4, -14]] }
+  ]
+}

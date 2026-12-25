@@ -1,0 +1,20 @@
+{
+  "name": "Indian indenture",
+  "kind": "people",
+  "certainty": "good",
+  "desc": "After slavery was abolished, Britain shipped about two million Indian workers to plantations and building works across the empire. They signed contracts of labor, some after being misled, and many stayed on where they were sent.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Aapravasi Ghat", "url": "https://whc.unesco.org/en/list/1227", "gives": [1834, 1920], "read": "page", "says": "Between 1834 and 1920, almost half a million indentured labourers arrived from India at Aapravasi Ghat to work in the sugar plantations of Mauritius" },
+    { "title": "Striking Women: Indentured labour from South Asia", "url": "https://www.striking-women.org/module/map-major-south-asian-migration-flows/indentured-labour-south-asia-1834-1917", "read": "page", "says": "From 1834 to the end of the WWI, Britain had transported about 2 million Indian indentured workers to 19 colonies ... once there were tricked or persuaded to sign the contract ... At the end of the contract, while some workers chose to return, others decided to stay where they were" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Indian indenture system", "url": "https://en.wikipedia.org/wiki/Indian_indenture_system" }
+  ],
+  "until": 1920,
+  "lines": [
+    [[88.3, 21.8, 1834], [82, 8, 1834], [70, -8, 1834], [57.5, -20.2, 1834]],
+    [[57.5, -20.2, 1838], [40, -33, 1838], [17, -36, 1838], [-10, -18, 1838], [-35, 0, 1838], [-57.5, 6.5, 1838], [-61.5, 10.6, 1845]],
+    [[57.5, -20.2, 1845], [45, -28, 1855], [31.2, -29.9, 1860]],
+    [[88.3, 21.8, 1865], [95, 5, 1870], [106, -9, 1874], [128, -11, 1876], [150, -13, 1878], [177.5, -17.8, 1879]]
+  ]
+}

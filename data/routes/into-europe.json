@@ -1,0 +1,18 @@
+{
+  "name": "Into Europe",
+  "kind": "people",
+  "certainty": "approximate",
+  "desc": "Modern humans entered Europe while Neanderthals still lived there. Bones and tools in a Bulgarian cave show them in the Balkans before 45,000 years ago.",
+  "sources": [
+    { "title": "Nature: Origins of modern human ancestry (2021)", "url": "https://doi.org/10.1038/s41586-021-03244-5", "gives": [-58000, -38000], "read": "full", "says": "The most recent phase comprises the worldwide expansion of modern humans between 40 and 60 thousand years ago (ka) and their last known contacts with archaic groups such as Neanderthals and Denisovans." },
+    { "title": "Nature: Initial Upper Palaeolithic Homo sapiens from Bacho Kiro Cave, Bulgaria (2020)", "url": "https://doi.org/10.1038/s41586-020-2259-z", "read": "full", "says": "link the expansion of Initial Upper Palaeolithic technologies with the spread of H. sapiens into the mid-latitudes of Eurasia before 45 thousand years ago" },
+    { "title": "Nature: Earliest modern human genomes constrain timing of Neanderthal admixture (2024)", "url": "https://doi.org/10.1038/s41586-024-08420-x", "read": "full", "says": "Modern humans arrived in Europe more than 45,000 years ago, overlapping at least 5,000 years with Neanderthals" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Early human migrations", "url": "https://en.wikipedia.org/wiki/Early_human_migrations" }
+  ],
+  "lines": [
+    [[35.5, 32, -50000], [36.5, 37, -48500], [29, 40.8, -46500], [25.4, 42.9, -45000], [20, 45.5, -44000], [14, 48.3, -43000], [4, 47, -42000], [-2, 43.3, -41000]],
+    [[25.4, 42.9, -45000], [33, 48, -43500], [39, 51.4, -42000]]
+  ]
+}

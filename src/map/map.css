@@ -1,0 +1,292 @@
+@import '../shared/base.css';
+
+html, body.page-map { height: 100%; overflow: hidden; overscroll-behavior: none; }
+.page-map {
+  --safe-t: env(safe-area-inset-top, 0px);
+  --safe-b: env(safe-area-inset-bottom, 0px);
+}
+.page-map .site-head { padding-top: calc(10px + var(--safe-t)); }
+
+[hidden] { display: none !important; }
+
+.map { position: fixed; inset: 0; outline: none; }
+.map:focus-visible { outline: 2px solid var(--accent); outline-offset: -6px; }
+#world { display: block; width: 100%; height: 100%; cursor: grab; user-select: none; touch-action: none; }
+#world.over { cursor: pointer; }
+#world.dragging { cursor: grabbing; }
+
+/* ── Year dial and what is under the pointer ────────────────────────────── */
+.dial {
+  position: fixed; left: var(--m); bottom: calc(124px + var(--safe-b));
+  pointer-events: none;
+}
+.dial .btn { pointer-events: auto; margin-top: 12px; }
+.dial-year {
+  font: 500 min(5.2vw, 10vh, 72px) / 0.9 var(--mono);
+  letter-spacing: -0.055em; text-indent: -0.04em;
+  white-space: nowrap; font-variant-numeric: tabular-nums;
+}
+.dial-caption {
+  width: max-content; max-width: 380px; margin-top: 12px; padding: 8px 12px 9px;
+  background: var(--ground); border-left: 2px solid var(--accent);
+}
+.dial-name { font: 600 18px/1.25 var(--sans); letter-spacing: -0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dial-note { font: 400 13px/1.45 var(--mono); }
+.dial-note span { display: block; }
+
+/* Zoom sits at the top right, under the tabs. The menus stack above the Go button. */
+.zoom { position: fixed; right: var(--m); top: calc(76px + var(--safe-t)); display: flex; flex-direction: column; gap: 6px; width: 44px; }
+.zoom .btn, .view .btn { width: 44px; height: 44px; padding: 0; }
+/* The name of an icon, beside it. Its open menu carries the same name, for a tap. */
+.tool { position: relative; }
+.tool::after {
+  content: attr(data-tip); position: absolute; right: calc(100% + 6px); top: 50%; translate: 0 -50%; pointer-events: none; visibility: hidden;
+  background: var(--ink); color: var(--ground); padding: 8px 10px; font: 500 13px/1 var(--mono); white-space: nowrap;
+}
+.tool:has(> :focus-visible)::after, .tool.is-said::after { visibility: visible; }
+@media (hover: hover) { .tool:hover::after { visibility: visible; } }
+.tools:has([aria-expanded='true']) .tool::after { visibility: hidden; }
+.menu-name { padding: 12px 14px 10px; font: 600 15px/1.2 var(--sans); }
+.zoom .btn-zoom { font-size: 20px; }
+.view { position: fixed; right: var(--m); bottom: calc(124px + var(--safe-b)); z-index: 11; }
+.tools { position: relative; display: flex; flex-direction: column; gap: 6px; width: 44px; }
+.view .btn[aria-expanded='true'] { color: var(--ground); background: var(--ink); }
+.menu {
+  position: absolute; bottom: 0; right: calc(100% + 6px); z-index: 1; width: 264px;
+  max-height: 60dvh; overflow: auto; background: var(--ground); border: 1px solid var(--ink);
+}
+.menu > * + * { border-top: 1px solid var(--line); }
+.menu-check, .menu-item {
+  display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 6px 14px;
+  font: 500 13px/1.3 var(--mono); text-align: left; cursor: pointer;
+}
+.menu-item span { margin-left: auto; font-weight: 400; color: var(--muted); }
+.menu-check:hover, .menu-item:hover { background: var(--ink); color: var(--ground); }
+.menu-item:hover span { color: var(--ground); }
+.menu-check input { width: 18px; height: 18px; flex: none; accent-color: var(--ink); }
+.menu-check:has(input:disabled) { color: var(--muted); cursor: default; }
+.menu-check:has(input:disabled):hover { background: var(--ground); }
+.menu :focus-visible { outline-offset: -3px; }
+
+/* ── Time ───────────────────────────────────────────────────────────────── */
+.time {
+  position: fixed; left: var(--m); right: var(--m); bottom: calc(38px + var(--safe-b));
+  display: flex; gap: 14px; align-items: flex-start;
+}
+#btn-play { width: 76px; flex: none; }
+.track { position: relative; flex: 1 1 auto; min-width: 0; height: 66px; }
+.year { height: 100%; cursor: ew-resize; touch-action: none; }
+/* The moments: dots on the line. The layer lets the year control through between them. */
+.moments { position: absolute; inset: 0; pointer-events: none; }
+.moment { position: absolute; width: 24px; height: 24px; translate: -50% -50%; pointer-events: auto; touch-action: none; }
+.moment::before {
+  content: ''; position: absolute; left: calc(50% - 5px); top: calc(50% - 5px); width: 10px; height: 10px; border-radius: 50%;
+  background: var(--ink); box-shadow: 0 0 0 2px var(--ground); transition: scale 0.35s var(--ease-out);
+}
+.moment.is-up::after { content: ''; position: absolute; left: calc(50% - 0.5px); top: calc(50% + 5px); width: 1px; height: 19px; background: var(--ink); }
+.moment.is-now::before, .moment[aria-expanded='true']::before { background: var(--accent); }
+.moment:focus-visible { outline-offset: -1px; }
+.moment:focus-visible::before { scale: 1.3; }
+@media (hover: hover) { .moment:hover::before { scale: 1.5; } }
+.moment-tip {
+  position: absolute; bottom: calc(100% + 4px); translate: -50% 0; z-index: 12; pointer-events: none;
+  background: var(--ink); color: var(--ground); padding: 8px 10px; font: 600 14px/1.3 var(--sans); white-space: nowrap;
+}
+.moment-tip span { display: block; font: 400 12px/1.4 var(--mono); }
+#scrub { display: block; width: 100%; height: 100%; }
+.jump { position: relative; display: flex; flex: none; }
+.jump input {
+  width: 104px; height: 44px; padding: 0 10px; border: 1px solid var(--ink); border-right: 0; border-radius: 0;
+  background: var(--ground); color: var(--ink); font: 500 16px/1 var(--mono);
+}
+.jump input::placeholder { color: var(--muted); opacity: 1; }
+.jump input[aria-invalid='true'] { box-shadow: inset 0 -3px 0 var(--accent); }
+.jump-error {
+  position: absolute; right: 0; bottom: 52px; white-space: nowrap;
+  background: var(--ground); color: var(--accent); font: 500 13px/1.3 var(--mono); padding: 8px 10px;
+  border: 1px solid var(--accent);
+}
+.jump-error:empty { display: none; }
+
+.credit {
+  position: fixed; left: var(--m); right: var(--m); bottom: calc(10px + var(--safe-b));
+  display: flex; justify-content: space-between; gap: 6px 24px;
+  font: 400 12px/1.4 var(--sans); color: var(--muted); white-space: nowrap;
+}
+.credit a { color: var(--ink); text-underline-offset: 2px; }
+
+/* ── Narrow windows ─────────────────────────────────────────────────────── */
+@media (max-width: 899px) and (min-height: 521px), (max-width: 559px) {
+  .time { flex-wrap: wrap; gap: 8px; bottom: calc(70px + var(--safe-b)); }
+  .track { order: -1; flex: 0 0 100%; }
+  .jump { flex: 1 1 0; min-width: 0; }
+  .jump input { width: 100%; min-width: 0; }
+  .dial, .view { bottom: calc(198px + var(--safe-b)); }
+  .credit { flex-direction: column; gap: 0; }
+}
+/* Phone, upright: the buttons take one row under the menu, so nothing lies on the map but the year. */
+@media (max-width: 699px) and (min-height: 521px), (max-width: 559px) {
+  /* The year rests above the stack of menus. */
+  .zoom { top: calc(56px + var(--safe-t)); }
+  .dial { bottom: calc(300px + var(--safe-b)); }
+  /* The sheet takes this room. */
+  .has-panel .view { visibility: hidden; }
+  .has-panel .dial { bottom: auto; }
+  .dial-year { font-size: min(14vw, 64px); }
+  .dial-caption { max-width: calc(100vw - 2 * var(--m)); }
+}
+@media (max-width: 359px) {
+  .menu { width: calc(100vw - 2 * var(--m) - 50px); }
+  .menu-check, .menu-item { padding: 6px 10px; }
+  .menu-name { padding: 12px 10px 10px; }
+  .dial-note { font-size: 12px; }
+}
+@media (max-width: 699px) and (max-height: 640px) {
+  .dial-year { font-size: 32px; }
+  .dial-caption { margin-top: 6px; padding: 5px 10px 6px; }
+}
+/* Short upright phones: the zoom reaches down to the year, so the note gives way. */
+@media (max-width: 699px) and (min-height: 521px) and (max-height: 640px) {
+  .dial-caption { display: none; }
+}
+/* Phone, on its side: the time control is one row, and the map gets the height. */
+@media (max-height: 520px) and (min-width: 560px) {
+  .page-map .site-head { padding-top: calc(2px + var(--safe-t)); }
+  .page-map .brand { padding: 3px 0; }
+  .time { gap: 10px; bottom: calc(44px + var(--safe-b)); }
+  #btn-play { width: 64px; padding: 0 8px; }
+  .jump input { width: 92px; }
+  .credit { bottom: calc(6px + var(--safe-b)); flex-wrap: wrap; justify-content: flex-start; gap: 0 16px; }
+  .dial, .view { bottom: calc(116px + var(--safe-b)); }
+  /* Too short for one column, so the zoom stands beside the menus. */
+  .zoom { top: calc(58px + var(--safe-t)); right: calc(var(--m) + 50px); }
+  .menu { max-height: 52dvh; }
+  .dial-year { font-size: 40px; }
+  .dial-caption { margin-top: 6px; padding: 4px 10px; }
+}
+@media (max-height: 520px) and (min-width: 820px) {
+  .time { bottom: calc(28px + var(--safe-b)); }
+  .dial, .view { bottom: calc(100px + var(--safe-b)); }
+}
+
+/* ── Side panel: a bottom sheet on phones ───────────────────────────────── */
+.page-map { --pw: 360px; }
+.panel {
+  position: fixed; right: var(--m); bottom: calc(180px + var(--safe-b)); z-index: 10;
+  width: var(--pw); max-height: calc(100dvh - 312px - var(--safe-t) - var(--safe-b));
+  overflow: auto; overscroll-behavior: contain;
+  background: var(--ground); border-top: 2px solid var(--accent);
+  box-shadow: 0 0 0 1px var(--line);
+  padding: 0 18px 8px;
+}
+@media (min-width: 700px) and (min-height: 521px) { .panel { right: calc(var(--m) + 58px); } }
+.panel:focus-visible { outline-offset: -3px; }
+.panel :focus-visible { outline-offset: -2px; }
+.panel-bar {
+  position: sticky; top: 0; z-index: 1; background: var(--ground);
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+}
+.panel-kicker { font: 400 12px/1.3 var(--mono); color: var(--muted); }
+.panel-close {
+  min-height: 44px; min-width: 44px; padding: 0 0 0 14px; text-align: right;
+  font: 500 13px/1 var(--mono); text-decoration: underline; text-underline-offset: 3px;
+}
+.panel-close:hover { color: var(--accent); }
+.fit { display: block; white-space: nowrap; }
+.panel-title { font: 600 24px/1.15 var(--sans); letter-spacing: -0.02em; margin: 2px 0 8px; }
+.panel-title:focus:not(:focus-visible) { outline: none; }
+.panel-facts { font: 500 13px/1.6 var(--mono); }
+.panel-desc { font-size: 16px; line-height: 1.5; margin-top: 10px; }
+.panel-sure { font-size: 14px; line-height: 1.45; margin-top: 10px; color: var(--muted); }
+.panel-part { display: block; margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line); }
+.panel h3 { font: 600 15px/1.3 var(--sans); }
+.panel h4 { font: 500 12px/1.3 var(--mono); color: var(--muted); margin-top: 10px; }
+.panel-asof { font: 400 12px/1.5 var(--mono); color: var(--muted); }
+.panel-note { font-size: 14px; line-height: 1.45; color: var(--muted); margin-top: 8px; }
+.panel-list { list-style: none; }
+.panel-list li + li { border-top: 1px solid var(--line); }
+.panel-row {
+  position: relative; display: flex; flex-direction: column; justify-content: center; align-items: stretch;
+  width: 100%; min-height: 48px; padding: 6px 0 6px 10px; text-align: left; text-decoration: none;
+}
+/* The index needle marks the row under the pointer, and the chosen moment. */
+.panel-row::before {
+  content: ''; position: absolute; left: 0; top: 8px; bottom: 8px; width: 2px;
+  background: var(--accent); scale: 1 0; transition: scale 0.4s var(--ease-out);
+}
+.panel-row > span { transition: translate 0.35s var(--ease-out); }
+.panel-row:hover::before, .panel-row:focus-visible::before, .panel-row[aria-current]::before { scale: 1 1; }
+@media (hover: hover) { .panel-row:hover > span { translate: 4px 0; } }
+.row-name { font: 600 15px/1.3 var(--sans); padding-right: 4px; }
+.row-meta { font: 400 12px/1.5 var(--mono); color: var(--muted); }
+.row-note { display: block; font: 400 14px/1.45 var(--sans); margin-top: 2px; }
+.panel-record { display: flex; align-items: center; width: max-content; min-height: 44px; margin-top: 6px; font: 500 13px/1.3 var(--mono); text-underline-offset: 3px; }
+.panel-record:hover { color: var(--accent); }
+.panel-source { font-size: 14px; line-height: 1.4; }
+.source-title { display: block; text-decoration: underline; text-underline-offset: 2px; }
+.panel-title.is-long { font-size: 18px; line-height: 1.3; letter-spacing: -0.01em; }
+
+/* ── Layers: switches with the mark each one draws ──────────────────────── */
+.layers { margin-top: 4px; }
+.layer { padding: 4px 0 12px; }
+.layer-name { display: flex; align-items: center; gap: 10px; min-height: 44px; font: 600 15px/1.3 var(--sans); cursor: pointer; }
+.layer-name input { width: 20px; height: 20px; flex: none; accent-color: var(--ink); cursor: pointer; }
+.layer-name .key { margin-left: auto; }
+.key { width: 34px; height: 16px; flex: none; position: relative; }
+.key-heritage::before { content: ''; position: absolute; left: 2px; top: 3px; width: 9px; height: 9px; background: var(--ink); rotate: 45deg; }
+.key-heritage::after { content: ''; position: absolute; right: 3px; top: 3px; width: 10px; height: 10px; border: 1.5px solid var(--ink); border-radius: 50%; }
+.key-routes::before { content: ''; position: absolute; left: 0; right: 6px; top: 7px; height: 2px; background: var(--ink); }
+.key-routes::after { content: ''; position: absolute; right: 0; top: 3px; border: 5px solid transparent; border-left: 8px solid var(--ink); border-right: 0; }
+.key-finds { background: radial-gradient(circle, #767c7e 1.3px, transparent 1.6px) 0 0 / 8px 8px; }
+.key-finds::after { content: ''; position: absolute; right: 3px; top: 3px; width: 10px; height: 10px; background: var(--ink); outline: 2px solid var(--ground); }
+.key-coast { background: linear-gradient(90deg, #e6dcc0 50%, #fff 50%); border: 1px solid #6f8791; }
+.key-modern::before { content: ''; position: absolute; left: 0; right: 0; top: 7px; border-top: 1.5px dashed var(--muted); }
+.layer-note { font-size: 14px; line-height: 1.45; }
+.layer-credit { display: inline-flex; align-items: center; min-height: 44px; margin-right: 14px; font: 400 12px/1.4 var(--mono); color: var(--muted); text-underline-offset: 2px; }
+.find-label { display: block; font: 400 13px/1.45 var(--sans); color: var(--muted); margin: 6px 0; }
+.find {
+  width: 100%; height: 44px; padding: 0 10px; border: 1px solid var(--ink); border-radius: 0; appearance: none;
+  background: var(--ground); color: var(--ink); font: 500 16px/1 var(--sans);
+}
+.panel-note:empty { display: none; }
+summary.panel-row { display: list-item; min-height: 44px; padding: 12px 0; font: 600 15px/1.3 var(--sans); cursor: pointer; }
+summary.panel-row::before { content: none; }
+
+@media (min-width: 700px) and (max-width: 899px) {
+  .panel { bottom: calc(254px + var(--safe-b)); max-height: calc(100dvh - 386px - var(--safe-t) - var(--safe-b)); }
+}
+/* Phone: the sheet rests on the time control, under the year and part of the map. */
+@media (max-width: 699px) and (min-height: 521px), (max-width: 559px) {
+  .panel {
+    left: 0; right: 0; width: auto; max-height: none;
+    top: calc(max(236px, 40dvh) + var(--safe-t)); bottom: calc(196px + var(--safe-b));
+    padding: 0 var(--m) 8px; border-bottom: 1px solid var(--line);
+  }
+  /* The year rests on the sheet. */
+  .has-panel .dial { top: calc(max(236px, 40dvh) - 62px + var(--safe-t)); bottom: auto; }
+  .has-panel .dial-year { background: var(--ground); padding: 4px 8px; margin-left: -8px; }
+  .has-panel .dial-caption { display: none; }
+}
+/* Short phones: the sheet needs the height. */
+@media (max-width: 699px) and (min-height: 521px) and (max-height: 640px) {
+  .panel { top: calc(208px + var(--safe-t)); }
+  .has-panel .dial { top: calc(168px + var(--safe-t)); }
+  .has-panel .dial-year { font-size: 28px; line-height: 1.2; }
+}
+/* On its side the panel takes the right, and the controls move over. */
+@media (max-height: 520px) and (min-width: 560px) {
+  .page-map { --pw: min(320px, 44vw); }
+  .panel {
+    max-height: none; top: calc(54px + var(--safe-t)); bottom: calc(8px + var(--safe-b));
+    padding: 0 14px 8px;
+  }
+  .has-panel .time, .has-panel .view, .has-panel .credit { right: calc(var(--m) + var(--pw) + 12px); }
+  /* The line is too short here to press eight dots apart. The panel lists the moments either side. */
+  .has-panel .moment { visibility: hidden; }
+  .has-panel .zoom { right: calc(var(--m) + var(--pw) + 62px); }
+  .has-panel .time { bottom: calc(60px + var(--safe-b)); }
+  .has-panel .view { bottom: calc(116px + var(--safe-b)); visibility: visible; }
+  .has-panel .credit { flex-direction: column; }
+  .has-panel .dial { top: calc(56px + var(--safe-t)); bottom: auto; }
+  .has-panel .dial-caption { display: none; }
+}

@@ -1,0 +1,17 @@
+{
+  "year": -300,
+  "when": { "kind": "about", "method": "radiocarbon", "certainty": "disputed" },
+  "label": "Serpent Mound",
+  "tier": "minor",
+  "desc": "The world's largest surviving effigy mound, a serpent 411 metres long in Adams County, Ohio. Its age is disputed: some archaeologists hold that the Adena culture built it around 300 BC and that it was later repaired, while others argue that the Fort Ancient culture built it around 1100 AD.",
+  "choice": "We follow the 2019 study by Monaghan and Herrmann, which reports radiocarbon dates taken from the base of the mound.",
+  "sources": [
+    { "title": "Midcontinental Journal of Archaeology: Serpent Mound (2019)", "url": "https://doi.org/10.2307/26599989", "gives": [-300, -100], "read": "abstract", "says": "Radiocarbon dates from the base of Serpent Mound in Ohio demonstrate that it was built 2,100–2,300 years ago during the Adena period but was subsequently rebuilt or repaired about 900 years ago" },
+    { "title": "Cambridge Archaeological Journal: Arguments for the Age of Serpent Mound (2018)", "url": "https://doi.org/10.1017/s095977431800001x", "gives": [1100], "read": "abstract", "argued": true, "says": "Serpent Mound, in northern Adams County, Ohio, USA, is one of the most iconic symbols of ancient America and yet there is no widely agreed upon date for the age of its original construction. Some archaeologists consider it to have been built by the Adena culture around 300 bc, while others contend it was built by the Fort Ancient culture around ad 1100." },
+    { "title": "HISTORY: Serpent Mound", "url": "https://www.history.com/articles/serpent-mound", "read": "page", "says": "Serpent Mound is the world’s largest surviving effigy mound ... the 411-meter-long (1348-feet-long) Native American structure" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Serpent Mound", "url": "https://en.wikipedia.org/wiki/Serpent_Mound" }
+  ],
+  "checked": "2026-12-23"
+}

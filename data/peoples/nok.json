@@ -1,0 +1,16 @@
+{
+  "name": "Nok",
+  "group": "west-africa",
+  "certainty": "approximate",
+  "desc": "A culture of central Nigeria, known for its terracotta sculptures. Its people appear to have been farmers who grew pearl millet and cowpea.",
+  "sources": [
+    { "title": "Vegetation History and Archaeobotany: A question of rite, pearl millet consumption at Nok culture sites, Nigeria (second/first millennium BC) (2022)", "url": "https://doi.org/10.1007/s00334-022-00902-0", "gives": [-1500, -1], "read": "abstract", "says": "The Nok culture in central Nigeria, dated 1500–1 cal" },
+    { "title": "Nature Communications: Honey-collecting in prehistoric West Africa from 3500 years ago (2021)", "url": "https://doi.org/10.1038/s41467-021-22425-4", "read": "full", "says": "Inhabitants of Nok settlements appear to be agriculturalists existing on a diet that included millet (Pennisetum glaucum) and cowpea" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Nok culture", "url": "https://en.wikipedia.org/wiki/Nok_culture" }
+  ],
+  "phases": [
+    { "from": -1500, "to": -1, "shape": [[6.4, 10.6], [8.4, 11], [9.6, 9.8], [9, 8.2], [7, 8], [6.2, 9.2]] }
+  ]
+}

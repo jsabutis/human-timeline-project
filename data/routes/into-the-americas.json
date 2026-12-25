@@ -1,0 +1,17 @@
+{
+  "name": "Into the Americas",
+  "kind": "people",
+  "certainty": "disputed",
+  "desc": "People from Siberia crossed the dry land of Beringia and moved south past the ice sheets, by the coast, an inland corridor or both. Genetic studies favor a start after 17,500 years ago, while footprints in New Mexico suggest people came thousands of years earlier.",
+  "sources": [
+    { "title": "Science: Late Pleistocene exploration and settlement of the Americas by modern humans (2019)", "url": "https://doi.org/10.1126/science.aat5447", "gives": [-15500, -11000], "read": "abstract", "says": "moved south of the continental ice sheets that covered Canada sometime between ~17.5 and ~14.6 thousand years (ka) ago. ... Regional archaeological complexes emerged by at least ~13 ka ago in North America" },
+    { "title": "Science: Evidence of humans in North America during the Last Glacial Maximum (2021)", "url": "https://doi.org/10.1126/science.abg7586", "gives": [-21000, -19000], "read": "abstract", "says": "calibrated radiocarbon ages between ~23 and 21 thousand years ago. These findings confirm the presence of humans in North America during the Last Glacial Maximum" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Peopling of the Americas", "url": "https://en.wikipedia.org/wiki/Peopling_of_the_Americas" }
+  ],
+  "lines": [
+    [[125, 62, -21000], [150, 64, -19750], [172, 65.5, -18500], [-165, 65, -16833], [-153, 58.5, -14750], [-138, 58, -14500], [-129, 51, -14250], [-124, 44, -14000], [-119, 34, -13667], [-104, 20, -13250], [-88, 14.5, -13000], [-79, 8, -12833], [-79, -4, -12583], [-75, -16, -12417], [-73, -33, -12250], [-73, -41.5, -12167]],
+    [[-165, 65, -16833], [-140, 64.5, -12000], [-122, 58, -11583], [-113, 50, -11250], [-104, 40, -11000]]
+  ]
+}

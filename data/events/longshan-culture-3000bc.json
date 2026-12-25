@@ -1,0 +1,17 @@
+{
+  "year": -3000,
+  "label": "Longshan Culture",
+  "tier": "minor",
+  "desc": "A late Neolithic culture of the Yellow River valley, from about 3000 to 1900 BC, with large, densely clustered villages and burnished black pottery. Many of its settlements were fortified with walls of rammed earth. It is seen as an important step from independent communities to dynastic states.",
+  "sources": [
+    { "title": "Data in Brief: Collagen stable isotope data from East and Northeast Asia, c. 7000 BC to 1000 AD (2021)", "url": "https://doi.org/10.1016/j.dib.2021.107214", "gives": [-3000, -1900], "read": "full", "says": "c. 3000-1900 BC/Longshan Culture" },
+    { "title": "PLOS ONE: From rammed earth to stone wall: Chronological insight into the settlement change of the Lower Xiajiadian culture (2022)", "url": "https://doi.org/10.1371/journal.pone.0273161", "gives": [-2600, -1900], "read": "full", "says": "More than 2,200 Longshan periods (2600–1900 BC) sites have been found in Shaanxi province" },
+    { "title": "iScience: Ancient genome analyses shed light on kinship organization and mating practice of Late Neolithic society in China (2021)", "url": "https://doi.org/10.1016/j.isci.2021.103352", "gives": [-2500, -1850], "read": "full", "says": "The Longshan culture (ca. 4,500–3,800 BP) is regarded as an important transitional stage in the development of Chinese civilization from independent communities to dynastic states" },
+    { "title": "PLOS ONE: Social Complexification and Pig (Sus scrofa) Husbandry in Ancient China: A Combined Geometric Morphometric and Isotopic Approach (2016)", "url": "https://doi.org/10.1371/journal.pone.0158523", "read": "full", "says": "During this period, villages reached up to 300 ha and were densely clustered. The Longshan period also provides us with the first evidence of large scale fortifications with rammed wall sites" },
+    { "title": "Heritage: Raw Material and Technological Analysis of Longshan Culture Pottery from the Hui River Basin, Yongcheng, Henan (2025)", "url": "https://doi.org/10.3390/heritage8090342", "read": "full", "says": "some examples of burnished black" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Longshan culture", "url": "https://en.wikipedia.org/wiki/Longshan_culture" }
+  ],
+  "checked": "2026-12-23"
+}

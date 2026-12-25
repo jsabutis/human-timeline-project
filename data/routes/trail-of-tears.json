@@ -1,0 +1,19 @@
+{
+  "name": "Trail of Tears",
+  "kind": "forced",
+  "certainty": "good",
+  "desc": "The United States forced the Cherokee, Choctaw, Creek, Chickasaw and Seminole nations to leave their southeastern homes for land west of the Mississippi. Many died of cold, hunger and disease on the way.",
+  "sources": [
+    { "title": "Encyclopedia of Oklahoma History and Culture: Trail of Tears (term)", "url": "https://www.okhistory.org/publications/enc/entry?entry=TR003", "gives": [1831, 1849], "read": "page", "says": "during the 1830s and 1840s. The Cherokee, Creek, Choctaw, Chickasaw, and Seminole were all marched out of their ancestral lands to Indian Territory ... Leaving in several groups in 1831, more than fourteen thousand Choctaws left Mississippi." },
+    { "title": "U.S. National Park Service: History and Culture, Trail of Tears National Historic Trail", "url": "https://www.nps.gov/trte/learn/historyculture/index.htm", "read": "page", "says": "In 1830, Congress passed the Indian Removal Act ... More than a thousand Cherokee – particularly the old, the young, and the infirm – died during their trip west" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Trail of Tears", "url": "https://en.wikipedia.org/wiki/Trail_of_Tears" }
+  ],
+  "until": 1849,
+  "lines": [
+    [[-84.8, 35.2, 1838], [-87, 36.2, 1838], [-89.5, 37.3, 1838], [-92.5, 37.3, 1839], [-95, 35.9, 1839]],
+    [[-89.5, 32.8, 1831], [-91.2, 34, 1831], [-95, 34.2, 1833]],
+    [[-85.5, 32.5, 1834], [-90, 34.8, 1836], [-95.5, 35.5, 1837]]
+  ]
+}

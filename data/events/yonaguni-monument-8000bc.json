@@ -1,0 +1,15 @@
+{
+  "year": -8000,
+  "when": { "kind": "unknown", "method": "unstated", "certainty": "approximate" },
+  "label": "Yonaguni Monument",
+  "tier": "minor",
+  "desc": "A stepped rock formation under water off Yonaguni Island, Japan. The marine geologist Masaaki Kimura believes it is a city that an earthquake sank about 2,000 years ago, a claim that has attracted controversy. The geologist Robert Schoch, who has dived there, judges it primarily natural. Its real age is unknown.",
+  "sources": [
+    { "title": "Robert M. Schoch: Yonaguni", "url": "https://www.robertschoch.com/yonaguni.html", "read": "page", "says": "I must conclude that, based on all of the evidence, it is primarily a natural structure." },
+    { "title": "National Geographic: Japan’s Ancient Underwater Pyramid Mystifies Scholars (2007)", "url": "https://www.nationalgeographic.com/news/2007/9/yonaguni-jima-japan-underwater-city/", "read": "page", "says": "ruins of a Japanese Atlantis—an ancient city sunk by an earthquake about 2,000 years ago. That's the belief of Masaaki Kimura, a marine geologist at the University of the Ryukyus ... Kimura's claims have attracted controversy. ... said Robert Schoch, a professor of science and mathematics at Boston University who has dived at the site." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Yonaguni Monument", "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument" }
+  ],
+  "checked": "2026-12-23"
+}

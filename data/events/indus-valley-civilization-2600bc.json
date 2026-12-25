@@ -1,0 +1,17 @@
+{
+  "year": -2600,
+  "label": "Indus Valley Civilization",
+  "tier": "major",
+  "desc": "Cities of the Indus Civilisation such as Mohenjo-daro and Harappa were planned, with fortification walls or raised platforms and with drains and wells of brick. Its people used seals and a standard system of weights. The civilisation was at its urban height from about 2600 to 1900 BC.",
+  "sources": [
+    { "title": "PLOS ONE: ‘Not all that burns is wood’. A social perspective on fuel exploitation and use during the Indus urban period (2600-1900 BC) (2018)", "url": "https://doi.org/10.1371/journal.pone.0192364", "gives": [-2600, -1900], "read": "full", "says": "At its urban apex, the populations of the Indus Civilisation (2600-1900 BC) ... The archaeological site of Harappa" },
+    { "title": "Journal of World Prehistory: ‘Multi-cropping’, Intercropping and Adaptation to Variable Environments in Indus South Asia (2017)", "url": "https://doi.org/10.1007/s10963-017-9101-z", "read": "full", "says": "major urban settlements or cities surrounded by substantial fortification walls and/or built on platforms; houses, drains and wells made of mud- and/or fired-brick" },
+    { "title": "UNESCO World Heritage List: Archaeological Ruins at Moenjodaro", "url": "https://whc.unesco.org/en/list/138", "read": "page", "says": "the lower town, which is laid out according to strict rules, provide evidence of an early system of town planning." },
+    { "title": "National Geographic: The lost city of Mohenjo Daro", "url": "https://www.nationalgeographic.com/history/article/mohenjo-daro", "read": "page", "says": "Seals and weights suggest a system of tightly controlled trade." },
+    { "title": "Scientific Reports: Animal movement on the hoof and on the cart and its implications for understanding exchange within the Indus Civilisation (2024)", "url": "https://doi.org/10.1038/s41598-023-50249-3", "read": "full", "says": "There is evidence for the use of a standardised weight system" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Indus Valley Civilisation", "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation" }
+  ],
+  "checked": "2026-12-23"
+}

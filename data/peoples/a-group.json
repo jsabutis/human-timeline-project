@@ -1,0 +1,17 @@
+{
+  "name": "Nubian A-Group",
+  "group": "north-africa",
+  "certainty": "approximate",
+  "desc": "People of the Nile south of Egypt who traded with early Egypt and gave their rulers rich graves at Qustul. They were at their height about 3100 BC, when Egypt became one kingdom.",
+  "sources": [
+    { "title": "Scientific Reports: 11,000 years of craniofacial and mandibular variation in Lower Nubia (2016)", "url": "https://doi.org/10.1038/srep31040", "gives": [-3300, -2800], "read": "full", "says": "A-group Nubians (3,300–2,800 BCE)" },
+    { "title": "Bulletin of the Society for Near Eastern Studies in Japan: The Nubian A-Group and Qustul Incense Burner (2000)", "url": "https://doi.org/10.5356/jorient.43.103", "read": "abstract", "says": "rich graves of the rulers in Qustul contained many luxury goods from Egypt." },
+    { "title": "The Oxford Handbook of Ancient Nubia: The A-Group and 4th Millennium BCE Nubia (2021)", "url": "https://doi.org/10.1093/oxfordhb/9780190496272.013.8", "read": "abstract", "says": "reached its climax about the time of the Egyptian unification, ca. 3100 bce." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: A-Group culture", "url": "https://en.wikipedia.org/wiki/A-Group_culture" }
+  ],
+  "phases": [
+    { "from": -3300, "to": -2900, "shape": [[32.4, 24.1], [33.4, 24], [33.2, 22.6], [31.6, 21.4], [30.8, 21.8], [31.6, 22.8]] }
+  ]
+}

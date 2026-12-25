@@ -1,0 +1,16 @@
+{
+  "name": "Silk Roads",
+  "kind": "trade",
+  "certainty": "good",
+  "desc": "Under the Han dynasty a way west from China took shape, linking it through Central Asia toward the Mediterranean. Trade, faiths, science and crafts passed along these routes.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Silk Roads, Chang’an-Tianshan Corridor", "url": "https://whc.unesco.org/en/list/1442", "gives": [-200, 1600], "read": "page", "says": "from Chang’an/Luoyang, the central capital of China in the Han and Tang dynasties ... It took shape between the 2nd century BC and 1st century AD and remained in use until the 16th century, linking multiple civilizations and facilitating far-reaching exchanges of activities in trade, religious beliefs, scientific knowledge" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Silk Road", "url": "https://en.wikipedia.org/wiki/Silk_Road" }
+  ],
+  "until": 1450,
+  "lines": [
+    [[108.9, 34.3, -138], [103.8, 36, -130], [94.7, 40.1, -120], [83, 41.7, -114], [76, 39.5, -110], [67, 39.65, -100], [61.8, 37.7, -80], [51.4, 35.6, -50], [44.4, 33.1, -20], [36.2, 36.2, 10]]
+  ]
+}

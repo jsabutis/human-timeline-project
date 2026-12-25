@@ -1,0 +1,14 @@
+{
+  "year": -753,
+  "label": "Rome Founded",
+  "tier": "major",
+  "desc": "Legend says that Romulus and Remus founded Rome in 753 BC. Walls found on the north slope of the Palatine Hill, most likely from the middle of the 8th century BC, are the strongest evidence for where and when the city began. Rome later became the centre of the Roman Republic and then of the Roman Empire.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Historic Centre of Rome", "url": "https://whc.unesco.org/en/list/91", "gives": [-753], "read": "page", "says": "Founded, according to legend, by Romulus and Remus in 753 BC, Rome was first the centre of the Roman Republic, then of the Roman Empire" },
+    { "title": "Lumen Learning, Western Civilization: The Founding of Rome", "url": "https://courses.lumenlearning.com/suny-hccc-worldhistory/chapter/the-founding-of-rome/", "read": "page", "says": "The discovery of a series of fortification walls on the north slope of Palatine Hill, most likely dating to the middle of the 8th century BCE, provide the strongest evidence of the original site and date of the founding of the city of Rome." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Founding of Rome", "url": "https://en.wikipedia.org/wiki/Founding_of_Rome" }
+  ],
+  "checked": "2026-12-23"
+}

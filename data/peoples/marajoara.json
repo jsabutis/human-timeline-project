@@ -1,0 +1,16 @@
+{
+  "name": "Marajoara",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "Builders of artificial earth mounds on Marajó, the great island at the mouth of the Amazon. Researchers think they were ranked chiefdoms that made intensive use of freshwater resources.",
+  "sources": [
+    { "title": "Scientific Reports: Stable isotope evidence for dietary diversification in the pre-Columbian Amazon (2020)", "url": "https://doi.org/10.1038/s41598-020-73540-z", "gives": [350, 1300], "read": "full", "says": "stratified chiefdom-level societies (Marajoara Phase) which supposedly intensified the exploitation of freshwater resources at ca. 1600–650 BP" },
+    { "title": "Animal Frontiers: Waterscapes domestication: an alternative approach for interactions among humans, animals, and aquatic environments in Amazonia across time (2021)", "url": "https://doi.org/10.1093/af/vfab019", "read": "full", "says": "the crater-type depressions next to the artificial mounds, such as at the Teso dos Bichos site, on Marajó Island, dated to roughly AD 500." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Marajoara culture", "url": "https://en.wikipedia.org/wiki/Marajoara_culture" }
+  ],
+  "phases": [
+    { "from": 500, "to": 1300, "shape": [[-51.2, -0.1], [-49.8, 0.2], [-48.3, -0.4], [-48.4, -1.7], [-50.6, -2], [-51.3, -1.1]] }
+  ]
+}

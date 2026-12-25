@@ -1,0 +1,15 @@
+{
+  "year": 1420,
+  "label": "Machu Picchu",
+  "tier": "minor",
+  "desc": "An Inca site high in the Andes of Peru, which first served as a palace on the estate of the emperor Pachacuti, from about 1420 to 1532. Its central buildings are made of stones cut to fit together without mortar, 2,430 metres above sea level.",
+  "sources": [
+    { "title": "Science Advances: Insights into the genetic histories and lifeways of Machu Picchu’s occupants, by Salazar and others (2023)", "url": "https://doi.org/10.1126/sciadv.adg3377", "gives": [1420, 1532], "read": "full", "says": "Machu Picchu originally functioned as a palace within the estate of the Inca emperor Pachacuti between ~1420 and 1532 CE." },
+    { "title": "UNESCO World Heritage List: Historic Sanctuary of Machu Picchu", "url": "https://whc.unesco.org/en/list/274", "read": "page", "says": "Machu Picchu stands 2,430 m above sea-level, in the middle of a tropical mountain forest" },
+    { "title": "HISTORY: Machu Picchu", "url": "https://www.history.com/articles/machu-picchu", "read": "page", "says": "Its central buildings are prime examples of a masonry technique mastered by the Incas in which stones were cut to fit together without mortar." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Machu Picchu", "url": "https://en.wikipedia.org/wiki/Machu_Picchu" }
+  ],
+  "checked": "2026-12-23"
+}

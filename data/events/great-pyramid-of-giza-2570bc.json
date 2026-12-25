@@ -1,0 +1,14 @@
+{
+  "year": -2570,
+  "label": "Great Pyramid of Giza",
+  "tier": "major",
+  "desc": "Built as the tomb of Pharaoh Khufu, who ruled about 2589 to 2566 BC, from an estimated 2.3 million blocks of stone. About 146 metres high when finished, it was the tallest structure in the world for some 3,800 years.",
+  "sources": [
+    { "title": "Egyptian Ministry of Tourism and Antiquities: The Great Pyramid", "url": "https://egymonuments.gov.eg/en/monuments/the-great-pyramid/", "gives": [-2589, -2566], "read": "page", "says": "The Great Pyramid, the tomb of King Khufu (c.2589–2566 BC), with its original height of 146.5 meters, was the tallest structure in the world for 3,800 years." },
+    { "title": "HISTORY: Egyptian Pyramids", "url": "https://www.history.com/articles/the-egyptian-pyramids", "read": "page", "says": "Approximately 2.3 million blocks of stone (averaging about 2.5 tons each) had to be cut, transported and assembled to build Khufu’s Great Pyramid." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Great Pyramid of Giza", "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza" }
+  ],
+  "checked": "2026-12-23"
+}

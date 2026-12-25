@@ -1,0 +1,14 @@
+{
+  "year": 800,
+  "label": "Pyramid of the Magician",
+  "tier": "minor",
+  "desc": "The Pyramid of the Magician, built in the 9th and 10th centuries, dominates the ceremonial centre of Uxmal, a Maya town in Yucatán, Mexico. The buildings around it show a knowledge of astronomy in their layout.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Uxmal", "url": "https://whc.unesco.org/en/list/791", "read": "page", "says": "The layout of the buildings, which date from between 700 and 1000, reveals a knowledge of astronomy. The Pyramid of the Soothsayer, as the Spaniards called it, dominates the ceremonial centre" },
+    { "title": "HISTORY: Pyramids in Latin America", "url": "https://www.history.com/articles/pyramids-in-latin-america", "gives": [800, 1000], "read": "page", "says": "Another Maya monument, built in the ninth and 10th centuries A.D., is at the center of the city of Uxmal in the Yucatan. Known as the Pyramid of the Magician or Sorcerer" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Pyramid of the Magician", "url": "https://en.wikipedia.org/wiki/Pyramid_of_the_Magician" }
+  ],
+  "checked": "2026-12-23"
+}

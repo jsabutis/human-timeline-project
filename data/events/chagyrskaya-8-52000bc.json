@@ -1,0 +1,14 @@
+{
+  "year": -52000,
+  "when": { "from": -57000, "to": -49000, "kind": "range", "method": "layers", "certainty": "good" },
+  "label": "Chagyrskaya 8",
+  "tier": "minor",
+  "desc": "Chagyrskaya 8 is a hand bone found in 2011 in Chagyrskaya Cave in the Altai Mountains, Russia. Its genome, read to 27-fold coverage, shows a Neanderthal woman more closely related to Neanderthals in western Eurasia than to earlier ones from nearby Denisova Cave. DNA from 11 people from the cave showed that some were closely related, including a father and daughter. The cave’s Neanderthal deposits built up between 59,000 and 51,000 years ago.",
+  "remains": { "kind": "neanderthal", "by": "dna", "site": "Chagyrskaya Cave, Altai, Russia", "at": [83.2, 51.4], "found": 2011, "part": "A hand bone (a phalanx)", "dated": "layer" },
+  "sources": [
+    { "title": "Nature: Genetic insights into the social organization of Neanderthals (2022)", "url": "https://doi.org/10.1038/s41586-022-05283-y", "gives": [-57000, -49000], "read": "full", "says": "11 from Chagyrskaya Cave ... Some Chagyrskaya individuals were closely related, including a father-daughter pair ... Distal phalanx of the hand (high-coverage genome) ... The Neanderthal occupation deposits at Chagyrskaya Cave accumulated between 59,000 and 51,000 years ago, as indicated by optical dating of sediments and radiocarbon dating of bison bones" },
+    { "title": "PNAS: A high-coverage Neandertal genome from Chagyrskaya Cave (2020)", "url": "https://doi.org/10.1073/pnas.2004944117", "read": "full", "says": "We sequenced the genome of a Neandertal from Chagyrskaya Cave in the Altai Mountains, Russia, to 27-fold genomic coverage. We show that this Neandertal was a female and that she was more related to Neandertals in western Eurasia ... than to Neandertals who lived earlier in Denisova Cave ... a phalanx found in 2011 at Chagyrskaya Cave in layer 6b" },
+    { "title": "Antiquity Project Gallery: Excavations at the Chagyrskaya Cave, Russia: a Neanderthal Middle Palaeolithic industry in Northern Asia (2015)", "url": "https://doi.org/10.15184/s2978855200900374", "read": "full", "says": "The Chagyrskaya Cave (51°26’32.99’’, 83°09’16.28’’) is located in the mountains of the north-west part of the Altai region, Russia." }
+  ],
+  "checked": "2026-12-24"
+}

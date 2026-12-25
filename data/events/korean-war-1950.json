@@ -1,0 +1,11 @@
+{
+  "year": 1950,
+  "label": "Korean War",
+  "tier": "minor",
+  "desc": "North Korea invades South Korea in June 1950, drawing in US and other United Nations forces and later Chinese troops. The 1953 armistice leaves the two sides almost where they began. It stops the fighting but is not a peace treaty.",
+  "sources": [
+    { "title": "National Archives: Armistice Agreement for the Restoration of the South Korean State (1953)", "url": "https://www.archives.gov/milestone-documents/armistice-agreement-restoration-south-korean-state", "gives": [1950], "read": "page", "says": "occupy almost the same territory they had when the war began. ... War broke out along the 38th parallel on June 25, 1950. ... On that day, North Korean troops coordinated an attack ... The armistice, while it stopped hostilities, was not a permanent peace treaty between nations." },
+    { "title": "HISTORY: Korean War", "url": "https://www.history.com/topics/korea/korean-war", "read": "page", "says": "Chinese leader Mao Zedong (1893-1976) sent troops to North Korea" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Wari",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "An Andean state with its heartland near Ayacucho, often called the earliest expansive state in South America. Goods from across the region were carried into the heartland for its elites.",
+  "sources": [
+    { "title": "Antiquity: Beyond exotic goods: Wari elites and regional interaction in the Andes during the Middle Horizon (AD 600 to 1000) (2021)", "url": "https://doi.org/10.15184/aqy.2020.250", "gives": [600, 1000], "read": "abstract", "says": "The Wari (AD 600–1000) are considered the earliest expansive state in South America, and excavations have demonstrated the rich variety of exotic goods imported from across the region into the polity's heartland." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Wari culture", "url": "https://en.wikipedia.org/wiki/Wari_culture" }
+  ],
+  "phases": [
+    { "from": 600, "to": 1000, "shape": [[-80, -6.4], [-78.2, -6.2], [-75.6, -10], [-72.2, -13], [-70.9, -16.6], [-71.6, -17.4], [-73.8, -15.2], [-76.6, -12.6], [-78.9, -8.6]] }
+  ]
+}

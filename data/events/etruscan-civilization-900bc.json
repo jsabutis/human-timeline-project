@@ -1,0 +1,16 @@
+{
+  "year": -900,
+  "label": "Etruscan Civilization",
+  "tier": "minor",
+  "desc": "A civilisation of cities in central Italy, with great cemeteries dating from the 9th to the 1st century BC, that built the earliest urban civilisation of the northern Mediterranean. Rome began taking the Etruscan cities around 400 BC. Their language can be read but is still badly understood, and ancient DNA shows a largely stable local population.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Etruscan Necropolises of Cerveteri and Tarquinia", "url": "https://whc.unesco.org/en/list/1158", "gives": [-900, -1], "read": "page", "says": "from the 9th to the 1st century BC, and bear witness to the achievements of Etruscan culture. Which over nine centuries developed the earliest urban civilization in the northern Mediterranean." },
+    { "title": "Science Advances: The origin and legacy of the Etruscans through a 2000-year archeogenomic time transect (2021)", "url": "https://doi.org/10.1126/sciadv.abi7673", "read": "abstract", "says": "During the Iron Age, we detect a component of Indo-European–associated steppe ancestry and the lack of recent Anatolian-related admixture among the putative non–Indo-European–speaking Etruscans. ... the local gene pool is largely maintained across the first millennium BCE." },
+    { "title": "Livius: Etruscans", "url": "https://www.livius.org/articles/people/etruscans/", "read": "page", "says": "the Etruscan language, which is known from more than 9,000 texts, is badly understood. We can read them - the Etruscan alphabet has no mysteries ... The fourth century started with the capture of Veii, the southernmost of the Etruscan cities, by the Roman commander Marcus Furius Camillus" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Etruscan civilization", "url": "https://en.wikipedia.org/wiki/Etruscan_civilization" },
+    { "title": "Wikipedia: History of the alphabet", "url": "https://en.wikipedia.org/wiki/History_of_the_alphabet" }
+  ],
+  "checked": "2026-12-23"
+}

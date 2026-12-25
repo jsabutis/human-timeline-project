@@ -1,0 +1,15 @@
+{
+  "year": -1860,
+  "label": "Black Pyramid",
+  "tier": "minor",
+  "desc": "The first pyramid that King Amenemhat III of Egypt tried to build, at Dahshur, in a reign that ran from about 1860 to 1814 BC. It had major construction flaws and had to be abandoned when it started to collapse.",
+  "sources": [
+    { "title": "Cleveland Museum of Art: Statue of Amenemhat III", "url": "https://www.clevelandart.org/art/1960.56", "gives": [-1860, -1814], "read": "page", "says": "reign of Amenemhat III (1860–1814 BCE) ... The first pyramid Amenemhat III attempted to build, the so-called Black Pyramid, had major construction flaws and had to be abandoned when it started to collapse." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Black Pyramid", "url": "https://en.wikipedia.org/wiki/Black_Pyramid" },
+    { "title": "Wikipedia: Amenemhat III", "url": "https://en.wikipedia.org/wiki/Amenemhat_III" },
+    { "title": "Wikipedia: Senusret III", "url": "https://en.wikipedia.org/wiki/Senusret_III" }
+  ],
+  "checked": "2026-12-23"
+}

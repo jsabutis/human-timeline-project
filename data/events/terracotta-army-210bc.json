@@ -1,0 +1,16 @@
+{
+  "year": -210,
+  "label": "Terracotta Army",
+  "tier": "major",
+  "desc": "As many as 8,000 life sized clay figures with real weapons may guard the burial of China's first emperor, Qin Shi Huang, who died in 210 BC. Workers digging a well outside Xi'an came upon them in 1974.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Mausoleum of the First Qin Emperor", "url": "https://whc.unesco.org/en/list/441", "read": "page", "says": "which was not discovered until 1974. Qin (d. 210 B.C.), the first unifier of China, is buried, surrounded by the famous terracotta warriors ... The small figures are all different; with their horses, chariots and weapons, they are masterpieces of realism" },
+    { "title": "Antiquity: Crossbows and imperial craft organisation: the bronze triggers of China's Terracotta Army (2014)", "url": "https://doi.org/10.1017/s0003598x00050262", "gives": [-300, -200], "read": "full", "says": "The Terracotta Army that protected the tomb of the Chinese emperor Qin Shihuang ... Keywords China Xi'an third century BC Qin period Terracotta Army" },
+    { "title": "Scientific Reports: Surface chromium on Terracotta Army bronze weapons is neither an ancient anti-rust treatment nor the reason for their good preservation (2019)", "url": "https://doi.org/10.1038/s41598-019-40613-7", "read": "full", "says": "an array of life-sized, realistic ceramic figures representing warriors ... Over two thousand ceramic warriors have been excavated so far, and it is estimated that several thousand more remain buried" },
+    { "title": "National Geographic: Emperor Qin’s Terra Cotta Army", "url": "http://science.nationalgeographic.com/science/archaeology/emperor-qin/", "read": "page", "says": "Workers digging a well outside the city of Xi'an, China, in 1974 struck upon one of the greatest archaeological discoveries in the world ... Archaeologists estimate the pits may contain as many as 8,000 figures" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Terracotta Army", "url": "https://en.wikipedia.org/wiki/Terracotta_Army" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Bell Beaker peoples",
+  "group": "west-europe",
+  "certainty": "good",
+  "desc": "Communities across western Europe who shared a style of bell shaped cup, often placed in graves. The custom spread faster and in more directions than any one group of people did.",
+  "sources": [
+    { "title": "Nature: The Beaker phenomenon and the genomic transformation of northwest Europe (2018)", "url": "https://doi.org/10.1038/nature25738", "gives": [-2750, -1800], "read": "full", "says": "From around 2750 to 2500 bc, Bell Beaker pottery became widespread across western and central Europe, before it disappeared between 2200 and 1800 bc. The forces that propelled its expansion are a matter of long-standing debate, and there is support for both cultural diffusion and migration" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Bell Beaker culture", "url": "https://en.wikipedia.org/wiki/Bell_Beaker_culture" }
+  ],
+  "phases": [
+    { "from": -2750, "to": -2451, "shape": [[-9.6, 37], [-9, 43.4], [-1.6, 43.8], [-1.6, 47], [3, 50], [7, 50], [8, 47.6], [6, 43.4], [3, 42], [-0.4, 38], [-5.6, 36]] },
+    { "from": -2450, "to": -1800, "shape": [[-9.6, 37], [-9.4, 43.6], [-5.6, 48.4], [-10.4, 52], [-8, 55.4], [-5.6, 58.6], [-1.6, 57.8], [1.8, 52.8], [6, 53.4], [10, 53], [13, 50.6], [18, 48], [13, 47], [10, 44.6], [6, 43.2], [3, 42], [-0.4, 38], [-5.6, 36]] }
+  ]
+}

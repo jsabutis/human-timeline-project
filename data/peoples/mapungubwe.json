@@ -1,0 +1,18 @@
+{
+  "name": "Mapungubwe",
+  "group": "south-africa",
+  "certainty": "approximate",
+  "desc": "A kingdom where the Limpopo and Shashe rivers meet, the largest in the sub-continent, trading gold and ivory with China, India and Egypt. Its capital moved from K2 to Mapungubwe in the early 1200s and was later abandoned.",
+  "sources": [
+    { "title": "PLoS ONE: Zimbabwe Culture before Mapungubwe: New Evidence from Mapela Hill, South-Western Zimbabwe (2014)", "url": "https://doi.org/10.1371/journal.pone.0111224", "gives": [1000, 1290], "read": "full", "says": "from K2 to Mapungubwe between CE1200 and 1220 ... at the two Leopard's Kopje sites of K2 (CE1000–1200) and Mapungubwe (CE1220–1290) situated near the Shashe-Limpopo confluence" },
+    { "title": "UNESCO World Heritage List: Mapungubwe Cultural Landscape", "url": "https://whc.unesco.org/en/list/1099", "read": "page", "says": "at the confluence of the Limpopo and Shashe rivers. Mapungubwe developed into the largest kingdom in the sub-continent before it was abandoned in the 14th century." },
+    { "title": "The Presidency of South Africa: The Order of Mapungubwe", "url": "https://www.thepresidency.gov.za/order-mapungubwe", "read": "page", "says": "The kingdom traded with countries as far afield as China." },
+    { "title": "South African History Online: Mapungubwe", "url": "https://www.sahistory.org.za/article/mapungubwe", "read": "page", "says": "thrived as a sophisticated trading center from around 1200 to 1300 AD, trading gold and ivory with China, India and Egypt." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Kingdom of Mapungubwe", "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mapungubwe" }
+  ],
+  "phases": [
+    { "from": 1000, "to": 1290, "shape": [[27.9, -21.4], [30.2, -21.6], [30.6, -22.8], [28.6, -23.1], [27.6, -22.4]] }
+  ]
+}

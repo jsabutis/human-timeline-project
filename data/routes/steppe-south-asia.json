@@ -1,0 +1,16 @@
+{
+  "name": "Steppe herders into South Asia",
+  "kind": "people",
+  "certainty": "approximate",
+  "desc": "Descendants of steppe herders moved through Central Asia into South Asia after about 2000 BC. They mixed with people left after the Indus cities declined, and likely spread features of the Indo-Iranian languages.",
+  "sources": [
+    { "title": "Science: The formation of human populations in South and Central Asia (2019)", "url": "https://doi.org/10.1126/science.aat7487", "gives": [-2000, null], "read": "abstract", "says": "After the Indus Valley Civilization’s decline, its people mixed ... with descendants of Steppe pastoralists who, starting around 4000 years ago, spread via Central Asia to form the other main ancestral population. ... that likely spread the distinctive features shared between Indo-Iranian and Balto-Slavic languages." },
+    { "title": "European Journal of Human Genetics: Cross-continental admixture in the Kho population from northwest Pakistan (2022)", "url": "https://doi.org/10.1038/s41431-022-01057-2", "gives": [-2000, -1000], "read": "full", "says": "the Kho can trace a large proportion of their ancestry to the population who migrated south from the Southern Siberian steppes during the second millennium BCE" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Indo-Aryan migrations", "url": "https://en.wikipedia.org/wiki/Indo-Aryan_migrations" }
+  ],
+  "lines": [
+    [[60, 52.5, -2000], [65, 46, -1867], [64, 39, -1733], [67, 36, -1644], [72, 34, -1511], [75.5, 31, -1378], [78.5, 28.5, -1200]]
+  ]
+}

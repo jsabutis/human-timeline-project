@@ -1,0 +1,36 @@
+{
+  "year": 330,
+  "label": "Constantinople Founded",
+  "tier": "major",
+  "desc": "Constantine refounds the Greek city of Byzantium as Constantinople, a new capital of the Roman Empire, in 330 AD. It stays the seat of the Byzantine Empire for 1,100 years, until the Ottomans under Mehmed II take it in 1453.",
+  "sources": [
+    {
+      "title": "A History of Greece: From the Establishment of Constantinople as Capital of the Roman Empire, to the Accession of Justinian. A.D. 330 to 527 (2014)",
+      "url": "https://doi.org/10.1017/cbo9781139924429.007",
+      "gives": [
+        330
+      ],
+      "read": "abstract",
+      "says": "From the Establishment of Constantinople as Capital of the Roman Empire, to the Accession of Justinian. A.D. 330–527"
+    },
+    {
+      "title": "UNESCO World Heritage List: Historic Areas of Istanbul",
+      "url": "https://whc.unesco.org/en/list/356",
+      "says": "Its masterpieces include the ancient Hippodrome of Constantine",
+      "read": "page"
+    },
+    {
+      "title": "HISTORY: Constantinople",
+      "url": "https://www.history.com/topics/middle-ages/constantinople",
+      "read": "page",
+      "says": "Constantinople stood as the seat of the Byzantine Empire for the next 1,100 years, enduring periods of great fortune and horrific sieges, until being overrun by Mehmed II of the Ottoman Empire in 1453."
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Constantinople",
+      "url": "https://en.wikipedia.org/wiki/Constantinople"
+    }
+  ],
+  "checked": "2026-12-23"
+}

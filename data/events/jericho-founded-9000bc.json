@@ -1,0 +1,16 @@
+{
+  "year": -9000,
+  "when": { "from": -9500, "to": -9000, "kind": "range", "method": "unstated", "certainty": "approximate" },
+  "label": "Jericho Founded",
+  "tier": "minor",
+  "desc": "A settlement beside a spring in the Jordan Valley, a sizeable permanent one by the 9th to 8th millennium BC. Its people built walls and a stone tower more than 8.5 metres tall, dated to roughly 8300 BC, before the age of pottery.",
+  "sources": [
+    { "title": "Scientific Reports: Isotopic and proteomic evidence for communal stability at Pre-Pottery Neolithic Jericho in the Southern Levant (2023)", "url": "https://doi.org/10.1038/s41598-023-43549-1", "gives": [-10500, -8500], "read": "full", "says": "ancient Jericho records over 10,000 years of human history, from the Late Natufian (10,500–8500 BC) to the Ottoman period (1516–1918 AD), without any apparent significant breaks in occupation ... a stone tower that is over 8.5 m high and the walls dating to roughly 8300 BC in the PPNA" },
+    { "title": "UNESCO World Heritage List: Ancient Jericho/Tell es-Sultan", "url": "https://whc.unesco.org/en/list/1687", "gives": [-9000, -7000], "read": "page", "says": "By the 9th to 8th millennium BC, Neolithic Ancient Jericho/Tell es-Sultan was already a sizeable permanent settlement, as expressed by surviving monumental architectural attributes such as a wall with a ditch and a tower." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Jericho", "url": "https://en.wikipedia.org/wiki/Jericho" },
+    { "title": "Wikipedia: Tower of Jericho", "url": "https://en.wikipedia.org/wiki/Tower_of_Jericho" }
+  ],
+  "checked": "2026-12-23"
+}

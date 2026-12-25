@@ -1,0 +1,36 @@
+{
+  "year": 378,
+  "label": "Battle of Adrianople",
+  "tier": "minor",
+  "desc": "Gothic forces who had revolted under Fritigern crush the eastern Roman army at Adrianople on 9 August 378 AD, and the emperor Valens is killed. The defeat is usually seen as an important step in the loss of Roman power in late antiquity.",
+  "sources": [
+    {
+      "title": "The Encyclopedia of Ancient History: Adrianople, battle of (2012)",
+      "url": "https://doi.org/10.1002/9781444338386.wbeah19003",
+      "gives": [
+        378
+      ],
+      "read": "abstract",
+      "says": "The battle of Adrianople (August 9, 378 ce ), in which a Roman army suffered a crushing defeat by Gothic forces (see goths) and the emperor VALENS died"
+    },
+    {
+      "title": "Journal of Late Antiquity: The Battle of Adrianople, The Anatomy of Error (2025)",
+      "url": "https://doi.org/10.1353/jla.2025.a969355",
+      "says": "the Eastern Roman army was drawn into a premature engagement with a well-prepared adversary",
+      "read": "abstract"
+    },
+    {
+      "title": "Ammianus Marcellinus: Roman History, Book 31",
+      "url": "http://www.tertullian.org/fathers/ammianus_31_book31.htm",
+      "read": "page",
+      "says": "under the command of their generals Alavivus and Fritigern, revolt from Valens"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Battle of Adrianople",
+      "url": "https://en.wikipedia.org/wiki/Battle_of_Adrianople"
+    }
+  ],
+  "checked": "2026-12-23"
+}

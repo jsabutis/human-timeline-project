@@ -1,0 +1,16 @@
+{
+  "year": 1532,
+  "label": "Fall of the Inca",
+  "tier": "major",
+  "desc": "Francisco Pizarro and fewer than 200 Spaniards seized the emperor Atahualpa at Cajamarca, after disease and civil war had weakened the empire. They took a huge ransom and killed him in 1533. The last Inca stronghold held out until 1572.",
+  "sources": [
+    { "title": "HISTORY: Francisco Pizarro traps Incan emperor Atahualpa", "url": "https://www.history.com/this-day-in-history/november-16/pizarro-traps-incan-emperor-atahualpa", "gives": [1532], "read": "page", "says": "On November 16, 1532, Francisco Pizarro, the Spanish explorer and conquistador, springs a trap on the Incan emperor, Atahualpa. With fewer than 200 men against several thousand ... By 1532, the Inca Empire was embroiled in a civil war that had decimated the population and divided the people’s loyalties." },
+    { "title": "HISTORY: Francisco Pizarro", "url": "https://www.history.com/topics/exploration/francisco-pizarro", "read": "page", "says": "Despite having paid a large ransom to spare his life, Atahuapla was killed in 1533." },
+    { "title": "HISTORY: Inca", "url": "https://www.history.com/topics/south-america/inca", "read": "page", "says": "the Inca were quickly overwhelmed by the diseases and superior weaponry of Spanish invaders, and the last bastion of their immense empire was overtaken in 1572." },
+    { "title": "Library of Congress: Pizarro and the Incas", "url": "https://www.loc.gov/exhibits/exploring-the-early-americas/pizarro-and-the-incas.html", "gives": [1532], "read": "page", "says": "Taking advantage of a civil war, he and his compatriots toppled the ruler, Atahualpa, in 1532." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Spanish conquest of the Inca Empire", "url": "https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Inca_Empire" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,36 @@
+{
+  "year": 1438,
+  "label": "Inca Empire",
+  "tier": "major",
+  "desc": "In the traditional chronology Pachacuti rises to power about 1438 and the Inca begin to expand from Cuzco, though radiocarbon work treats that framework as poorly resolved. Theirs became the largest empire in the Americas before Columbus, linked by some 30,000 kilometres of roads.",
+  "sources": [
+    {
+      "title": "Radiocarbon: A high-precision radiocarbon chronology of Inka rule in the Upper Loa River Region of northern Chile, by Murphy and others (2024)",
+      "url": "https://doi.org/10.1017/rdc.2024.91",
+      "says": "the Inka Empire, an indigenous polity that sprawled out from a capital in Cuzco, modern Peru, to form the largest empire in the pre-Columbian Americas ... The analysis overall argues for a beginning of the Empire in just AD 1438 ... Rowe’s reconstruction has been the most widely referenced since its publication",
+      "gives": [
+        1438
+      ],
+      "read": "full"
+    },
+    {
+      "title": "UNESCO World Heritage List: Qhapaq Ñan, Andean Road System",
+      "url": "https://whc.unesco.org/en/list/1459",
+      "says": "This site is an extensive Inca communication, trade and defence network of roads covering 30,000 km.",
+      "read": "page"
+    },
+    {
+      "title": "HISTORY: Inca",
+      "url": "https://www.history.com/topics/south-america/inca",
+      "read": "page",
+      "says": "Cusi Inca Yupanqui — who soon took the title Pachacuti — became one of the Inca’s most influential rulers."
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Inca Empire",
+      "url": "https://en.wikipedia.org/wiki/Inca_Empire"
+    }
+  ],
+  "checked": "2026-12-23"
+}

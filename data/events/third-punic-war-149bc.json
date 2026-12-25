@@ -1,0 +1,16 @@
+{
+  "year": -149,
+  "label": "Third Punic War",
+  "tier": "minor",
+  "desc": "Rome goes to war with Carthage in 149 BC, then besieges the city and burns it to the ground in 146 BC. The 50,000 surviving citizens are sold into slavery. The story that Romans sowed its fields with salt is a later legend, missing from ancient sources.",
+  "sources": [
+    { "title": "The Encyclopedia of Ancient Battles: The Third Punic War, 149-146 BC (2017)", "url": "https://doi.org/10.1002/9781119099000.wbabat0400", "gives": [-149, -146], "read": "abstract", "says": "The Third Punic War, 149–146 ... In 147, Scipio Aemilianus was made commander by popular demand. He pressed the siege vigorously, defeated the Carthaginian field forces, and in spring 146 assaulted the much weakened city. He burned it to the ground" },
+    { "title": "Classical Philology: Passing the Salt, Again: The Legend of Carthage’s Destruction in Medieval North Africa (2026)", "url": "https://doi.org/10.1086/739931", "read": "abstract", "says": "The destruction of Carthage in 146 BCE is associated with an erroneous legend that Rome sowed the city’s fields with salt. R. T. Ridley pointed out the story’s absence in ancient sources" },
+    { "title": "HISTORY: Punic Wars", "url": "https://www.history.com/topics/ancient-rome/punic-wars", "read": "page", "says": "As the Punic Wars ended, the surviving 50,000 citizens of Carthage were sold into slavery." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Third Punic War", "url": "https://en.wikipedia.org/wiki/Third_Punic_War" },
+    { "title": "Wikipedia: Siege of Carthage", "url": "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,15 @@
+{
+  "year": -3300,
+  "when": { "kind": "about", "method": "radiocarbon", "certainty": "approximate" },
+  "label": "Sechín Bajo",
+  "tier": "minor",
+  "desc": "A monumental site in the Casma valley of Peru with a round sunken plaza, an early example from about 3300 BC. Building went on there for about two thousand years.",
+  "sources": [
+    { "title": "Science Advances: A monumental stone plaza at 4750 B.P. in the Cajamarca Valley of Peru (2024)", "url": "https://doi.org/10.1126/sciadv.adl0572", "gives": [-3300], "read": "full", "says": "although Sechín Bajo is an early example at ~3300 BCE" },
+    { "title": "Boletín de Arqueología PUCP: Investigaciones arqueológicas en el sitio de Sechín Bajo, Casma (2006)", "url": "https://doi.org/10.18800/boletindearqueologiapucp.200601.006", "read": "abstract", "says": "una larga historia constructiva de, aproximadamente, 2000 años. De los tres edificios definidos hasta el momento, el más antiguo está asociado a una plaza circular hundida" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Sechin Bajo", "url": "https://en.wikipedia.org/wiki/Sechin_Bajo" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!--META:line-->
+    <link rel="stylesheet" href="/src/line/line.css" />
+  </head>
+  <body class="page-line">
+    <a class="skip" href="#line">Skip to the ruler</a>
+    <!--HEADER:line-->
+    <main>
+      <h1 class="sr-only">Human Timeline Project: 102,026 years of history on one ruler</h1>
+      <section
+        id="line"
+        class="line"
+        tabindex="0"
+        role="application"
+        aria-roledescription="timeline"
+        aria-label="Timeline ruler. Arrow keys move along the line, plus and minus zoom, square brackets step between events, 0 shows the whole line."
+        aria-describedby="readout-caption"
+      >
+        <canvas id="ruler" aria-hidden="true"></canvas>
+      </section>
+
+      <div class="readout">
+        <p class="readout-year" id="readout-year" aria-hidden="true">2026 AD</p>
+        <p class="readout-caption" id="readout-caption">
+          <span>Under the needle</span>
+          <span id="readout-ago">this year</span>
+        </p>
+      </div>
+
+      <aside class="panel" id="panel" aria-live="polite" aria-labelledby="panel-title" hidden>
+        <div class="panel-body" id="panel-body">
+          <p class="panel-year"><span id="panel-year"></span> <span class="panel-ago" id="panel-ago"></span></p>
+          <h2 class="panel-title" id="panel-title"></h2>
+          <p class="panel-desc" id="panel-desc"></p>
+          <p class="panel-how" id="panel-how" hidden></p>
+          <div class="panel-sources" id="panel-sources" aria-live="off">
+            <h3 id="panel-source-head">Sources</h3>
+            <ul class="sources" id="panel-source-list"></ul>
+            <h3 class="panel-further" id="panel-reading-head">Further reading</h3>
+            <ul class="sources" id="panel-reading-list"></ul>
+          </div>
+        </div>
+        <p class="panel-map">
+          <a id="panel-record" href="/events/">Record and citation</a>
+          <a id="panel-map" href="/">See the map in this year</a>
+        </p>
+        <p class="panel-foot">
+          <span id="panel-count"></span>
+          <button class="panel-cite" id="panel-cite" type="button" hidden>Sources</button>
+          <button class="panel-close" id="panel-close" type="button">Close</button>
+        </p>
+      </aside>
+
+      <dl class="scale" aria-label="Current view">
+        <div><dt>Visible span</dt><dd id="stat-span">102,026 years</dd></div>
+        <div><dt>Scale</dt><dd id="stat-scale"></dd></div>
+      </dl>
+
+      <div class="controls" role="toolbar" aria-label="Ruler controls" aria-controls="line">
+        <button class="btn" type="button" id="btn-prev" aria-label="Prev event" aria-keyshortcuts="[">&#8249; Prev</button>
+        <button class="btn" type="button" id="btn-next" aria-label="Next event" aria-keyshortcuts="]">Next &#8250;</button>
+        <span class="controls-gap" aria-hidden="true"></span>
+        <button class="btn" type="button" id="btn-out" aria-label="Zoom out" aria-keyshortcuts="-">&minus;</button>
+        <button class="btn" type="button" id="btn-in" aria-label="Zoom in" aria-keyshortcuts="+">+</button>
+        <button class="btn" type="button" id="btn-fit" aria-label="Fit the whole line" aria-keyshortcuts="0">Fit</button>
+      </div>
+
+      <p class="hint" id="hint">
+        <span class="hint-fine">Drag to travel, scroll to zoom, click a name to read it.</span>
+        <span class="hint-touch">Swipe, pinch, or tap a name to read it.</span>
+      </p>
+    </main>
+    <script type="module" src="/src/line/main.ts"></script>
+  </body>
+</html>

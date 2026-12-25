@@ -1,0 +1,16 @@
+{
+  "name": "Journey of the Roma",
+  "kind": "people",
+  "certainty": "approximate",
+  "desc": "Ancestors of the Roma left northwestern India and travelled through West Asia to Europe. From the Balkans they spread across the continent, reaching Spain by 1425.",
+  "sources": [
+    { "title": "Scientific Reports: Founder lineages in the Iberian Roma mitogenomes recapitulate the Roma diaspora and show the effects of demographic bottlenecks (2022)", "url": "https://doi.org/10.1038/s41598-022-23349-9", "gives": [500, 1425], "read": "full", "says": "With a Northwestern Indian origin around ~ 1.5 kya, they travelled throughout West Asia until their arrival in Europe around the eleventh century CE. ... historical records mentioning the presence of Roma in 1425 in Zaragoza" },
+    { "title": "Current Biology: Reconstructing the Population History of European Romani from Genome-wide Data (2012)", "url": "https://doi.org/10.1016/j.cub.2012.10.039", "gives": [500, null], "read": "abstract", "says": "originated in north/northwestern India ~1.5 thousand years ago (kya). ... the European spread of the Romani people was via the Balkans starting ~0.9 kya." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Romani people", "url": "https://en.wikipedia.org/wiki/Romani_people" }
+  ],
+  "lines": [
+    [[75, 29, 500], [66, 32, 600], [53, 34.5, 750], [44, 39.5, 875], [32, 39.5, 950], [26, 41.5, 1100], [23, 43, 1286], [19.5, 47, 1389], [11, 49.5, 1406], [2.5, 48, 1417], [-3.7, 41, 1425]]
+  ]
+}

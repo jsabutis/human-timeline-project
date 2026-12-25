@@ -1,0 +1,16 @@
+{
+  "year": -1598000,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Turkana Boy (KNM-WT 15000)",
+  "tier": "minor",
+  "desc": "The skeleton of a boy, found in 1984 at Nariokotome, west of Lake Turkana, Kenya. He was a male Homo erectus who died at about 12 years of age, by human standards, and was already 1.68 metres tall. The sediments he lay in are dated close to 1.6 million years ago.",
+  "remains": { "kind": "erectus", "by": "form", "site": "Nariokotome, West Turkana, Kenya", "found": 1984, "part": "A skeleton of a boy", "dated": "layer" },
+  "sources": [
+    { "title": "Nature: Early Homo erectus skeleton from west Lake Turkana, Kenya (1985)", "url": "https://doi.org/10.1038/316788a0", "gives": [-1598000], "read": "abstract", "says": "was discovered at Nariokotome III, west Lake Turkana, Kenya, and excavated in situ in sediments dated close to 1.6 Myr. The specimen, KNM-WT 15000, is a male Homo erectus that died at 12 +/- 1 years of age, as judged by human standards, but was already 1.68 m tall." },
+    { "title": "Smithsonian Human Origins: KNM-WT 15000", "url": "https://humanorigins.si.edu/evidence/human-fossils/fossils/knm-wt-15000", "read": "page", "says": "Site: Nariokotome, West Turkana, Kenya Year of Discovery: 1984 ... Species: Homo erectus ... ‘Turkana Boy’ skeleton has allowed scientists to find out a lot of information" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Turkana Boy", "url": "https://en.wikipedia.org/wiki/Turkana_Boy" }
+  ],
+  "checked": "2026-12-24"
+}

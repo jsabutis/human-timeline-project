@@ -1,0 +1,13 @@
+{
+  "year": 650,
+  "label": "Srivijaya",
+  "tier": "minor",
+  "desc": "A maritime empire with its capital at Palembang in southern Sumatra. From around 650 it profited by managing and taxing trade through the Strait of Malacca, and for a time it controlled most of Southeast Asia’s seaborne trade.",
+  "sources": [
+    { "title": "OpenStax World History: East-West Interactions", "url": "https://openstax.org/books/world-history-volume-1/pages/12-2-east-west-interactions-in-the-early-middle-ages", "gives": [650, null], "read": "page", "says": "From around 650, Srivijaya profited by managing and taxing the lucrative trade that passed through the strait. ... For a time, Srivijaya, with its capital at Palembang, controlled most of Southeast Asia’s waterborne trade." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Srivijaya", "url": "https://en.wikipedia.org/wiki/Srivijaya" }
+  ],
+  "checked": "2026-12-23"
+}

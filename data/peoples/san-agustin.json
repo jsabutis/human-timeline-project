@@ -1,0 +1,15 @@
+{
+  "name": "San Agustín",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "People of the Colombian highlands whose culture flourished from the 1st to the 8th century. They carved gods and mythical animals in stone.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: San Agustín Archaeological Park", "url": "https://whc.unesco.org/en/list/744", "gives": [1, 800], "read": "page", "says": "Gods and mythical animals are skilfully represented in styles ranging from abstract to realist. These works of art display the creativity and imagination of a northern Andean culture that flourished from the 1st to the 8th century." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: San Agustín culture", "url": "https://en.wikipedia.org/wiki/San_Agust%C3%ADn_culture" }
+  ],
+  "phases": [
+    { "from": 1, "to": 800, "shape": [[-76.8, 1.6], [-76, 1.5], [-75.5, 2.2], [-75.8, 2.7], [-76.6, 2.4]] }
+  ]
+}

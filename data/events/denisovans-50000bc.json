@@ -1,0 +1,18 @@
+{
+  "year": -50000,
+  "when": { "from": -74000, "to": -50000, "kind": "range", "method": "unstated", "certainty": "approximate" },
+  "label": "Denisovans",
+  "tier": "minor",
+  "desc": "Ancient humans first recognised in 2010 from the DNA in a finger bone found in Denisova Cave, Siberia. The youngest Denisovan found there dates to between 52,000 and 76,000 years ago. They had children with Neanderthals, and Melanesians today carry some of their DNA.",
+  "remains": { "kind": "denisovan", "by": "dna", "site": "Denisova Cave, Altai, Russia", "at": [84.7, 51.4], "found": 2008, "part": "A finger bone" },
+  "sources": [
+    { "title": "Nature: Genetic history of an archaic hominin group from Denisova Cave in Siberia (2010)", "url": "https://doi.org/10.1038/nature09710", "read": "full", "says": "Using DNA extracted from a finger bone found in Denisova Cave in southern Siberia, we have sequenced the genome of an archaic hominin to about 1.9-fold coverage. ... the data suggest that it contributed 4-6% of its genetic material to the genomes of present-day Melanesians." },
+    { "title": "Nature: Age estimates for hominin fossils and the onset of the Upper Palaeolithic at Denisova Cave (2019)", "url": "https://doi.org/10.1038/s41586-018-0870-z", "gives": [-74000, -50000], "read": "abstract", "says": "Denisova Cave in the Siberian Altai (Russia) ... The youngest Denisovan dates to 52,000-76,000 years ago." },
+    { "title": "Nature: The genome of the offspring of a Neanderthal mother and a Denisovan father (2018)", "url": "https://doi.org/10.1038/s41586-018-0455-x", "read": "full", "says": "it comes from an individual who had a Neanderthal mother and a Denisovan father." },
+    { "title": "Nature: The complete mitochondrial DNA genome of an unknown hominin from southern Siberia (2010)", "url": "https://doi.org/10.1038/nature08976", "read": "abstract", "says": "a bone excavated in 2008 in Denisova Cave in the Altai Mountains in southern Siberia ... part of the fifth 'little finger' digit" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Denisova Cave", "url": "https://en.wikipedia.org/wiki/Denisova_Cave" }
+  ],
+  "checked": "2026-12-24"
+}

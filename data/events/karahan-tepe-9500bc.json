@@ -1,0 +1,15 @@
+{
+  "year": -9500,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Karahan Tepe",
+  "tier": "minor",
+  "desc": "A sister site to Göbekli Tepe, about 48 kilometres to the southeast, in a group of early Neolithic sites that begins about 9500 BC. Large excavations started in 2019. They have uncovered pillars shaped like phalluses, carved from the bedrock, and a human statue 2.3 metres tall.",
+  "sources": [
+    { "title": "Archaeology Magazine: Discovering a New Neolithic World (2024)", "url": "https://archaeology.org/issues/march-april-2024/features/discovering-a-new-neolithic-world/", "gives": [-9500], "read": "page", "says": "a transformation that took place over 1,500 years beginning about 11,500 years ago ... Structure AB at Karahantepe contains phallic limestone pillars carved from the bedrock. ... About 30 miles southeast of Göbeklitepe, the recently discovered site of Karahantepe sits atop a rocky outcrop ... Since 2019, a team led by Karul has excavated more than half an acre of the site" },
+    { "title": "Arkeonews: A Human statue with a realistic facial expression found in Karahantepe", "url": "https://arkeonews.net/new-discoveries-in-gobeklitepe-and-karahantepe-a-human-sculpture-with-a-realistic-facial-expression-found-in-karahantepe", "read": "page", "says": "standing at a height of 2.3 meters and featuring a lifelike facial expression in Karahantepe" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Karahan Tepe", "url": "https://en.wikipedia.org/wiki/Karahan_Tepe" }
+  ],
+  "checked": "2026-12-23"
+}

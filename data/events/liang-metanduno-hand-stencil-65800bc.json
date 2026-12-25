@@ -1,0 +1,12 @@
+{
+  "year": -65800,
+  "when": { "to": -65800, "kind": "minimum", "method": "uranium-series", "certainty": "good" },
+  "label": "Liang Metanduno Hand Stencil",
+  "tier": "major",
+  "desc": "A hand stencil in Liang Metanduno cave on Muna Island, off Sulawesi, is at least 67,800 years old. A study in 2026 reported this as the oldest minimum age yet shown for cave art anywhere, just ahead of a stencil in Spain attributed to Neanderthals.",
+  "sources": [
+    { "title": "Nature: Rock art from at least 67,800 years ago in Sulawesi (2026)", "url": "https://doi.org/10.1038/s41586-025-09968-y", "gives": [-65800], "read": "full", "says": "is 1.1 kyr greater than the published minimum for a hand stencil from Spain attributed to Neanderthals6, which until now represented the oldest demonstrated minimum-age constraint for cave art worldwide. ... Dating results show that this stencil was produced at least 67.8 thousand years ago (ka)" },
+    { "title": "Archaeology in Oceania: A World Apart: A Review of the Pleistocene Human Occupation of Sulawesi (2026)", "url": "https://doi.org/10.1002/arco.70036", "gives": [-65800], "read": "abstract", "says": "a hand stencil with a minimum age of 67.8 ka on the island of Muna in southeastern Sulawesi" }
+  ],
+  "checked": "2026-12-23"
+}

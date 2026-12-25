@@ -1,0 +1,15 @@
+{
+  "year": -2540,
+  "label": "Great Sphinx of Giza",
+  "tier": "major",
+  "desc": "A lion with a human head, 72 metres long, carved from the bedrock at Giza, and Egypt's largest statue. The evidence points to the reign of Pharaoh Khafre, about 2558 to 2532 BC. Geologist Robert Schoch argues from its weathering that it is far older, against the standard view of Egyptologists.",
+  "sources": [
+    { "title": "Egyptian Ministry of Tourism and Antiquities: The Great Sphinx", "url": "https://egymonuments.gov.eg/en/monuments/the-great-sphinx/", "gives": [-2558, -2532], "read": "page", "says": "The evidence points to the Great Sphinx having been carved during the reign of Khafre (Khefren to the ancient Greeks; c.2558–2532 BC)" },
+    { "title": "BBC History: Khaefre's pyramid and Sphinx", "url": "https://www.bbc.co.uk/history/ancient/egyptians/pyramid_gallery_07.shtml", "read": "page", "says": "It is 236ft (72m) long and 65ft (19.8m) tall, making it Egypt's largest statue." },
+    { "title": "Robert M. Schoch: The Great Sphinx", "url": "https://www.robertschoch.com/sphinx.html", "read": "page", "says": "According to standard Egyptological thinking, the Great Sphinx was carved from the limestone bedrock on the orders of the Old Kingdom Pharaoh Khafre around 2500 BCE. ... the geological evidence was not compatible with what the Egyptologists were saying." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Great Sphinx of Giza", "url": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza" }
+  ],
+  "checked": "2026-12-23"
+}

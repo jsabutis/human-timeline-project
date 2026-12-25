@@ -1,0 +1,11 @@
+{
+  "year": 2014,
+  "label": "War in Ukraine Begins",
+  "tier": "minor",
+  "desc": "After Ukraine's Maidan protests force out its president, Russia annexes Crimea and backs separatists in the Donbas. More than 14,000 people die in the fighting there between 2014 and 2021.",
+  "sources": [
+    { "title": "Council on Foreign Relations: Ukraine, Conflict at the Crossroads of Europe and Russia", "url": "https://www.cfr.org/backgrounder/ukraine-conflict-crossroads-europe-and-russia", "gives": [2014], "read": "page", "says": "Ukraine became a battleground in 2014 when Russia annexed Crimea and began arming and abetting separatists in the Donbas region ... More than fourteen thousand people died in the fighting in the Donbas between 2014 and 2021 ... countrywide protests known as Euromaidan. Putin framed the ensuing tumult of Euromaidan, which forced Yanukovych from power" },
+    { "title": "Council on Foreign Relations: War in Ukraine, Global Conflict Tracker", "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine", "read": "page", "says": "Russia formally annexed Crimea after a disputed local referendum" }
+  ],
+  "checked": "2026-12-23"
+}

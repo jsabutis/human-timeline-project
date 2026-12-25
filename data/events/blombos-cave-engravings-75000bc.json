@@ -1,0 +1,12 @@
+{
+  "year": -75000,
+  "when": { "from": -98000, "to": -73000, "kind": "span", "method": "luminescence", "certainty": "approximate" },
+  "label": "Blombos Cave Engravings",
+  "tier": "major",
+  "desc": "Pieces of ochre cut with abstract designs come from layers about 75,000 to 100,000 years old at Blombos Cave, South Africa. Evidence of symbolic behaviour this early is rare.",
+  "sources": [
+    { "title": "Journal of Human Evolution: Engraved ochres from the Middle Stone Age levels at Blombos Cave, South Africa (2009)", "url": "https://doi.org/10.1016/j.jhevol.2009.01.005", "gives": [-98000, -73000], "read": "abstract", "says": "Here we report on thirteen additional pieces of incised ochre recovered from c. 75,000-100,000 year old levels at Blombos Cave." },
+    { "title": "Science: Emergence of modern human behavior, Middle Stone Age engravings from South Africa (2002)", "url": "https://doi.org/10.1126/science.1067575", "gives": [-75000], "read": "abstract", "says": "Here we report on two abstract representations engraved on pieces of red ochre recovered from the Middle Stone Age layers at Blombos Cave in South Africa. A mean date of 77,000 years was obtained for the layers containing the engraved ochres" }
+  ],
+  "checked": "2026-12-23"
+}

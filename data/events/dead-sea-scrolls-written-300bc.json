@@ -1,0 +1,11 @@
+{
+  "year": -300,
+  "label": "Dead Sea Scrolls Written",
+  "tier": "minor",
+  "desc": "The oldest scrolls date to the third century BC, and they include manuscripts of books found in today's Hebrew Bible. A young Bedouin shepherd found the first ones in caves near Qumran in 1947. Many scholars link them with the Essenes, a Jewish sect, but who wrote them all is still debated.",
+  "sources": [
+    { "title": "Leon Levy Dead Sea Scrolls Digital Library: Introduction", "url": "https://www.deadseascrolls.org.il/learn-about-the-scrolls/introduction", "gives": [-300, null], "read": "page", "says": "books found in today’s Hebrew Bible ... Scroll dates range from the third century bce (mid–Second Temple period) to the first century of the Common Era ... the Essene community, one of three main Jewish sects ... this consensus has been challenged and modified, though many scholars still maintain a link between the Essenes" },
+    { "title": "Leon Levy Dead Sea Scrolls Digital Library: Discovery and Publication", "url": "https://www.deadseascrolls.org.il/learn-about-the-scrolls/discovery-and-publication", "read": "page", "says": "only to be revealed by a young Bedouin shepherd in 1947." }
+  ],
+  "checked": "2026-12-23"
+}

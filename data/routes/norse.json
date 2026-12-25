@@ -1,0 +1,18 @@
+{
+  "name": "Norse voyages",
+  "kind": "people",
+  "certainty": "good",
+  "desc": "Norse families crossed the North Atlantic to settle Iceland and then Greenland. A few sailed on to Newfoundland, where wood cut in 1021 proves they were there.",
+  "sources": [
+    { "title": "Molecular Biology and Evolution: Disappearance of Icelandic Walruses Coincided with Norse Settlement (2019)", "url": "https://doi.org/10.1093/molbev/msz196", "gives": [870, null], "read": "full", "says": "hunted by the Norse during the Settlement and Commonwealth periods (870-1262 AD)." },
+    { "title": "Nature: Evidence for European presence in the Americas in ad 1021 (2021)", "url": "https://doi.org/10.1038/s41586-021-03972-8", "gives": [null, 1021], "read": "full", "says": "Here we provide evidence that the Vikings were present in Newfoundland in AD 1021." },
+    { "title": "Human Ecology: Disequilibrium, Adaptation, and the Norse Settlement of Greenland (2018)", "url": "https://doi.org/10.1007/s10745-018-0020-0", "read": "abstract", "says": "Norse Scandinavian farmers introduced agriculture to sub-arctic Greenland in the late tenth century" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Norse settlement of North America", "url": "https://en.wikipedia.org/wiki/Norse_settlement_of_North_America" },
+    { "title": "Wikipedia: Settlement of Iceland", "url": "https://en.wikipedia.org/wiki/Settlement_of_Iceland" }
+  ],
+  "lines": [
+    [[5.5, 60.4, 870], [-7, 62, 875], [-19, 63.6, 883], [-22, 64.3, 908], [-33, 64.5, 983], [-45, 60.8, 988], [-51.5, 64.2, 997], [-60, 59, 1011], [-55.5, 51.6, 1021]]
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "year": 476,
+  "label": "Fall of Western Rome",
+  "tier": "major",
+  "desc": "In September 476 the Germanic prince Odoacer deposes Romulus Augustulus, the last Roman emperor of the west. No Roman emperor ever rules from Italy again, which is why many take this year as the end of the empire in the west.",
+  "sources": [
+    { "title": "BBC History: The Fall of Rome", "url": "https://www.bbc.co.uk/history/ancient/romans/fallofrome_article_01.shtml", "gives": [476], "read": "page", "says": "In September 476 AD, the last Roman emperor of the west, Romulus Augustulus, was deposed by a Germanic prince called Odovacar ... Within two generations of 476 AD, a new and weaker type of state structure had emerged right across the former Roman west." },
+    { "title": "HISTORY: Ancient Rome", "url": "https://www.history.com/articles/ancient-rome", "read": "page", "says": "Odovacar’s troops proclaimed him king of Italy, bringing an ignoble end to the long, tumultuous history of ancient Rome. The fall of the Roman Empire was complete." },
+    { "title": "HISTORY: 8 Reasons Why Rome Fell", "url": "https://www.history.com/articles/8-reasons-why-rome-fell", "read": "page", "says": "From then on, no Roman emperor would ever again rule from a post in Italy, leading many to cite 476 as the year the Western Empire suffered its death blow." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Middle Ages", "url": "https://en.wikipedia.org/wiki/Middle_Ages" }
+  ],
+  "checked": "2026-12-23"
+}

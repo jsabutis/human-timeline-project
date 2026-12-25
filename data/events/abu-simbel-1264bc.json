@@ -1,0 +1,14 @@
+{
+  "year": -1264,
+  "label": "Abu Simbel",
+  "tier": "minor",
+  "desc": "From about 1264 BC Ramesses II had two temples cut into the rock in Nubia, the larger one fronted by four seated colossal statues. On 22 February and 22 October sunlight crosses the main hall and lights the innermost statues. In 1968 the temples were moved to save them from the waters behind the Aswan High Dam.",
+  "sources": [
+    { "title": "Egypt Ministry of Tourism and Antiquities: Abu Simbel", "url": "https://egymonuments.gov.eg/en/archaeological-sites/abu-simbel", "gives": [-1264], "read": "page", "says": "It was cut into the living rock by King Ramesses II (the Great) of the Nineteenth Dynasty, around 1264 BC. The temple is most well known for the four imposing seated colossal statues that dominate its façade. ... on two days a year, the 22nd of February and 22nd of October, the sun’s rays enter the temple, cross the main hall, and illuminate the innermost statues. ... The two temples were moved from their original location in 1968" },
+    { "title": "UNESCO World Heritage List: Nubian Monuments from Abu Simbel to Philae", "url": "https://whc.unesco.org/en/list/88", "read": "page", "says": "the Temples of Ramses II at Abu Simbel and the Sanctuary of Isis at Philae, which were saved from the rising waters of the Nile thanks to the International Campaign launched by UNESCO, in 1960 to 1980." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Abu Simbel", "url": "https://en.wikipedia.org/wiki/Abu_Simbel" }
+  ],
+  "checked": "2026-12-23"
+}

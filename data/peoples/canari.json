@@ -1,0 +1,16 @@
+{
+  "name": "Cañari",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "A people of the Cuenca Basin in highland southern Ecuador, who traded with lowland groups before the Inca conquest. Cañari families still live in the Andes today.",
+  "sources": [
+    { "title": "Nature Communications: Ancient DNA and spatial modeling reveal a pre-Inca trans-Andean parrot trade (2026)", "url": "https://doi.org/10.1038/s41467-026-69167-9", "gives": [500, null], "read": "full", "says": "The Cañari culture (500 CE until the Inca conquest) was found in the Cuenca Basin, Ecuador. ... They used both sides of the Ecuadorean Andean slopes to trade" },
+    { "title": "Childhood: Cañari children, cows and milk production: Toward ch’ixi temporalities in the Andes (2021)", "url": "https://doi.org/10.1177/0907568221991617", "gives": [null, 2026], "read": "abstract", "says": "our ethnographic research with Cañari families" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Cañari", "url": "https://en.wikipedia.org/wiki/Ca%C3%B1ari" }
+  ],
+  "phases": [
+    { "from": 500, "to": 2026, "shape": [[-79.5, -2.3], [-78.7, -2.2], [-78.5, -3], [-79, -3.6], [-79.6, -3.3]] }
+  ]
+}

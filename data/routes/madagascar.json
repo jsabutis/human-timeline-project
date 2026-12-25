@@ -1,0 +1,17 @@
+{
+  "name": "Voyages to Madagascar",
+  "kind": "people",
+  "certainty": "disputed",
+  "desc": "Sailors from the islands of Southeast Asia crossed the Indian Ocean and settled the Comoros and Madagascar. They brought Asian crops and an Austronesian language.",
+  "sources": [
+    { "title": "PLOS ONE: Dialects of Madagascar (2020)", "url": "https://doi.org/10.1371/journal.pone.0240170", "gives": [650], "read": "full", "says": "The landing date of the ancestors of Malagasy is determined about 650 CE." },
+    { "title": "Proceedings of the Royal Society B: Biological Sciences: A small cohort of Island Southeast Asian women founded Madagascar (2012)", "url": "https://doi.org/10.1098/rspb.2012.0012", "gives": [800], "read": "abstract", "says": "Madagascar was settled approximately 1200 years ago by a very small group of women" },
+    { "title": "Proceedings of the National Academy of Sciences: Ancient crops provide first archaeological signature of the westward Austronesian expansion (2016)", "url": "https://doi.org/10.1073/pnas.1522714113", "read": "abstract", "says": "Southeast Asian settlers brought Asian crops with them when they settled in Africa. ... this settlement extended to the Comoros." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Austronesian peoples", "url": "https://en.wikipedia.org/wiki/Austronesian_peoples" }
+  ],
+  "lines": [
+    [[115, -3, 650], [105.5, -6.5, 665], [92, -4, 688], [78, -2, 710], [62, -5, 733], [50, -9.5, 755], [43.6, -11.8, 770], [48.5, -15.5, 800]]
+  ]
+}

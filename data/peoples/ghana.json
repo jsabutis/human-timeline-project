@@ -1,0 +1,17 @@
+{
+  "name": "Early Ghana",
+  "group": "west-africa",
+  "certainty": "approximate",
+  "same": ["Ghana Empire"],
+  "desc": "The Soninke kingdom that Arabic writers called Ghana and oral tradition calls Wagadu, in the African Sahel. Its trade centered on gold moving between the River Niger and North Africa.",
+  "sources": [
+    { "title": "The Encyclopedia of Empire: Ghana, Empire of (2016)", "url": "https://doi.org/10.1002/9781118455074.wbeoe343", "gives": [400, 1150], "read": "abstract", "says": "The Empire of Ghana (as described by Moslem chroniclers) or Wagadu (as referred to in oral tradition) evolved in the African Sahel between c.400 and 1150" },
+    { "title": "Oxford Research Encyclopedia of African History: The Empire of Ghana (2019)", "url": "https://doi.org/10.1093/acrefore/9780190277734.013.396", "read": "abstract", "says": "the Empire of Ghana became equated with the Soninké people’s legend of Wagadu ... little is known with certainty about the Empire of Ghana." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Ghana Empire", "url": "https://en.wikipedia.org/wiki/Ghana_Empire" }
+  ],
+  "phases": [
+    { "from": 400, "to": 792, "shape": [[-12, 16.8], [-8.8, 17.8], [-5.6, 17], [-5.2, 15.4], [-7.6, 14.2], [-10.8, 14.4], [-12.4, 15.4]] }
+  ]
+}

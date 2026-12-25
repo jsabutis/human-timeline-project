@@ -1,0 +1,11 @@
+{
+  "year": 1953,
+  "label": "DNA Structure Discovered",
+  "tier": "major",
+  "desc": "James Watson and Francis Crick publish the double helix structure of DNA, helped by X-ray images from Rosalind Franklin and Maurice Wilkins. Their paper points to a way genetic material could copy itself.",
+  "sources": [
+    { "title": "National Human Genome Research Institute: 1953, DNA Double Helix", "url": "https://www.genome.gov/25520255/online-education-kit-1953-dna-double-helix", "gives": [1953], "read": "page", "says": "1953: DNA Double Helix ... X-ray diffraction patterns, obtained by Rosalind Franklin and Maurice Wilkins, revealed great symmetry and consistency in the structure of DNA and gave important clues about its dimensions. ... the specific pairing we have postulated immediately suggests a possible copying mechanism for the genetic material." },
+    { "title": "National Library of Medicine: Rosalind Franklin, The DNA Riddle", "url": "https://profiles.nlm.nih.gov/spotlight/kr/feature/dna", "read": "page", "says": "James Watson and Francis Crick at Cambridge University's Cavendish Laboratory had meanwhile been taking the other way round, attempting to build a model of DNA" }
+  ],
+  "checked": "2026-12-23"
+}

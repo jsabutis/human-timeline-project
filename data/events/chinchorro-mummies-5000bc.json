@@ -1,0 +1,16 @@
+{
+  "year": -5000,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Chinchorro Mummies",
+  "tier": "major",
+  "desc": "The Chinchorro, fishing people of the Atacama coast in what is now northern Chile and southern Peru, begin to preserve their dead by about 5000 BC. They removed organs, reinforced bodies with sticks and coated faces with clay. In time they painted their dead and gave them wigs, at every age. Smoke-dried burials in southern China and Southeast Asia are older still.",
+  "sources": [
+    { "title": "Proceedings of the National Academy of Sciences: Earliest evidence of smoke-dried mummification: More than 10,000 years ago in southern China and Southeast Asia (2025)", "url": "https://doi.org/10.1073/pnas.2515103122", "gives": [-5000], "read": "full", "says": "The oldest of these burials predate the mummification associated with the Chinchorro culture (7,000 cal. BP, northern Chile) ... from around 7,000 cal. BP, although the practice apparently was abandoned around 3,700 cal. BP (43). The earliest Chinchorro mummies are those of children whose bodies were desiccated in the arid climatic conditions after their viscera and brains were removed and their legs, arms, and trunks reinforced with sticks. Their faces were coated with a thin layer of clay" },
+    { "title": "UNESCO World Heritage List: Settlement and Artificial Mummification of the Chinchorro Culture in the Arica and Parinacota Region", "url": "https://whc.unesco.org/en/list/1634", "read": "page", "says": "a culture of marine hunter-gatherers" },
+    { "title": "Cambridge Archaeological Journal: The Artistic Nature of the Chinchorro Mummies and the Archaeology of Grief (2025)", "url": "https://doi.org/10.1017/s095977432510022x", "read": "full", "says": "the decorating of the dead (painting, adding wigs, facial mask, etc.) became increasingly lavish and applied to all age categories" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Chinchorro mummies", "url": "https://en.wikipedia.org/wiki/Chinchorro_mummies" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,31 @@
+{
+  "year": 1756,
+  "label": "Seven Years' War",
+  "tier": "major",
+  "desc": "A set of connected wars from 1756 to 1763 in Europe, with fighting in North America from 1754, sometimes called the first global war. France gave up its territories in mainland North America, and Britain also won victories in India.",
+  "sources": [
+    {
+      "title": "The Encyclopedia of War: Seven Years' War (1756 to 1763) (2011)",
+      "url": "https://doi.org/10.1002/9781444338232.wbeow567",
+      "gives": [
+        1756,
+        1763
+      ],
+      "read": "abstract",
+      "says": "The Seven Years' War was an amalgam of connected regional conflicts — in North America from 1754 to 1760, and Europe from 1756 to 1763 — whose geographical reach may qualify it as the first global war."
+    },
+    {
+      "title": "US Office of the Historian: Treaty of Paris, 1763",
+      "url": "https://history.state.gov/milestones/1750-1775/treaty-of-paris",
+      "read": "page",
+      "says": "In the terms of the treaty, France gave up all its territories in mainland North America"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Seven Years’ War",
+      "url": "https://en.wikipedia.org/wiki/Seven_Years%27_War"
+    }
+  ],
+  "checked": "2026-12-23"
+}

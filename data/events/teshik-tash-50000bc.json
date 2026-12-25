@@ -1,0 +1,17 @@
+{
+  "year": -50000,
+  "when": { "kind": "unknown", "method": "unstated", "certainty": "approximate" },
+  "label": "Teshik-Tash child",
+  "tier": "minor",
+  "desc": "Remains of a child were found in 1938 in Teshik-Tash Cave in southeastern Uzbekistan, along with Mousterian artifacts. It has been considered a Neanderthal since its discovery, and a 2008 study called that attribution less certain than assumed. DNA from the remains found in Uzbekistan falls within Neanderthal variation, and a 2012 study of the frontal bone placed the child close to other Neanderthal children.",
+  "remains": { "kind": "neanderthal", "by": "dna", "site": "Teshik-Tash Cave, Uzbekistan", "at": [67.2, 38], "found": 1938, "part": "Remains of a child", "with": "Mousterian artifacts" },
+  "sources": [
+    { "title": "American Journal of Physical Anthropology: Is Central Asia the eastern outpost of the Neandertal range? A reassessment of the Teshik-Tash child (2008)", "url": "https://doi.org/10.1002/ajpa.20897", "read": "abstract", "says": "Since its discovery in southeastern Uzbekistan in 1938, the Teshik-Tash child has been considered a Neandertal. ... making its Neandertal attribution less certain than previously assumed." },
+    { "title": "American Journal of Physical Anthropology: The Mousterian child from Teshik-Tash is a Neanderthal: A geometric morphometric study of the frontal bone (2012)", "url": "https://doi.org/10.1002/ajpa.22133", "read": "abstract", "says": "subadult hominin remains and Mousterian artifacts were discovered in the Teshik-Tash cave in South Uzbekistan ... We find that the morphology of the frontal bone places the Teshik-Tash child close to other Neanderthal children ... genetic data showing that Teshik-Tash carried mtDNA of the Neanderthal type" },
+    { "title": "Nature: Neanderthals in central Asia and Siberia (2007)", "url": "https://doi.org/10.1038/nature06193", "read": "abstract", "says": "we determined mitochondrial DNA (mtDNA) sequences from hominid remains found in Uzbekistan and in the Altai region of southern Siberia. Here we show that the DNA sequences from these fossils fall within the European Neanderthal mtDNA variation." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Teshik-Tash 1", "url": "https://en.wikipedia.org/wiki/Teshik-Tash_1" }
+  ],
+  "checked": "2026-12-24"
+}

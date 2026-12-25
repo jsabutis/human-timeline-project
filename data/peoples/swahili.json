@@ -1,0 +1,16 @@
+{
+  "name": "Swahili city-states",
+  "group": "south-africa",
+  "certainty": "approximate",
+  "desc": "Largely self-governing port towns such as Kilwa and Manda, which joined Africa to the trade of the Indian Ocean. Ancient DNA shows many townspeople had both African and Persian ancestors.",
+  "sources": [
+    { "title": "Nature: Entwined African and Asian genetic roots of medieval peoples of the Swahili coast (2023)", "url": "https://doi.org/10.1038/s41586-023-05754-w", "gives": [600, 1600], "read": "full", "says": "The medieval and early modern Swahili culture of eastern Africa from the seventh century ad ... The medieval largely autonomous towns and polities known as the Swahili states ... The political and administrative independence of Swahili towns diminished in the sixteenth century" },
+    { "title": "UNESCO World Heritage List: Ruins of Kilwa Kisiwani and Ruins of Songo Mnara", "url": "https://whc.unesco.org/en/list/144", "read": "page", "says": "From the 13th to the 16th century, the merchants of Kilwa dealt in gold, silver, pearls" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Swahili city-states", "url": "https://en.wikipedia.org/wiki/Swahili_city-states" }
+  ],
+  "phases": [
+    { "from": 750, "to": 1600, "shape": [[41.4, -1], [42.8, -0.8], [40.6, -3], [40, -5], [40, -8], [40.9, -11], [40.7, -15], [40, -15.4], [39.8, -11], [38.8, -8.4], [38.6, -5.4], [39.4, -3.4]] }
+  ]
+}

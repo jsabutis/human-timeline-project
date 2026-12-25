@@ -1,0 +1,16 @@
+{
+  "name": "Yangshao",
+  "group": "east-asia",
+  "certainty": "good",
+  "desc": "Millet farmers of the middle Yellow River in China, known for painted pottery. Ancient DNA shows the culture spread as its people moved, not only as ideas passed along.",
+  "sources": [
+    { "title": "Frontiers in Earth Science: Agriculture, the Environment, and Social Complexity From the Early to Late Yangshao Periods (5000-3000 BC): Insights From Macro-Botanical Remains in North-Central China (2021)", "url": "https://doi.org/10.3389/feart.2021.662391", "gives": [-5000, -3000], "read": "abstract", "says": "In northern China, the Yangshao cultural period (5000–3000 BC) was a critical timespan" },
+    { "title": "BMC Biology: The demic expansion of Yangshao culture inferred from ancient human genomes (2025)", "url": "https://doi.org/10.1186/s12915-025-02286-9", "gives": [-5000, -3000], "read": "full", "says": "Dating from 7000 to 5000 years ago, the Yangshao culture is one of the most influential archaeological cultures in Neolithic China." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Yangshao culture", "url": "https://en.wikipedia.org/wiki/Yangshao_culture" }
+  ],
+  "phases": [
+    { "from": -5000, "to": -3000, "shape": [[105.4, 35.6], [109, 37.4], [112.4, 38], [114.6, 36.4], [114.2, 34], [111, 33.2], [106.6, 34]] }
+  ]
+}

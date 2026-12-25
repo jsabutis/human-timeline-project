@@ -1,0 +1,18 @@
+{
+  "name": "First farmers into Europe",
+  "kind": "people",
+  "certainty": "good",
+  "desc": "Farming families with roots in Anatolia and the Aegean spread into central Europe and along the Mediterranean. Farming reached Britain about 4000 BC, a millennium after it appeared on the nearby mainland.",
+  "sources": [
+    { "title": "Nature: Early contact between late farming and pastoralist societies in southeastern Europe (2023)", "url": "https://doi.org/10.1038/s41586-023-06334-8", "gives": [-7000, null], "read": "full", "says": "the spread of farming and a sedentary lifestyle starting around 7000-6000 BC" },
+    { "title": "Nature Ecology & Evolution: Ancient genomes indicate population replacement in Early Neolithic Britain (2019)", "url": "https://doi.org/10.1038/s41559-019-0871-9", "gives": [null, -4000], "read": "full", "says": "Neolithic cultures first appear in Britain circa 4000 BC, a millennium after they appeared in adjacent areas of continental Europe." },
+    { "title": "Proceedings of the National Academy of Sciences: Early farmers from across Europe directly descended from Neolithic Aegeans (2016)", "url": "https://doi.org/10.1073/pnas.1523951113", "read": "abstract", "says": "Our study demonstrates a direct genetic link between Mediterranean and Central European early farmers and those of Greece and Anatolia" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Early European Farmers", "url": "https://en.wikipedia.org/wiki/Early_European_Farmers" }
+  ],
+  "lines": [
+    [[32.8, 37.7, -7000], [27.5, 39, -6800], [22.5, 39.6, -6500], [21.5, 43, -6100], [19, 47, -5600], [14, 48.8, -5400], [7, 50.9, -5200], [2, 49, -4900], [-1.5, 52, -4000]],
+    [[22.5, 39.6, -6500], [19.8, 40, -6300], [16.5, 43.2, -6000], [12, 41.5, -5800], [8.5, 44, -5700], [3, 43, -5600], [-1, 38.5, -5500], [-8.5, 39.5, -5400]]
+  ]
+}

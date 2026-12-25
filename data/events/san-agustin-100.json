@@ -1,0 +1,10 @@
+{
+  "year": 100,
+  "label": "San Agustín",
+  "tier": "minor",
+  "desc": "In the highlands of Colombia stands the largest group of religious monuments and megalithic sculptures in South America. A northern Andean culture that flourished from the 1st to the 8th century carved its gods and mythical animals in stone, in styles from abstract to realist.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: San Agustín Archaeological Park", "url": "https://whc.unesco.org/en/list/744", "gives": [1, 800], "read": "page", "says": "The largest group of religious monuments and megalithic sculptures in South America stands in a wild, spectacular landscape. ... a northern Andean culture that flourished from the 1st to the 8th century." }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,11 @@
+{
+  "year": 1903,
+  "label": "First Airplane Flight",
+  "tier": "major",
+  "desc": "On 17 December 1903 Orville Wright flies a powered airplane for 12 seconds and about 36 metres at Kitty Hawk, North Carolina. Within 66 years, humans walk on the Moon.",
+  "sources": [
+    { "title": "National Air and Space Museum: 1903 Wright Flyer", "url": "https://airandspace.si.edu/collection-objects/1903-wright-flyer/nasm_A19610048000", "gives": [1903], "read": "page", "says": "the Wrights' first powered airplane flew at Kitty Hawk, North Carolina, on December 17, 1903, making a 12-second flight, traveling 36 m (120 ft), with Orville piloting." },
+    { "title": "National Air and Space Museum: Apollo 11, The Moon Landing", "url": "https://airandspace.si.edu/explore/stories/apollo-11-moon-landing", "read": "page", "says": "On July 20, 1969, humans walked on the Moon for the first time." }
+  ],
+  "checked": "2026-12-23"
+}

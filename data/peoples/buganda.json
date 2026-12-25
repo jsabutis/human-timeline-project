@@ -1,0 +1,19 @@
+{
+  "name": "Buganda",
+  "group": "south-africa",
+  "certainty": "approximate",
+  "desc": "Kingdom of the Baganda on the shore of Lake Victoria, an important and powerful state in the 1800s. It was abolished in 1966 and restored in 1993, and it still has its own king, the Kabaka.",
+  "sources": [
+    { "title": "Buganda Kingdom: History and Butikkiro", "url": "https://www.buganda.or.ug/history", "gives": [1350, 2026], "read": "page", "says": "through periods of colonialism, political upheaval, and restoration. ... As Buganda advances into the 21st century ... became an important and powerful state during the 19th century. Established in the late 14th century along the shore of Lake Victoria" },
+    { "title": "UNESCO World Heritage List: Tombs of Buganda Kings at Kasubi", "url": "https://whc.unesco.org/en/list/1022", "read": "page", "says": "the former palace of the Kabakas of Buganda, built in 1882 and converted into the royal burial ground in 1884." },
+    { "title": "Buganda Kingdom: Kabaka", "url": "https://www.buganda.or.ug/kabaka", "read": "page", "says": "Kabaka Mutebi II was enthroned on 31st July 1993 ... His coronation marked the restoration of the Buganda Kingdom, which had been abolished in 1966." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Buganda", "url": "https://en.wikipedia.org/wiki/Buganda" }
+  ],
+  "phases": [
+    { "from": 1350, "to": 1699, "shape": [[32, 0.8], [33, 0.7], [33, 0.1], [32.2, -0.1]] },
+    { "from": 1700, "to": 1900, "shape": [[31.2, 0.8], [32.4, 1.4], [33.3, 0.7], [33.2, 0.1], [31.8, -0.9], [31.1, -0.4]] },
+    { "from": 1993, "to": 2026, "shape": [[31.2, 0.8], [32.4, 1.4], [33.3, 0.7], [33.2, 0.1], [31.8, -0.9], [31.1, -0.4]] }
+  ]
+}

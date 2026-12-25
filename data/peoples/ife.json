@@ -1,0 +1,16 @@
+{
+  "name": "Ife",
+  "group": "west-africa",
+  "certainty": "approximate",
+  "desc": "The sacred Yoruba city, famous for its elaborate brass and terracotta heads and for glass beads. Its glass workshop at Igbo Olokun may be one of the earliest known in West Africa.",
+  "sources": [
+    { "title": "Antiquity: Ile-Ife and Igbo Olokun in the history of glass in West Africa (2017)", "url": "https://doi.org/10.15184/aqy.2017.80", "gives": [1000, 1500], "read": "abstract", "says": "preliminary dating of the site, which puts the main timing of glass-working between the eleventh and fifteenth centuries AD. ... Igbo Olokun may represent one of the earliest known glass-production workshops in West Africa." },
+    { "title": "Proceedings of the National Academy of Sciences: Early archaeological evidence of wheat and cotton from medieval Ile-Ife, Nigeria (2024)", "url": "https://doi.org/10.1073/pnas.2403256121", "read": "full", "says": "the medieval urban center of Ile-Ife, southwestern Nigeria, best known for its famous artworks. ... Ife’s elaborate medieval terracotta and brass statuary have long attracted the attention of European researchers" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Ifẹ", "url": "https://en.wikipedia.org/wiki/If%E1%BA%B9" }
+  ],
+  "phases": [
+    { "from": 1000, "to": 1420, "shape": [[3.7, 7.9], [4.9, 8.2], [5.6, 7.4], [5, 6.8], [3.8, 6.9]] }
+  ]
+}

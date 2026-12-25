@@ -1,0 +1,14 @@
+{
+  "year": -1274,
+  "label": "Battle of Kadesh",
+  "tier": "minor",
+  "desc": "About 1274 BC Egypt under Ramesses II fought the Hittites at Kadesh. It is one of the most famous battles of the ancient world, though it decided far less than is often thought. Ramesses later made a treaty with the Hittite king Hattusili III, the oldest peace treaty known.",
+  "sources": [
+    { "title": "The Encyclopedia of Ancient History: Qadesh, battle of (2012)", "url": "https://doi.org/10.1002/9781444338386.wbeah15339", "gives": [-1274], "read": "abstract", "says": "The Battle of Qadesh (c. 1274 BCE) is without doubt one of the most famous battles that took place in the ancient world, although it was by no means as decisive an affair as is generally thought." },
+    { "title": "United Nations Gifts: Replica of Peace Treaty between Hattusilis and Ramses II", "url": "https://www.un.org/ungifts/replica-peace-treaty-between-hattusilis-and-ramses-ii", "read": "page", "says": "This Kadesh Peace Treaty is a copper replica of the original which is the oldest known peace treaty. The original clay tablet treaty, dated 1269 BC, was signed by Hattusilli III, King of the Hittites, and Ramses, Pharaoh of the Egyptians." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Egyptian and Hittite peace treaty", "url": "https://en.wikipedia.org/wiki/Egyptian%E2%80%93Hittite_peace_treaty" }
+  ],
+  "checked": "2026-12-23"
+}

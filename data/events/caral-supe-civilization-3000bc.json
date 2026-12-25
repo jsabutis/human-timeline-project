@@ -1,0 +1,15 @@
+{
+  "year": -3000,
+  "when": { "from": -3000, "to": -1800, "kind": "span", "method": "radiocarbon", "certainty": "good" },
+  "label": "Caral-Supe Civilization",
+  "tier": "major",
+  "desc": "Large towns with monumental buildings rise in the river valleys of coastal Peru, the oldest known civilisation in the Americas. More than 20 large early sites, all without pottery, stand in four neighbouring valleys. It is also called Norte Chico.",
+  "sources": [
+    { "title": "Nature: Dating the Late Archaic occupation of the Norte Chico region in Peru (2004)", "url": "https://doi.org/10.1038/nature03146", "gives": [-3000, -1800], "read": "abstract", "says": "consists of four adjacent river valleys ... more than 20 large, early sites. ... large-scale monumental architecture, extensive residential architecture and a lack of ceramics. ... a major cultural complex in this region during the Late Archaic period between 3000 and 1800 calibrated calendar years bc." },
+    { "title": "UNESCO World Heritage List: Sacred City of Caral-Supe", "url": "https://whc.unesco.org/en/list/1269", "read": "page", "says": "It dates back to the Late Archaic Period of the Central Andes and is the oldest centre of civilization in the Americas." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Caral Supe civilization", "url": "https://en.wikipedia.org/wiki/Caral%E2%80%93Supe_civilization" }
+  ],
+  "checked": "2026-12-23"
+}

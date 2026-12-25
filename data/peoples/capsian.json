@@ -1,0 +1,15 @@
+{
+  "name": "Capsian",
+  "group": "north-africa",
+  "certainty": "approximate",
+  "desc": "Foragers of Tunisia and Algeria who left great mounds of snail shells and ash beside their camps. They were among the last people of the region to live without farming.",
+  "sources": [
+    { "title": "Environmental Archaeology: Changing Plant-based Subsistence Practices among Early and Middle Holocene Communities in Eastern Maghreb (2020)", "url": "https://doi.org/10.1080/14614103.2020.1829298", "gives": [-8050, -5550], "read": "abstract", "says": "Capsian populations from around 10000–7500 cal BP were among the last foragers in the region. Capsian sites are known as escargotières (land shell middens), and locally called rammadiyat (meaning ashy mound)." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Capsian", "url": "https://en.wikipedia.org/wiki/Capsian_culture" }
+  ],
+  "phases": [
+    { "from": -8050, "to": -5550, "shape": [[3, 36.2], [6.4, 36.6], [9.8, 36], [10.2, 34.2], [8, 33.4], [4.6, 34.4]] }
+  ]
+}

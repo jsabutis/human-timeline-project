@@ -1,0 +1,23 @@
+name: Add a people, place or event
+description: Something is missing
+labels: [data]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: What is missing?
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: When and where?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Your sources
+      description: Links or full citations. A people needs two.
+    validations:
+      required: true

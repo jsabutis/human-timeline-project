@@ -1,0 +1,11 @@
+{
+  "year": 1776,
+  "label": "American Independence",
+  "tier": "major",
+  "desc": "The thirteen colonies declared independence from Britain, and Congress adopted the Declaration on 4 July 1776. It held that all men are created equal, with rights to life, liberty and the pursuit of happiness.",
+  "sources": [
+    { "title": "US National Archives: Declaration of Independence, a transcription", "url": "https://www.archives.gov/founding-docs/declaration-transcript", "gives": [1776], "read": "page", "says": "In Congress, July 4, 1776 The unanimous Declaration of the thirteen united States of America ... We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness." },
+    { "title": "US Office of the Historian: The Declaration of Independence, 1776", "url": "https://history.state.gov/milestones/1776-1783/declaration", "gives": [1776], "read": "page", "says": "The Declaration of Independence, 1776 ... Congress adopted the final text of the Declaration of Independence on July 4." }
+  ],
+  "checked": "2026-12-23"
+}

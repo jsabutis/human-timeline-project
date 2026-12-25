@@ -1,0 +1,18 @@
+{
+  "name": "Lapita voyages",
+  "kind": "people",
+  "certainty": "good",
+  "desc": "Makers of finely stamped Lapita pottery sailed from the Bismarck Islands to lands no one had lived on before. They reached Vanuatu, Fiji and Tonga within a few centuries.",
+  "sources": [
+    { "title": "Archaeology in Oceania: Dating the appearance of Lapita pottery in the Bismarck Archipelago and its dispersal to Remote Oceania (2012)", "url": "https://doi.org/10.1002/j.1834-4453.2012.tb00113.x", "gives": [-1520, null], "read": "abstract", "says": "the emergence of Lapita on Mussau at 3470–3250 cal BP and in the rest of the Bismarck Archipelago at 3360–3240 cal BP. After a period of 130–290 years, Lapita dispersed to Vanuatu by 3250–3100 cal BP and to Fiji by 3130–3010 cal BP." },
+    { "title": "Archaeology in Oceania: A radiocarbon chronology for the Eastern Lapita frontier in Tonga (1999)", "url": "https://doi.org/10.1002/j.1834-4453.1999.tb00429.x", "gives": [null, -900], "read": "abstract", "says": "These dates indicate an initial Lapita settlement beginning no earlier than 2850 cal BP" },
+    { "title": "Nature: Genomic insights into the peopling of the Southwest Pacific (2016)", "url": "https://doi.org/10.1038/nature19844", "read": "full", "says": "The appearance of people associated with the Lapita culture in the South Pacific around 3,000 years ago marked the beginning of the last major human dispersal to unpopulated lands." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Lapita culture", "url": "https://en.wikipedia.org/wiki/Lapita_culture" }
+  ],
+  "lines": [
+    [[150, -3.5, -1520], [155, -6.5, -1260], [161, -9.8, -1156], [167.5, -15.5, -1083], [178, -17.8, -1000], [-175.2, -21.1, -933], [-172, -13.8, -900]],
+    [[167.5, -15.5, -1083], [165, -21, -1000]]
+  ]
+}

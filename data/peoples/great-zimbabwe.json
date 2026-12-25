@@ -1,0 +1,16 @@
+{
+  "name": "Great Zimbabwe",
+  "group": "south-africa",
+  "certainty": "good",
+  "desc": "A stone city of the ancestors of the Shona and a trading centre from about the 11th to the 15th century. The walls of its Great Enclosure, from the 1300s, were built without mortar and stand over 9.7 metres high in places.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Great Zimbabwe National Monument", "url": "https://whc.unesco.org/en/list/364", "gives": [1000, 1500], "read": "page", "says": "are a unique testimony to the Bantu civilization of the Shona between the 11th and 15th centuries. The city, which covers an area of nearly 80 ha, was an important trading centre" },
+    { "title": "National Geographic Education: Great Zimbabwe", "url": "https://education.nationalgeographic.org/resource/great-zimbabwe/", "read": "page", "says": "The Great Enclosure is a walled, circular area below the Hill Complex dating to the 14th century. The walls are over 9.7 meters (32 feet) high in places ... The walls were built without mortar" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Great Zimbabwe", "url": "https://en.wikipedia.org/wiki/Great_Zimbabwe" }
+  ],
+  "phases": [
+    { "from": 1100, "to": 1450, "shape": [[29.4, -18.6], [31.6, -18.4], [32.6, -19.8], [32, -21.4], [30.2, -21.4], [29, -20.2]] }
+  ]
+}

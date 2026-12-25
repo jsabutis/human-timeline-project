@@ -1,0 +1,12 @@
+{
+  "year": -49200,
+  "when": { "to": -49200, "kind": "minimum", "method": "uranium-series", "certainty": "good" },
+  "label": "Leang Karampuang",
+  "tier": "major",
+  "desc": "A painting in Leang Karampuang cave, Sulawesi, shows humanlike figures interacting with a pig and is at least 51,200 years old. When it was reported in 2024, it was the oldest known surviving example of representational art and of storytelling in pictures.",
+  "sources": [
+    { "title": "Nature: Narrative cave art in Indonesia by 51,200 years ago (2024)", "url": "https://doi.org/10.1038/s41586-024-07541-7", "gives": [-49200], "read": "full", "says": "Painted at least 51,200 years ago, this narrative composition, which depicts human-like figures interacting with a pig, is now the earliest known surviving example of representational art, and visual storytelling, in the world" },
+    { "title": "Archaeology in Oceania: A World Apart: A Review of the Pleistocene Human Occupation of Sulawesi (2026)", "url": "https://doi.org/10.1002/arco.70036", "gives": [-49200], "read": "abstract", "says": "a narrative cave art scene with a minimum age of 51.2 ka in Maros–Pangkep" }
+  ],
+  "checked": "2026-12-23"
+}

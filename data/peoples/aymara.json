@@ -1,0 +1,18 @@
+{
+  "name": "Aymara kingdoms",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "Kingdoms such as the Lupaca, Colla and Pacajes that rose around Lake Titicaca after Tiwanaku broke up, and used hundreds of hilltop forts. The Inca conquered them in the 1400s.",
+  "estimate": true,
+  "sources": [
+    { "title": "Latin American Antiquity: Pucara Hilltop Settlements in the Lupaca and Pacajes Territories, Southern Andean Altiplano, during the Late Intermediate Period (AD 1000 to 1450) (2023)", "url": "https://doi.org/10.1017/laq.2023.9", "read": "abstract", "says": "Late Intermediate Period (AD 1000–1450) ... the territory of the Colla Aymara chieftaincy east of Lake Titicaca ... the territories of the Lupacas and the Pacajes ... analysis of 295 pucaras" },
+    { "title": "PLOS ONE: The genetic history of indigenous populations of the Peruvian and Bolivian Altiplano: the legacy of the Uros (2013)", "url": "https://doi.org/10.1371/journal.pone.0073006", "read": "abstract", "says": "By the time of the arrival of Spaniards, Aymara and Quechua languages were predominant on the Altiplano under the rule of the Incas" },
+    { "title": "Pueblos Originarios: Aymara", "url": "https://pueblosoriginarios.com/sur/andina/aymara/aymara.html", "read": "page", "says": "Los señoríos aymaras surgieron luego de la desintegración de la cultura Tiwanaku (siglo XII) ... A mediados del siglo XV fueron conquistados por los Incas" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Aymara lordships", "url": "https://en.wikipedia.org/wiki/Aymara_kingdoms" }
+  ],
+  "phases": [
+    { "from": 1150, "to": 1477, "shape": [[-71.2, -14.6], [-69.4, -14.4], [-67.6, -16.4], [-66.4, -18.6], [-67, -20.4], [-68.6, -19.6], [-69.6, -17.6], [-71, -16.2]] }
+  ]
+}

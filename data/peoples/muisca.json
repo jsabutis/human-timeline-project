@@ -1,0 +1,15 @@
+{
+  "name": "Muisca",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "Chibcha speaking communities of the high plateau around today’s Bogotá, who lived mostly by farming and made gold offerings. The Spanish arrived in 1536.",
+  "sources": [
+    { "title": "Archaeological and Anthropological Sciences: Many hands, shared rituals: communal involvement in the Muisca gold offerings of Divino Niño (Colombia) (2026)", "url": "https://doi.org/10.1007/s12520-026-02583-6", "gives": [800, 1600], "read": "full", "says": "The Muisca were a range of Chibcha-speaking communities that inhabited the Eastern Cordillera of the Colombian Andes (predominantly the current departments of Cundinamarca and Boyacá), from ca. 800 AD until after the arrival of the Spaniards in 1536 ... Both types of ceramic paste were commonly used in the Sabana de Bogotá in the Late Muisca period (1000–1600 CE" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Muisca", "url": "https://en.wikipedia.org/wiki/Muisca" }
+  ],
+  "phases": [
+    { "from": 800, "to": 1540, "shape": [[-74.6, 4.2], [-73.8, 4], [-72.7, 5.6], [-72.8, 6.4], [-73.6, 6.3], [-74.6, 5]] }
+  ]
+}

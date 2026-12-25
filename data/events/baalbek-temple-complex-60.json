@@ -1,0 +1,15 @@
+{
+  "year": 60,
+  "label": "Baalbek Temple Complex",
+  "tier": "minor",
+  "desc": "The sanctuary of Jupiter at Baalbek, in Lebanon, was more or less completed under the emperor Nero, who reigned from 54 to 68. Its Temple of Jupiter stands on a podium of huge stones, and quarries around the town have been studied alongside it.",
+  "sources": [
+    { "title": "Livius: Heliopolis (Baalbek)", "url": "https://www.livius.org/articles/place/heliopolis-baalbek/", "gives": [54, 68], "read": "page", "says": "The sanctuary itself was more or less completed during the reign of the emperor Nero (r.54-68)." },
+    { "title": "Journal of Eastern Mediterranean Archaeology and Heritage Studies: The Megalithic Quarry of Baalbek: Sector III the Megaliths of Ḥajjar al-Ḥibla (2015)", "url": "https://doi.org/10.5325/jeasmedarcherstu.3.4.0313", "read": "abstract", "says": "While the focus was the megalithic podium in the Temple of Jupiter, this led to the documentation of the quarry and a general survey of all the other stone quarries around Baalbek." },
+    { "title": "UNESCO World Heritage List: Baalbek", "url": "https://whc.unesco.org/en/list/294", "read": "page", "says": "Baalbek, with its colossal structures, is one of the finest examples of Imperial Roman architecture at its apogee." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Baalbek Stones", "url": "https://en.wikipedia.org/wiki/Baalbek_Stones" }
+  ],
+  "checked": "2026-12-23"
+}

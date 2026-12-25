@@ -1,0 +1,32 @@
+{
+  "year": 1000,
+  "when": {
+    "kind": "span",
+    "from": 1000,
+    "to": 1300,
+    "method": "unstated",
+    "certainty": "good"
+  },
+  "label": "Bagan",
+  "tier": "minor",
+  "desc": "A sacred city on the Ayeyarwady River in Myanmar that was the capital of a regional empire from the 11th to the 13th centuries. Its temples, stupas, monasteries and places of pilgrimage bear witness to the religious devotion of an early Buddhist empire.",
+  "sources": [
+    {
+      "title": "UNESCO World Heritage List: Bagan",
+      "url": "https://whc.unesco.org/en/list/1588",
+      "says": "The property bears spectacular testimony to the peak of Bagan civilization (11th -13th centuries CE), when the site was the capital of a regional empire. This ensemble of monumental architecture reflects the strength of religious devotion of an early Buddhist empire.",
+      "read": "page",
+      "gives": [
+        1000,
+        1300
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Bagan",
+      "url": "https://en.wikipedia.org/wiki/Bagan"
+    }
+  ],
+  "checked": "2026-12-23"
+}

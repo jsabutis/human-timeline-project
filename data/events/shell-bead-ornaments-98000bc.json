@@ -1,0 +1,12 @@
+{
+  "year": -98000,
+  "when": { "from": -133000, "to": -98000, "kind": "range", "method": "unstated", "certainty": "approximate" },
+  "label": "Shell Bead Ornaments",
+  "tier": "minor",
+  "desc": "Perforated sea snail shells from Skhul in Israel, dated to 100,000 to 135,000 years ago, show that people were already using beads. Beads from Bizmoune Cave in Morocco are at least 142,000 years old, older than the start of this ruler, and were described in 2021 as the oldest shell beads yet found. Such ornaments are among the earliest signs of symbolic behaviour.",
+  "sources": [
+    { "title": "Science: Middle Paleolithic shell beads in Israel and Algeria (2006)", "url": "https://doi.org/10.1126/science.1128139", "gives": [-133000, -98000], "read": "abstract", "says": "the shell bead comes from a layer containing 10 human fossils and dating to 100,000 to 135,000 years ago" },
+    { "title": "Science Advances: Early Middle Stone Age personal ornaments from Bizmoune Cave, Essaouira, Morocco (2021)", "url": "https://doi.org/10.1126/sciadv.abi8620", "read": "full", "says": "Many of the beads come as deposits dating to ≥142 thousand years, making them the oldest shell beads yet recovered." }
+  ],
+  "checked": "2026-12-23"
+}

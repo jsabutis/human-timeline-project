@@ -1,0 +1,16 @@
+{
+  "year": -10000,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Bhimbetka Rock Shelters",
+  "tier": "minor",
+  "desc": "Rock shelters in Madhya Pradesh, India, with paintings that appear to run from the Mesolithic into historical times. They show hunting, dancing and animals. Some date the oldest paintings far earlier, to more than 30,000 years ago. The year used here is our estimate for the start of the Mesolithic paintings.",
+  "estimate": true,
+  "sources": [
+    { "title": "UNESCO World Heritage List: Rock Shelters of Bhimbetka", "url": "https://whc.unesco.org/en/list/925", "read": "page", "says": "displaying paintings that appear to date from the Mesolithic Period right through to the historical period." },
+    { "title": "District Raisen, Government of Madhya Pradesh: Bhimbetka Rock Shelters", "url": "https://raisen.nic.in/en/tourist-place/bhimbetka-rock-shelters-unesco-world-heritage-site-of-prehistoric-art/", "read": "page", "says": "paintings that date back to the Paleolithic and Mesolithic periods (over 30,000 years old). These rock paintings vividly depict hunting scenes, dancing, animal figures" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Bhimbetka rock shelters", "url": "https://en.wikipedia.org/wiki/Bhimbetka_rock_shelters" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,15 @@
+{
+  "year": -1650,
+  "label": "Hittite Empire",
+  "tier": "major",
+  "desc": "A great power of the ancient world with its capital at Hattusa in Anatolia (modern Turkey), from about 1650 to 1200 BC. At its height it controlled much of Anatolia and northern Syria. After a long war with Egypt it made peace with Ramesses II in the oldest known peace treaty. Iron was probably first smelted in Anatolia, on a limited scale.",
+  "sources": [
+    { "title": "Nature: Severe multi-year drought coincident with Hittite collapse around 1198-1196 BC (2023)", "url": "https://doi.org/10.1038/s41586-022-05693-y", "gives": [-1650, -1200], "read": "full", "says": "with its capital at Hattusa, is recognized from both rich archaeological remains and textual sources as one of the major Old World powers of the Eastern Mediterranean and Near East between 1650 and 1200 bc . At its apex, the Hittite Empire maintained control over central, southern and southeastern Anatolia, the northern Levant and northern Syria" },
+    { "title": "United Nations Gifts: Replica of Peace Treaty between Hattusilis and Ramses II", "url": "https://www.un.org/ungifts/replica-peace-treaty-between-hattusilis-and-ramses-ii", "read": "page", "says": "This Kadesh Peace Treaty is a copper replica of the original which is the oldest known peace treaty. ... The treaty marked the end of a long war between the Hittite Empire and the Egyptians" },
+    { "title": "Journal of Archaeological Research: The innovation and adoption of iron in the ancient Near East (2019)", "url": "https://doi.org/10.1007/s10814-019-09129-6", "read": "abstract", "says": "Current evidence supports an Anatolian origin for extractive iron metallurgy on a limited scale sometime in the early 2nd millennium BC." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Hittites", "url": "https://en.wikipedia.org/wiki/Hittites" }
+  ],
+  "checked": "2026-12-23"
+}

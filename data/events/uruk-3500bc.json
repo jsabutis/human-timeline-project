@@ -1,0 +1,16 @@
+{
+  "year": -3500,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Uruk",
+  "tier": "major",
+  "desc": "A walled city of mud brick in Sumer, in what is now Iraq, already an important town in the fourth millennium BC. By about 3200 BC it covered some 250 hectares, and at its peak it had some 50,000 people. It became the most important city of Sumer in the Early Dynastic age.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: The Ahwar of Southern Iraq", "url": "https://whc.unesco.org/en/list/1481", "read": "page", "says": "The archaeological cities of Uruk and Ur and the Tell Eridu archaeological site form part of the remains of the Sumerian cities and settlements that developed in southern Mesopotamia between the 4th and the 3rd millennium BCE" },
+    { "title": "Livius: Uruk", "url": "https://www.livius.org/articles/place/uruk/", "gives": [-4000, -3000], "read": "page", "says": "Already an important town in the fourth millennium; in c.3200 BCE it measured some 250 hectares. ... essentially the most important city of Sumer in the Early Dynastic Age" },
+    { "title": "HISTORY: Mesopotamia", "url": "https://www.history.com/topics/ancient-middle-east/mesopotamia", "read": "page", "says": "Uruk was the first of these cities, dating back to around 3200 B.C. It was a walled, mud-brick metropolis ... At its peak, it had a population of some 50,000 citizens." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Uruk", "url": "https://en.wikipedia.org/wiki/Uruk" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Chumash",
+  "group": "north-america",
+  "certainty": "approximate",
+  "desc": "People of the Santa Barbara coast and the Channel Islands of California. Ancient DNA links the people living there about 7,400 years ago to the Chumash of recent times.",
+  "sources": [
+    { "title": "Nature: Genetic continuity and change among the Indigenous peoples of California (2023)", "url": "https://doi.org/10.1038/s41586-023-06771-5", "gives": [-5450, 2026], "read": "full", "says": "from 7,400 years BP to modern Chumash groups represented by individuals who lived around 200 years BP. ... participated in multiple engagements with several Chumash groups in Southern California" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Chumash people", "url": "https://en.wikipedia.org/wiki/Chumash_people" }
+  ],
+  "phases": [
+    { "from": -5400, "to": 2026, "shape": [[-121, 35.5], [-119.4, 35], [-118.6, 34.2], [-118.8, 33.9], [-120.4, 33.8], [-120.8, 34.6]] }
+  ]
+}

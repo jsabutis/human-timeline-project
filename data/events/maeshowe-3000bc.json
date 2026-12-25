@@ -1,0 +1,13 @@
+{
+  "year": -3000,
+  "label": "Maeshowe",
+  "tier": "minor",
+  "desc": "A Neolithic chambered cairn on Mainland Orkney, built around 5,000 years ago so that the setting sun around midwinter shines down the passage onto the back of the central chamber. Norsemen later broke into it and carved runic graffiti all over its walls.",
+  "sources": [
+    { "title": "Historic Environment Scotland: Maeshowe, history and stories", "url": "https://www.historicenvironment.scot/visit-a-place/places/maeshowe-chambered-cairn/history/", "gives": [-3000], "read": "page", "says": "Built around 5,000 years ago ... For the three weeks before and after the winter solstice (the shortest day of the year) the light of the setting sun shines straight down the passage and illuminates the back of the central chamber. ... by Norsemen who broke into the mound, no doubt curious as to what lay within. The Norse left a fascinating legacy: light-hearted runic graffiti carved all over Maeshowe’s walls." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Maeshowe", "url": "https://en.wikipedia.org/wiki/Maeshowe" }
+  ],
+  "checked": "2026-12-23"
+}

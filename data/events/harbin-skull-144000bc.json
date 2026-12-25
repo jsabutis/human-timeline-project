@@ -1,0 +1,18 @@
+{
+  "year": -144000,
+  "when": { "to": -144000, "kind": "minimum", "method": "uranium-series", "certainty": "good" },
+  "label": "Harbin skull",
+  "tier": "minor",
+  "desc": "A nearly complete skull reportedly found in 1933 during bridge building in Harbin, China. Its proteins, and separately mitochondrial DNA from dental calculus, the hardened plaque on teeth, point to a Denisovan population. It had been assigned to a new species, Homo longi, and uranium dating directly on the skull shows it is older than 146,000 years.",
+  "remains": { "kind": "denisovan", "by": "protein", "site": "Harbin, China", "at": [126.7, 45.8], "found": 1933, "part": "A nearly complete skull", "dated": "direct", "now": "Geoscience Museum of Hebei GEO University, Shijiazhuang, China" },
+  "sources": [
+    { "title": "Science: The proteome of the late Middle Pleistocene Harbin individual (2025)", "url": "https://doi.org/10.1126/science.adu9677", "gives": [-144000], "read": "abstract", "says": "we report 95 endogenous proteins retrieved from a nearly complete cranium from Harbin, China, dating to at least 146,000 years ago and previously assigned to a new species, Homo longi. This individual has three Denisovan-derived amino acid variants and clusters with Denisova 3, suggesting that the Harbin individual belongs to a Denisovan population." },
+    { "title": "Cell: Denisovan mitochondrial DNA from dental calculus of the >146,000-year-old Harbin cranium (2025)", "url": "https://doi.org/10.1016/j.cell.2025.05.040", "read": "abstract", "says": "mitochondrial DNA (mtDNA) could be isolated from dental calculus. The mtDNA falls within Denisovan mtDNA variation" },
+    { "title": "The Innovation: Massive cranium from Harbin in northeastern China establishes a new Middle Pleistocene human lineage (2021)", "url": "https://doi.org/10.1016/j.xinn.2021.100130", "read": "full", "says": "The Harbin human fossil is represented by a single cranium (HBSM2018-000018(A), housed in the Geoscience Museum of Hebei GEO University, Shijiazhuang, Hebei Province, China), which was reportedly discovered in 1933 during construction work when a bridge (Dongjiang Bridge) was built over the Songhua River in Harbin city" },
+    { "title": "The Innovation: Geochemical provenancing and direct dating of the Harbin archaic human cranium (2021)", "url": "https://doi.org/10.1016/j.xinn.2021.100131", "read": "abstract", "says": "U-series disequilibrium dating (n = 10) directly on the cranium suggests that the cranium is older than 146 ka" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Harbin cranium", "url": "https://en.wikipedia.org/wiki/Harbin_cranium" }
+  ],
+  "checked": "2026-12-24"
+}

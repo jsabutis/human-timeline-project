@@ -1,0 +1,163 @@
+@font-face {
+  font-family: 'Instrument';
+  src: url('/fonts/instrument-400_700-normal.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Plex Mono';
+  src: url('/fonts/plex-mono-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Plex Mono';
+  src: url('/fonts/plex-mono-500-normal.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+
+:root {
+  --ground: #fafaf8;
+  --ink: #111111;
+  --muted: #555555;
+  --line: #c9c9c6;
+  --accent: #c4211a;
+  --sans: 'Instrument', 'Helvetica Neue', Arial, sans-serif;
+  --mono: 'Plex Mono', ui-monospace, Menlo, monospace;
+  /* The outer margin also clears a notch when a phone lies on its side. */
+  --m: max(28px, env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-io: cubic-bezier(0.87, 0, 0.13, 1);
+  color-scheme: light;
+}
+@media (max-width: 699px) { :root { --m: max(16px, env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px)); } }
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: var(--ground); color: var(--ink); -webkit-text-size-adjust: 100%; }
+body {
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+a { color: inherit; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+::selection { background: var(--ink); color: var(--ground); }
+
+.sr-only {
+  position: absolute !important; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
+}
+.skip {
+  position: fixed; left: var(--m); top: 8px; z-index: 50;
+  background: var(--ink); color: var(--ground); padding: 8px 14px;
+  font: 500 13px/1 var(--mono); text-decoration: none;
+  min-height: 44px; display: flex; align-items: center;
+  translate: 0 -200%;
+}
+.skip:focus { translate: 0 0; }
+
+/* ── Header ─────────────────────────────────────────────────────────────── */
+.site-head {
+  position: fixed; inset: 0 0 auto 0; z-index: 20;
+  display: flex; justify-content: space-between; align-items: flex-start;
+  padding: 14px var(--m) 0;
+  pointer-events: none;
+}
+.site-head > * { pointer-events: auto; }
+.brand { text-decoration: none; display: block; padding: 4px 0; position: relative; }
+.brand .brand-name { transition: translate 0.4s var(--ease-out); }
+.brand::before {
+  content: ''; position: absolute; left: -12px; top: 6px; height: 16px; width: 2px;
+  background: var(--accent); scale: 1 0; transition: scale 0.4s var(--ease-out);
+}
+.brand:hover::before { scale: 1 1; }
+.brand:hover .brand-name { translate: 4px 0; }
+.brand b, .brand .brand-name {
+  display: block; font: 600 15px/1.1 var(--sans); letter-spacing: -0.01em;
+}
+/* The short name is read out at every size, so the link has one name everywhere. */
+.brand .brand-short { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; text-decoration: none; }
+.brand span:not(.brand-name) { display: block; font: 400 12px/1.4 var(--mono); color: var(--muted); margin-top: 3px; }
+.page-inner .site-head { position: absolute; }
+
+.nav { display: flex; gap: 4px; list-style: none; margin-right: -10px; }
+.nav a {
+  position: relative; display: flex; align-items: center; min-height: 44px; min-width: 44px; justify-content: center; padding: 0 10px;
+  font: 500 13px/1 var(--mono); text-decoration: none; letter-spacing: 0.02em;
+}
+.nav a span { display: inline-block; transition: translate 0.35s var(--ease-out); }
+/* The index needle: a red hairline that slides under the item */
+.nav a::after {
+  content: ''; position: absolute; left: 10px; right: 10px; bottom: 6px; height: 2px;
+  background: var(--accent); scale: 0 1; transform-origin: left;
+  transition: scale 0.45s var(--ease-out);
+}
+.nav a:hover::after, .nav a[aria-current='page']::after { scale: 1 1; }
+.nav a:hover span { translate: 0 -2px; }
+.nav a:active span { translate: 0 0; }
+
+/* The links and the short name share one line on a phone. The full name and dates stay for screen readers. */
+@media (max-width: 519px) {
+  .brand { min-height: 44px; min-width: 44px; display: flex; align-items: center; }
+  .brand .brand-short { position: static; width: auto; height: auto; overflow: visible; clip-path: none; font-size: 17px; }
+  .brand .brand-full, .brand span:not(.brand-name) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .nav { gap: 0; margin-right: -7px; }
+  .nav a { padding: 0 7px; }
+  .nav a::after { left: 7px; right: 7px; }
+}
+/* The smallest phones: five links still fit beside the name, set a size smaller. The map has no footer to hold one. */
+@media (max-width: 359px) {
+  .nav { margin-right: -2px; }
+  .nav a { padding: 0 2px; font-size: 12px; letter-spacing: 0; }
+  .nav a::after { left: 6px; right: 6px; }
+}
+
+/* ── Buttons: ink rises from the base ───────────────────────────────────── */
+.btn {
+  position: relative; overflow: hidden; isolation: isolate;
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 44px; min-width: 44px; padding: 0 14px;
+  border: 1px solid var(--ink); background: var(--ground);
+  font: 500 13px/1 var(--mono); text-decoration: none; white-space: nowrap;
+  transition: color 0.35s var(--ease-out);
+}
+.btn::before {
+  content: ''; position: absolute; inset: 0; z-index: -1; background: var(--ink);
+  scale: 1 0; transform-origin: bottom; transition: scale 0.4s var(--ease-out);
+}
+.btn:hover { color: var(--ground); }
+.btn:hover::before { scale: 1 1; }
+.btn:active { scale: 0.97; }
+.btn[disabled] { opacity: 0.35; pointer-events: none; }
+
+/* ── Page wipe (src/shared/wipe.ts) ─────────────────────────────────── */
+.curtain {
+  position: fixed; inset: 0; z-index: 100; pointer-events: none;
+  background: var(--ground);
+  border-right: 2px solid var(--accent);
+  clip-path: inset(0 100% 0 0);
+}
+.wipe-in body::after {
+  content: ''; position: fixed; inset: 0; z-index: 100; background: var(--ground);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* none, not 0.01ms: with any duration, font-size transitions too, and lines.ts then measures the old size */
+  *, *::before, *::after { transition: none !important; animation-duration: 0.01ms !important; }
+}
+
+/* ── Sources of an event: the site over the page, or run on (lines.ts) ──── */
+.sources { list-style: none; }
+.sources a { display: flex; flex-direction: column; justify-content: center; min-height: 44px; padding: 7px 0; text-decoration: none; }
+.source { font-size: 14px; line-height: 1.4; }
+.source-site, .source-page, .source.run-on { display: block; overflow: hidden; text-overflow: ellipsis; }
+.source-site { font-size: 13px; color: var(--muted); }
+.source-page { text-decoration: underline; text-underline-offset: 2px; }
+.source.run-on > * { display: inline; font-size: inherit; }
+.source.run-on .source-site::after { content: ':'; }
+.sources a:hover .source-page { color: var(--accent); }

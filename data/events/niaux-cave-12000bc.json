@@ -1,0 +1,16 @@
+{
+  "year": -12000,
+  "when": { "from": -15000, "to": -10000, "kind": "range", "method": "radiocarbon", "certainty": "approximate" },
+  "label": "Niaux Cave",
+  "tier": "minor",
+  "desc": "More than 70 paintings of bison, horses, ibex and deer fill the Salon Noir, a high rotunda deep in a cave in Ariège, France. Its painters worked in charcoal during the Magdalenian period, somewhere between about 17,000 and 12,000 years ago.",
+  "sources": [
+    { "title": "Ariège Tourist Sites: Cave of Niaux", "url": "https://www.sites-touristiques-ariege.fr/en/niaux-cave/", "read": "page", "says": "It is in this majestic room that our ancestors chose to represent more than 70 paintings of animals: bison, horses, ibex and deer." },
+    { "title": "Nature: Evolution of prehistoric cave art (2001)", "url": "https://doi.org/10.1038/35097160", "gives": [-15000, -10000], "read": "abstract", "says": "Sophisticated examples of European palaeolithic parietal art can be seen in the caves of Altamira, Lascaux and Niaux near the Pyrenees, which date to the Magdalenian period (12,000-17,000 years ago)" },
+    { "title": "Nature: Direct radiocarbon dates for prehistoric paintings at the Altamira, El Castillo and Niaux caves (1992)", "url": "https://doi.org/10.1038/357068a0", "read": "abstract", "says": "Here we report the first radiocarbon dates for the charcoal used to draw stylistically similar bisons in these caves" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Cave of Niaux", "url": "https://en.wikipedia.org/wiki/Niaux_Cave" }
+  ],
+  "checked": "2026-12-23"
+}

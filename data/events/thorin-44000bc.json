@@ -1,0 +1,16 @@
+{
+  "year": -44000,
+  "when": { "from": -48000, "to": -40000, "kind": "range", "method": "layers", "certainty": "approximate" },
+  "label": "Thorin",
+  "tier": "minor",
+  "desc": "In 2015 a late Neanderthal nicknamed Thorin was discovered at Grotte Mandrin in Mediterranean France. His jaw and tooth fossils are linked to an archaeological record of about 50 to 42 thousand years ago. His population was small and shows no genetic mixing with other known late European Neanderthals, which reveals some 50 thousand years of genetic isolation of his lineage.",
+  "remains": { "kind": "neanderthal", "by": "dna", "site": "Grotte Mandrin, Mediterranean France", "at": [4.8, 44.5], "found": 2015, "part": "Jaw and tooth fossils", "dated": "layer" },
+  "sources": [
+    { "title": "Cell Genomics: Long genetic and social isolation in Neanderthals before their extinction (2024)", "url": "https://doi.org/10.1016/j.xgen.2024.100593", "gives": [-48000, -40000], "read": "abstract", "says": "we report the discovery of a late Neanderthal individual, nicknamed \"Thorin,\" from Grotte Mandrin in Mediterranean France ... These dentognathic fossils ... are associated with a rich archeological record of Neanderthal final technological traditions in this region ∼50-42 thousand years ago. ... Thorin belonged to a population with a small group size that showed no genetic introgression with other known late European Neanderthals, revealing some 50 ka of genetic isolation of his lineage" },
+    { "title": "Cell Genomics: Long genetic and social isolation in Neanderthals before their extinction, full text on PubMed Central (2024)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11480857/", "read": "full", "says": "Thorin was discovered in 2015 at the entrance of the rockshelter" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Mandrin Cave", "url": "https://en.wikipedia.org/wiki/Mandrin_Cave" }
+  ],
+  "checked": "2026-12-24"
+}

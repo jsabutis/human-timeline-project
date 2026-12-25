@@ -1,0 +1,16 @@
+{
+  "year": 70,
+  "label": "Destruction of Jerusalem",
+  "tier": "minor",
+  "desc": "In 70 AD Roman forces under Titus take Jerusalem and the Temple burns. Josephus puts the dead during the siege at 1.1 million, far more than the 600,000 people that Tacitus says were besieged in all.",
+  "sources": [
+    { "title": "Josephus: The Wars of the Jews, Project Gutenberg", "url": "https://www.gutenberg.org/files/2850/2850-h/2850-h.htm", "read": "full", "says": "as was the number of those that perished during the whole siege eleven hundred thousand" },
+    { "title": "Livius: Chronology 66 to 74", "url": "https://www.livius.org/articles/concept/roman-jewish-wars/roman-jewish-wars-5/", "gives": [70], "read": "page", "says": "chronology of the Jewish War that started in 66 and culminated in the destruction of the temple in 70." },
+    { "title": "Livius: Titus' Siege of Jerusalem", "url": "https://www.livius.org/articles/concept/roman-jewish-wars/roman-jewish-wars-4/", "read": "page", "says": "On the tenth of August, the Temple itself was burning. ... On 8 September, Titus was master of what was left of the city." },
+    { "title": "Tacitus: The Histories, Book 5, Wikisource", "url": "https://en.wikisource.org/wiki/The_Histories_(Tacitus)/Book_5", "read": "page", "says": "I have heard that the total number of the besieged, of every age and both sexes, amounted to six hundred thousand." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Siege of Jerusalem (70 CE)", "url": "https://en.wikipedia.org/wiki/Siege_of_Jerusalem_(70_CE)" }
+  ],
+  "checked": "2026-12-23"
+}

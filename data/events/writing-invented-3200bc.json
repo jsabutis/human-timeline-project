@@ -1,0 +1,14 @@
+{
+  "year": -3200,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Writing Invented",
+  "tier": "major",
+  "desc": "Cuneiform writing grew up in Sumer, in what is now Iraq, around 3200 BC, first as a way of keeping accounts of goods. It is the earliest known writing system. Writing was later invented independently elsewhere, including China and Mesoamerica.",
+  "sources": [
+    { "title": "Denise Schmandt-Besserat, University of Texas: The Evolution of Writing", "url": "https://sites.utexas.edu/dsb/tokens/the-evolution-of-writing/", "gives": [-3200], "read": "page", "says": "The cuneiform script, created in Mesopotamia, present-day Iraq, ca. 3200 BC, was first. ... This antecedent of the cuneiform script was a system of counting and recording goods with clay tokens." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: History of writing", "url": "https://en.wikipedia.org/wiki/History_of_writing" }
+  ],
+  "checked": "2026-12-23"
+}

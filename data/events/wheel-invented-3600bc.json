@@ -1,0 +1,11 @@
+{
+  "year": -3600,
+  "when": { "to": -3600, "kind": "minimum", "method": "radiocarbon", "certainty": "disputed" },
+  "label": "Wheel Invented",
+  "tier": "minor",
+  "desc": "Where and how the wheel was invented is still debated. The earliest known images of wheeled transport are clay mugs shaped like four-wheeled wagons, made in the Carpathian region no later than 3600 BC. One recent study argues that copper miners there invented the wheel as early as 3900 BC.",
+  "sources": [
+    { "title": "Royal Society Open Science: Reconstructing the invention of the wheel using computational structural analysis and design (2024)", "url": "https://doi.org/10.1098/rsos.240373", "gives": [-3600], "read": "full", "argued": true, "says": "no scholarly consensus on key questions ... recently advanced theory that the wheel was invented by Neolithic miners harvesting copper ore from the Carpathian Mountains as early as 3900 BC. ... clay models of four-wheeled wagons ... Carbon-14 analysis dates the formation of the Boleráz culture that produced the mugs to no later than 3600 BC [15]. This makes the mugs the world’s earliest known representations of wheeled transport." }
+  ],
+  "checked": "2026-12-23"
+}

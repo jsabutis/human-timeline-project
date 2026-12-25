@@ -1,0 +1,17 @@
+{
+  "name": "Diaguita",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "People of the dry north of Chile and northwest Argentina, on both sides of the southern Andes, who came under Inca influence from about 1470. Diaguita Calchaquí communities still live in northwestern Argentina.",
+  "sources": [
+    { "title": "PLOS ONE: Multi-proxy analysis of El Olivar camelids (1,090-1,440 cal AD): Evaluating the presence of llamas (Lama glama, Linnaeus 1758) in the Semiarid North of Chile before the arrival of the Inca (2025)", "url": "https://doi.org/10.1371/journal.pone.0323497", "gives": [1000, null], "read": "full", "says": "concentrated between 1,155 and 1,538 years cal AD. ... With the advent of the Diaguita Culture and its different phases, the so-called Late Intermediate Period is defined, which spans approximately 1,000–1,400 AD" },
+    { "title": "Museo Chileno de Arte Precolombino: History, Diaguita", "url": "https://chileprecolombino.cl/en/pueblos-originarios/diaguita/historia", "read": "page", "says": "the pre-Hispanic Diaguita-Calchaquí people of Northwest Argentina" },
+    { "title": "Journal of Ethnopharmacology: The use of jarilla native plants in a Diaguita-Calchaquí indigenous community from northwestern Argentina: An ethnobotanical, phytochemical and biological approach (2020)", "url": "https://doi.org/10.1016/j.jep.2019.112258", "gives": [null, 2026], "read": "abstract", "says": "categories of traditional uses of \"jarilla\" species in a Diaguita-Calchaquí community" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Diaguita", "url": "https://en.wikipedia.org/wiki/Diaguita" }
+  ],
+  "phases": [
+    { "from": 1000, "to": 2026, "shape": [[-71.6, -28], [-69.8, -27], [-67, -25.2], [-65.6, -25.4], [-65.8, -28.4], [-67.6, -30.4], [-70, -31.2], [-71.8, -31.8]] }
+  ]
+}

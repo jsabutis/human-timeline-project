@@ -1,0 +1,15 @@
+{
+  "year": -700,
+  "label": "Upanishads",
+  "tier": "minor",
+  "desc": "Sanskrit texts first composed orally between about 700 and 300 BC. They hold some of the oldest discussions of atman, the self, and brahman, ultimate reality. The Vedanta schools of Hindu philosophy set out to interpret them. How they relate to early Buddhism has never been plain.",
+  "sources": [
+    { "title": "Internet Encyclopedia of Philosophy: Upanisads", "url": "https://iep.utm.edu/upanisad/", "gives": [-700, -300], "read": "page", "says": "The Upaniṣads are ancient texts from India that were composed orally in Sanskrit between about 700 B.C.E. and 300 B.C.E. ... The Upaniṣads contain some of the oldest discussions about key philosophical terms such as ātman (the self), brahman (ultimate reality)" },
+    { "title": "Extraordinary Capacities in the Buddhist Path of Liberation: The Use of Vedic Texts for the Study of Buddhism with a Particular Reference to the Upaniṣads (2026)", "url": "https://doi.org/10.30687/978-88-6969-974-0/003", "read": "abstract", "says": "the relationship between Buddhism and Vedic texts -especially the later ones, namely the Upaniṣads -has never been plain" },
+    { "title": "Internet Encyclopedia of Philosophy: Advaita Vedanta", "url": "https://iep.utm.edu/adv-veda/", "read": "page", "says": "Vedānta is nominally a school of Indian philosophy, although in reality it is a label for any hermeneutics that attempts to provide a consistent interpretation of the philosophy of the Upaniṣads" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Upanishads", "url": "https://en.wikipedia.org/wiki/Upanishads" }
+  ],
+  "checked": "2026-12-23"
+}

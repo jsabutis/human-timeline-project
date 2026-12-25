@@ -1,0 +1,16 @@
+{
+  "year": -313000,
+  "when": { "from": -347000, "to": -279000, "kind": "range", "method": "luminescence", "certainty": "good" },
+  "label": "Jebel Irhoud",
+  "tier": "minor",
+  "desc": "A site in Morocco whose human remains are among the oldest reported for Homo sapiens. Thermoluminescence dating of fire-heated flint tools found with the newly discovered remains gives 315,000 years ago, give or take 34,000. The face, jaw and teeth look like early modern humans, while the braincase is more archaic.",
+  "remains": { "kind": "sapiens", "by": "form", "site": "Jebel Irhoud, Morocco", "at": [-8.9, 31.9], "dated": "layer", "with": "Fire-heated flint tools of the Middle Stone Age" },
+  "sources": [
+    { "title": "Nature: The age of the hominin fossils from Jebel Irhoud, Morocco, and the origins of the Middle Stone Age (2017)", "url": "https://doi.org/10.1038/nature22335", "gives": [-347000, -279000], "read": "abstract", "says": "Here we report the ages, determined by thermoluminescence dating, of fire-heated flint artefacts obtained from new excavations at the Middle Stone Age site of Jebel Irhoud, Morocco, which are directly associated with newly discovered remains of H. sapiens. A weighted average age places these Middle Stone Age artefacts and fossils at 315 ± 34 thousand years ago. ... its associated human remains are the oldest reported for H. sapiens" },
+    { "title": "Nature: New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens (2017)", "url": "https://doi.org/10.1038/nature22336", "read": "abstract", "says": "We identified a mosaic of features including facial, mandibular and dental morphology that aligns the Jebel Irhoud material with early or recent anatomically modern humans and more primitive neurocranial and endocranial morphology." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Jebel Irhoud", "url": "https://en.wikipedia.org/wiki/Jebel_Irhoud" }
+  ],
+  "checked": "2026-12-24"
+}

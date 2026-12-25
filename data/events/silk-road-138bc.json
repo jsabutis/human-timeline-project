@@ -1,0 +1,17 @@
+{
+  "year": -138,
+  "label": "Silk Road",
+  "tier": "major",
+  "desc": "Emperor Wu of Han sends the envoy Zhang Qian into Central Asia in 138 BC, and his reports bring news of the lands to the west. The routes of the Silk Road take shape between the 2nd century BC and the 1st century AD, running about 6,400 km over land and linking through to the Mediterranean. Merchants carry silk from China toward Europe, and religions and ideas travel with the goods until the 16th century.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Silk Roads, the Routes Network of Chang'an and Tianshan Corridor", "url": "https://whc.unesco.org/en/list/1442", "gives": [-200, 100], "read": "page", "says": "It took shape between the 2nd century BC and 1st century AD and remained in use until the 16th century, linking multiple civilizations and facilitating far-reaching exchanges of activities in trade, religious beliefs, scientific knowledge" },
+    { "title": "HISTORY: Silk Road", "url": "https://www.history.com/topics/ancient-china/silk-road", "read": "page", "says": "Han Emperor Wu sent imperial envoy Zhang Qian to make contact with cultures in Central Asia in 138 B.C., and his reports from his journeys conveyed valuable information about the people and lands that lay to the West." },
+    { "title": "National Geographic Education: The Silk Road", "url": "https://education.nationalgeographic.org/resource/silk-road/", "read": "page", "says": "The Silk Road extended approximately 6,437 kilometers (4,000 miles) across some of the world’s most formidable landscapes, including the Gobi Desert and the Pamir Mountains. ... Merchants carried silk from China to Europe, where it dressed royalty and wealthy patrons. ... Religion and ideas spread along the Silk Road just as fluidly as goods." },
+    { "title": "HISTORY: Silk Road, the trade routes", "url": "https://www.history.com/topics/ancient-middle-east/silk-road", "read": "page", "says": "Routes from these cities also connected to ports along the Mediterranean Sea, from which goods were shipped to cities throughout the Roman Empire and into Europe." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Zhang Qian", "url": "https://en.wikipedia.org/wiki/Zhang_Qian" },
+    { "title": "Wikipedia: Silk Road", "url": "https://en.wikipedia.org/wiki/Silk_Road" }
+  ],
+  "checked": "2026-12-23"
+}

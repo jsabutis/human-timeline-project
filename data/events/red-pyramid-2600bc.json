@@ -1,0 +1,16 @@
+{
+  "year": -2600,
+  "when": { "kind": "about", "method": "written-record", "certainty": "approximate" },
+  "label": "Red Pyramid",
+  "tier": "minor",
+  "desc": "Built for King Sneferu at Dahshur, who ruled from about 2613 to 2589 BC, this was Egypt's first smooth-sided pyramid and is its third largest. It takes its name from the rusty colour of its stone, seen since the white limestone casing was taken for reuse.",
+  "sources": [
+    { "title": "BioMed Research International: Current Trends in Studies of Ancient Diseases (2019)", "url": "https://doi.org/10.1155/2019/1472632", "gives": [-2613, -2589], "read": "full", "says": "King Snefru who ruled Egypt between c 2613 and 2589 BC" },
+    { "title": "Egyptian Ministry of Tourism and Antiquities: The Red Pyramid", "url": "https://egymonuments.gov.eg/en/monuments/the-red-pyramid/", "read": "page", "says": "its name of “Red” is due to the reddish rusty color of its blocks. ... All pyramids had a casing made of this white limestone, which was reused in medieval times. It is the third-largest Egyptian pyramid after those of Khufu and Khafre at Giza. The Red Pyramid was one of three pyramids built by King Sneferu" },
+    { "title": "HISTORY: Egyptian Pyramids", "url": "https://www.history.com/topics/ancient-egypt/the-egyptian-pyramids", "read": "page", "says": "The earliest tomb constructed as a “true” (smooth-sided, not stepped) pyramid was the Red Pyramid at Dahshur" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Red Pyramid", "url": "https://en.wikipedia.org/wiki/Red_Pyramid" }
+  ],
+  "checked": "2026-12-23"
+}

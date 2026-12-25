@@ -1,0 +1,16 @@
+{
+  "name": "Hallstatt",
+  "group": "central-europe",
+  "certainty": "good",
+  "desc": "Salt miners and chiefs of the lands around the Alps who buried goods from Greece and Italy in their great mounds. DNA from the richest graves suggests that power ran in families.",
+  "sources": [
+    { "title": "Nature Human Behaviour: Evidence for dynastic succession among early Celtic elites in Central Europe (2024)", "url": "https://doi.org/10.1038/s41562-024-01888-7", "gives": [-800, -450], "read": "full", "says": "which may suggest a practice of matrilineal dynastic succession in early Celtic elites ... the two key archaeological cultures Hallstatt (800 to 450 BCE) and La Tène ... imported goods from the Greek and Etruscan cultural spheres" },
+    { "title": "UNESCO World Heritage List: Hallstatt-Dachstein / Salzkammergut Cultural Landscape", "url": "https://whc.unesco.org/en/list/806", "read": "page", "says": "with the salt deposits being exploited as early as the 2nd millennium BC." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Hallstatt culture", "url": "https://en.wikipedia.org/wiki/Hallstatt_culture" }
+  ],
+  "phases": [
+    { "from": -800, "to": -450, "shape": [[4.4, 47], [6.4, 49.4], [10, 50.2], [15, 50.2], [18, 48.4], [17.4, 46.6], [14, 45.8], [10, 47], [6.6, 46.2]] }
+  ]
+}

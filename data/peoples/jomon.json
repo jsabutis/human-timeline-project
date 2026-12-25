@@ -1,0 +1,17 @@
+{
+  "name": "Jōmon",
+  "group": "east-asia",
+  "certainty": "good",
+  "desc": "Settled hunters, fishers and gatherers of Japan who made pottery and did not farm. Their way of life lasted more than ten thousand years.",
+  "sources": [
+    { "title": "Science Advances: Ancient genomics reveals tripartite origins of Japanese populations (2021)", "url": "https://doi.org/10.1126/sciadv.abh2419", "gives": [-14000, -1000], "read": "full", "says": "Upper-Paleolithic (>16,000 years B.P.), Jomon (from 16,000 to 3000 years B.P.)" },
+    { "title": "Scientific Reports: Analysis of whole Y-chromosome sequences reveals the Japanese population history in the Jomon period (2019)", "url": "https://doi.org/10.1038/s41598-019-44473-z", "gives": [-12550, -350], "read": "full", "says": "the Jomon period (14,500-2,300 years before present [YBP])" },
+    { "title": "UNESCO World Heritage List: Jomon Prehistoric Sites in Northern Japan", "url": "https://whc.unesco.org/en/list/1632", "gives": [-13000, null], "read": "page", "says": "sedentary hunter-fisher-gatherer society which developed from about 13,000 BCE. ... lacquered pots" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Jōmon period", "url": "https://en.wikipedia.org/wiki/J%C5%8Dmon_period" }
+  ],
+  "phases": [
+    { "from": -14000, "to": -350, "shape": [[129, 31], [132, 30.6], [141, 34.6], [143, 39], [146.5, 43.6], [142, 46], [139.4, 43], [138.6, 38.6], [132, 35.8], [128.8, 34]] }
+  ]
+}

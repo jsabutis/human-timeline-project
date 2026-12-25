@@ -1,0 +1,16 @@
+{
+  "year": -93000,
+  "when": { "from": -98000, "to": -88000, "kind": "range", "method": "unstated", "certainty": "approximate" },
+  "label": "Qafzeh 9 and 10",
+  "tier": "minor",
+  "desc": "The skeleton of Qafzeh 9 lay on its right side in a semi-flexed position and was buried with the child Qafzeh 10 in the Mousterian layer XVII of Qafzeh Cave, in the Lower Galilee of Israel. The hominids found at Qafzeh were recognised as anatomically modern humans, though some archaic features were present. The Middle Palaeolithic layers of the site were dated to about 90,000 to 100,000 years ago.",
+  "remains": { "kind": "sapiens", "by": "form", "site": "Qafzeh Cave, Lower Galilee, Israel", "at": [35.3, 32.7], "part": "The skeleton and skull of Qafzeh 9, buried with the child Qafzeh 10", "dated": "layer" },
+  "sources": [
+    { "title": "PLoS ONE: Earliest Cranio-Encephalic Trauma from the Levantine Middle Palaeolithic: 3D Reappraisal of the Qafzeh 11 Skull, Consequences of Pediatric Brain Damage on Individual Life Condition and Social Care (2014)", "url": "https://doi.org/10.1371/journal.pone.0102822", "gives": [-98000, -88000], "read": "abstract", "says": "The Qafzeh site (Lower Galilee, Israel) has yielded the largest Levantine hominin collection from Middle Palaeolithic layers which were dated to circa 90-100 kyrs BP or to marine isotope stage 5b-c." },
+    { "title": "PLoS ONE: Malocclusion in early anatomically modern human, a reflection on the etiology of modern dental misalignment (2013)", "url": "https://doi.org/10.1371/journal.pone.0080771", "gives": [-98000], "read": "full", "says": "the present case being the oldest known case, dated to ca. 100,000 years ... The hominids found at Qafzeh were recognized as anatomically modern humans even though some primitive archaic features were present ... The skeleton and skull of Qafzeh 9, the subject of this paper (Figure 1), was found buried with the child Qafzeh 10, in the Mousterian layer XVII. ... Qafzeh 9 was found lying on its right side, in a semi-flexed position." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Qafzeh Cave", "url": "https://en.wikipedia.org/wiki/Qafzeh_Cave" }
+  ],
+  "checked": "2026-12-24"
+}

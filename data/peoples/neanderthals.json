@@ -1,0 +1,17 @@
+{
+  "name": "Neanderthals",
+  "group": "west-europe",
+  "certainty": "approximate",
+  "desc": "A human group of Europe and western Asia, present from about 400,000 years ago, long before the line begins, until about 40,000 years ago. They ranged from Spain to the Altai Mountains and the Near East.",
+  "sources": [
+    { "title": "Smithsonian Human Origins: Homo neanderthalensis", "url": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-neanderthalensis", "gives": [-398000, -38000], "read": "page", "says": "Where Lived: Europe and southwestern to central Asia When Lived: About 400,000 - 40,000 years ago ... All traces of Neanderthals disappeared by about 40,000 years ago. The most recently dated Neanderthal fossils come from small areas of western Europe and the Near east" },
+    { "title": "Nature: The timing and spatiotemporal patterning of Neanderthal disappearance (2014)", "url": "https://doi.org/10.1038/nature13621", "read": "abstract", "says": "40 key Mousterian and Neanderthal archaeological sites, ranging from Russia to Spain. ... Our data indicate that the disappearance of Neanderthals occurred at different times in different regions." },
+    { "title": "Nature: Neanderthals in central Asia and Siberia (2007)", "url": "https://doi.org/10.1038/nature06193", "read": "abstract", "says": "we determined mitochondrial DNA (mtDNA) sequences from hominid remains found in Uzbekistan and in the Altai region of southern Siberia. ... Thus, the geographic range of Neanderthals is likely to have extended at least 2,000 km further to the east than commonly assumed." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Neanderthal", "url": "https://en.wikipedia.org/wiki/Neanderthal" }
+  ],
+  "phases": [
+    { "from": -100000, "to": -38000, "shape": [[-9.8, 36.8], [-9.8, 44], [-4.8, 48.8], [3.5, 51.6], [10, 54.5], [22, 55.5], [45, 55], [70, 54.5], [90, 52.5], [90, 49.5], [80, 46.5], [74, 41.5], [67.5, 37.2], [55, 36.5], [46.5, 32.8], [40, 33.5], [34.2, 31.2], [29, 35.9], [22, 35.8], [15.6, 36.5], [8.5, 38.6], [3, 38.2], [-2, 36.4], [-5.4, 36]] }
+  ]
+}

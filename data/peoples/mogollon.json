@@ -1,0 +1,17 @@
+{
+  "name": "Mogollon",
+  "group": "north-america",
+  "certainty": "approximate",
+  "desc": "Mountain and desert farmers of southern New Mexico, Arizona and northern Mexico. The Mimbres among them painted black on white pottery and bred scarlet macaws.",
+  "sources": [
+    { "title": "Texas Beyond History: Firecracker Pueblo, the Jornada Mogollon", "url": "http://www.texasbeyondhistory.net/firecracker/mogollon.html", "gives": [400, 1500], "read": "page", "says": "\"Mogollon\" refers to the archeological remains left by the later prehistoric peoples in much of southern New Mexico, east-central Arizona, northern Chihuahua ... Early Mogollon peoples, between roughly A.D. 400-800, lived in small pithouse villages and hamlets. ... But by A.D. 1400-1500, much of the Mogollon area was depopulated" },
+    { "title": "PNAS Nexus: Scarlet macaw (Ara macao) breeding at the Mimbres archaeological site of Old Town (early AD 1100s) in Southwestern New Mexico (2023)", "url": "https://doi.org/10.1093/pnasnexus/pgad138", "read": "full", "says": "scarlet macaw (Ara macao) breeding occurred during the Classic Mimbres period (early AD 1100s)" },
+    { "title": "Archaeology Southwest: Mogollon", "url": "https://www.archaeologysouthwest.org/ancient-cultures/mogollon/", "read": "page", "says": "The Mogollon region includes the Mimbres culture area of southwest New Mexico ... Mimbres is famous for the beautiful and expressive black-on-white pottery" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Mogollon culture", "url": "https://en.wikipedia.org/wiki/Mogollon_culture" }
+  ],
+  "phases": [
+    { "from": 400, "to": 1450, "shape": [[-110, 34.4], [-107, 34.2], [-105.4, 32.6], [-106, 30.6], [-108, 30.8], [-109.9, 31.2]] }
+  ]
+}

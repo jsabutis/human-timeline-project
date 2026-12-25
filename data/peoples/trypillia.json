@@ -1,0 +1,16 @@
+{
+  "name": "Cucuteni-Trypillia",
+  "group": "east-europe",
+  "certainty": "good",
+  "desc": "Farmers between the Carpathians and the Dnieper whose biggest settlements held up to 15,000 people. Those were the largest in the world for their time.",
+  "sources": [
+    { "title": "Scientific Reports: Gene-flow from steppe individuals into Cucuteni-Trypillia associated populations indicates long-standing contacts and gradual admixture (2020)", "url": "https://doi.org/10.1038/s41598-020-61190-0", "gives": [-5100, -2800], "read": "full", "says": "The Cucuteni-Trypillia complex (CTC) flourished in eastern Europe for over two millennia (5100-2800 BCE)" },
+    { "title": "PNAS: Isotopes prove advanced, integral crop production, and stockbreeding strategies nourished Trypillia mega-populations (2023)", "url": "https://doi.org/10.1073/pnas.2312962120", "gives": [-4800, -3000], "read": "full", "says": "Covering up to 320 ha and housing up to 15,000 inhabitants, the latter were the world's largest settlements to date. ... from the early phase (4800-4200/4100 BCE), over the agglomeration of mega-sites (4200/4100-3650 BCE), to the dispersal phase (3650-3000 BCE)." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Cucuteni-Trypillia culture", "url": "https://en.wikipedia.org/wiki/Cucuteni%E2%80%93Trypillia_culture" }
+  ],
+  "phases": [
+    { "from": -4800, "to": -2800, "shape": [[25.6, 47.2], [26, 48.8], [29, 50.2], [31.4, 49.8], [31.4, 48.2], [29.4, 46.8], [27.6, 45.8], [25.8, 45.8]] }
+  ]
+}

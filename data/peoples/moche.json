@@ -1,0 +1,17 @@
+{
+  "name": "Moche",
+  "group": "south-america",
+  "certainty": "approximate",
+  "desc": "People of the north coast of Peru who built adobe pyramids and left a large body of ceramic artwork. Some of their pottery seems to show people with genetic conditions.",
+  "sources": [
+    { "title": "PLOS ONE: Pastoralism in northern Peru during pre-Hispanic times: insights from the Mochica Period (100-800 AD) based on stable isotopic analysis of domestic camelids (2014)", "url": "https://doi.org/10.1371/journal.pone.0087559", "gives": [100, 800], "read": "full", "says": "The sequence includes five successive phases: Moche I and II (100–200 AD), Moche III (200–450 AD), Moche IV (450–650 AD) and Moche V (650–800 AD)." },
+    { "title": "American Journal of Medical Genetics Part C: Seminars in Medical Genetics: Genetic and congenital disorders in pre-Hispanic Moche pottery (2021)", "url": "https://doi.org/10.1002/ajmg.c.31904", "gives": [50, 850], "read": "abstract", "says": "inhabited northwestern Peru from 50 to 850 AD and left behind a large body of ceramic artwork. We present 26 pieces from 5 museums, which seem to show individuals with malformations, minor anomalies, and possible genetic syndromes." },
+    { "title": "PNAS: The earliest adobe monumental architecture in the Americas (2021)", "url": "https://doi.org/10.1073/pnas.2102941118", "read": "abstract", "says": "From Moche pyramids and the ancient city of Chan Chan in pre-Hispanic times" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Moche culture", "url": "https://en.wikipedia.org/wiki/Moche_culture" }
+  ],
+  "phases": [
+    { "from": 100, "to": 800, "shape": [[-81, -5], [-80, -4.9], [-78.8, -7], [-78, -9.2], [-78.9, -9.6], [-80.2, -7.2]] }
+  ]
+}

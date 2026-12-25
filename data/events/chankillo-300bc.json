@@ -1,0 +1,11 @@
+{
+  "year": -300,
+  "label": "Chankillo",
+  "tier": "minor",
+  "desc": "Thirteen towers run along a ridge in the Peruvian desert, within a ceremonial complex of the fourth century BC. From observation points on either side, the sun can be seen rising and setting along them through the year. The towers marked any date with a precision of one or two days.",
+  "sources": [
+    { "title": "UNESCO World Heritage List: Chankillo Archaeoastronomical Complex", "url": "https://whc.unesco.org/en/list/1624", "gives": [-250, -200], "read": "page", "says": "a prehistoric site (250-200 BC) ... the presence of an observation point on either side of the north-south line of the Thirteen Towers allows the observation both of the solar rising and setting points throughout the whole year. ... with a precision of 1-2 days." },
+    { "title": "Science: Chankillo, A 2300-Year-Old Solar Observatory in Coastal Peru (2007)", "url": "https://doi.org/10.1126/science.1136415", "gives": [-400, -300], "read": "abstract", "says": "The Thirteen Towers of Chankillo run north to south along a low ridge within a fourth-century B.C.E. ceremonial complex in north coastal Peru." }
+  ],
+  "checked": "2026-12-23"
+}

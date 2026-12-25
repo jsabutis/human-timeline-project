@@ -1,0 +1,17 @@
+{
+  "year": -13000,
+  "when": { "from": -15000, "to": -10000, "kind": "range", "method": "radiocarbon", "certainty": "approximate" },
+  "label": "Altamira Cave Paintings",
+  "tier": "major",
+  "desc": "Bison, horses and a deer are painted in a cave in Cantabria, Spain, mostly in the Polychrome Room, famous for Magdalenian work from between about 17,000 and 12,000 years ago. Some paintings are older, with mineral crusts over them that formed 20,000 to 23,000 years ago. Experts argued until 1902 over whether the paintings were truly prehistoric.",
+  "sources": [
+    { "title": "Museo de Altamira: The art of Altamira", "url": "https://www.cultura.gob.es/mnaltamira/en/cueva-altamira/arte.html", "gives": [-34000, -11000], "read": "page", "says": "between 36,000 and 13,000 years ago. These representations are spread throughout the cave, over a length of more than 290 metres, although the largest number are concentrated in the Polychrome Room." },
+    { "title": "Museo de Altamira: The discovery of Altamira", "url": "https://www.cultura.gob.es/mnaltamira/en/cueva-altamira/descubrimiento.html", "read": "page", "says": "In 1902, the French prehistorian émile de Cartailhac published Les cavernes ornées de dessins. La grotte d'Altamira, Espagne. Mea Culpa d'un sceptique." },
+    { "title": "Nature: Evolution of prehistoric cave art (2001)", "url": "https://doi.org/10.1038/35097160", "gives": [-15000, -10000], "read": "abstract", "says": "Sophisticated examples of European palaeolithic parietal art can be seen in the caves of Altamira, Lascaux and Niaux near the Pyrenees, which date to the Magdalenian period (12,000-17,000 years ago)" },
+    { "title": "Quaternary Science Reviews: Rock Art uranium-thorium and radiocarbon cross-dating at Altamira cave, Spain (2026)", "url": "https://doi.org/10.1016/j.quascirev.2026.109900", "read": "abstract", "says": "The oldest validated ages are 20-23 ka Cal BP for CaCO 3 samples covering the cave paintings" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Cave of Altamira", "url": "https://en.wikipedia.org/wiki/Cave_of_Altamira" }
+  ],
+  "checked": "2026-12-23"
+}

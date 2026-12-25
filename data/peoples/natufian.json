@@ -1,0 +1,15 @@
+{
+  "name": "Natufians",
+  "group": "middle-east",
+  "certainty": "approximate",
+  "desc": "Foragers of the Levant who began living in villages before farming. They harvested wild cereals and baked early bread.",
+  "sources": [
+    { "title": "Scientific Reports: High Resolution AMS Dates from Shubayqa 1, northeast Jordan Reveal Complex Origins of Late Epipalaeolithic Natufian in the Levant (2017)", "url": "https://doi.org/10.1038/s41598-017-17096-5", "gives": [-12650, -9500], "read": "full", "says": "The Late Epipalaeolithic Natufian (~14,600 - 11,500 cal BP) is a key period in the prehistory of southwest Asia." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Natufian culture", "url": "https://en.wikipedia.org/wiki/Natufian_culture" }
+  ],
+  "phases": [
+    { "from": -12600, "to": -9501, "shape": [[34.2, 31.2], [35.2, 33.6], [36.2, 35.6], [39, 35.8], [38, 33], [36.6, 31], [35.2, 29.8]] }
+  ]
+}

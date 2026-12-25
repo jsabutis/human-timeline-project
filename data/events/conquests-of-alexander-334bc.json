@@ -1,0 +1,10 @@
+{
+  "year": -334,
+  "label": "Conquests of Alexander",
+  "tier": "major",
+  "desc": "Alexander the Great crosses into Asia in 334 BC and conquers the Persian Empire. His campaigns take him to Egypt, Babylonia, Persia, Bactria and the valley of the Indus before his death in 323 BC.",
+  "sources": [
+    { "title": "Livius: Alexander the Great", "url": "https://www.livius.org/articles/person/alexander-the-great/", "gives": [-334], "read": "page", "says": "conquered the Achaemenid Empire. During his campaigns, Alexander visited a.o. Egypt, Babylonia, Persis, Media, Bactria, the Punjab, and the valley of the Indus. ... In the spring of 334, Alexander and Parmenion crossed the Hellespont" }
+  ],
+  "checked": "2026-12-23"
+}

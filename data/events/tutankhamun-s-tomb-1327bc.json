@@ -1,0 +1,17 @@
+{
+  "year": -1327,
+  "label": "Tutankhamun's Tomb",
+  "tier": "major",
+  "desc": "Tutankhamun, a king of the Eighteenth Dynasty, died about 1327 BC at the age of 19 and was buried in the Valley of the Kings. His is the only royal tomb there found relatively intact. Howard Carter discovered it in 1922, with nearly 5,000 objects inside.",
+  "sources": [
+    { "title": "Meteoritics & Planetary Science: The meteoritic origin of Tutankhamun's iron dagger blade (2016)", "url": "https://doi.org/10.1111/maps.12664", "gives": [-1400, -1300], "read": "abstract", "says": "the iron dagger blade from the sarcophagus of the ancient Egyptian King Tutankhamun (14th C. BCE)" },
+    { "title": "Egypt Ministry of Tourism and Antiquities: Tomb of Tutankhamun", "url": "https://egymonuments.gov.eg/en/monuments/tomb-of-tutankhamun", "gives": [-1336, -1327], "read": "page", "says": "The tomb of the Eighteenth Dynasty king Tutankhamun (c.1336–1327 BC) is world-famous because it is the only royal tomb from the Valley of the Kings that was discovered relatively intact. Its discovery in 1922 by Howard Carter ... the approximately 5000 artefacts that were discovered inside" },
+    { "title": "Griffith Institute, University of Oxford: Tutankhamun, Anatomy of an Excavation", "url": "http://www.griffith.ox.ac.uk/discoveringTut/", "read": "page", "says": "On November 5th 1922, Howard Carter wrote in his pocket diary: 'Discovered tomb under tomb of Ramses VI investigated same & found seals intact.'" },
+    { "title": "National Geographic Education: King Tut", "url": "https://education.nationalgeographic.org/resource/king-tut/", "read": "page", "says": "This “boy king” ruled for less than a decade; he died at age nineteen. ... The nearly five thousand artifacts and well-preserved mummies found in the tomb" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Tutankhamun", "url": "https://en.wikipedia.org/wiki/Tutankhamun" },
+    { "title": "Wikipedia: Tomb of Tutankhamun", "url": "https://en.wikipedia.org/wiki/Tomb_of_Tutankhamun" }
+  ],
+  "checked": "2026-12-23"
+}

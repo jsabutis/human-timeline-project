@@ -1,0 +1,13 @@
+{
+  "year": 2011,
+  "label": "Arab Spring",
+  "tier": "minor",
+  "desc": "Protests that begin in Tunisia in December 2010 grow into uprisings across the Arab world. Egypt's gains slip away, and a presidential power grab in 2021 stalls Tunisia's democracy. In Syria, war follows, and the UN counts more than 306,000 civilians killed by March 2021.",
+  "sources": [
+    { "title": "HISTORY: Arab Spring", "url": "https://www.history.com/topics/middle-east/arab-spring", "gives": [2011], "read": "page", "says": "The Arab Spring was a series of pro-democracy uprisings that enveloped several largely Muslim countries ... The events in these nations generally began in the spring of 2011, which led to the name. ... The Arab Spring began in December 2010 when Tunisian street vendor Mohammed Bouazizi set himself on fire" },
+    { "title": "Council on Foreign Relations: The Arab Spring at Ten Years", "url": "https://www.cfr.org/article/arab-spring-ten-years-whats-legacy-uprisings", "read": "page", "says": "Egypt backslid, and Libya, Syria, and Yemen spiraled" },
+    { "title": "Human Rights Watch: World Report 2023, Tunisia", "url": "https://www.hrw.org/world-report/2023/country-chapters/tunisia", "read": "page", "says": "President Kais Saied's July 2021 power grab has weakened government institutions designed to check presidential powers and stunted the country's democratic transition." },
+    { "title": "Human Rights Watch: World Report 2023, Syria", "url": "https://www.hrw.org/world-report/2023/country-chapters/syria", "read": "page", "says": "the UN Human Rights Office announced that more than 306,000 civilians were killed in Syria between March 1, 2011, and March 31, 2021." }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,15 @@
+{
+  "year": 580,
+  "label": "Puma Punku",
+  "tier": "minor",
+  "desc": "A stepped platform at Tiwanaku in Bolivia, known for its large and finely carved blocks. Radiocarbon dating suggests that construction began around 580 AD. Treasure hunters have since ransacked the building so badly that none of its blocks remain in their original place.",
+  "sources": [
+    { "title": "PLOS ONE: The center cannot hold: A Bayesian chronology for the collapse of Tiwanaku (2023)", "url": "https://doi.org/10.1371/journal.pone.0288798", "gives": [580], "read": "full", "says": "The Pumapunku is a stepped platform that stands out for its large and finely carved blocks ... Construction began ~AD 580, according to the model’s starting boundary." },
+    { "title": "Heritage Science: Reconstructing ancient architecture at Tiwanaku, Bolivia: the potential and promise of 3D printing (2018)", "url": "https://doi.org/10.1186/s40494-018-0231-0", "read": "abstract", "says": "One building in particular, known as the Pumapunku ... Unparalleled in the pre-Colombian New World, the craftsmanship of this masonry has long been considered the architectural apogee of Andean pre-Colombian lithic technology. Unfortunately, during the last 500 years, treasure hunters have ransacked this building to the point that none of approximately shattered remains of 150 blocks of the standing architecture are to be found in their original place." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Pumapunku", "url": "https://en.wikipedia.org/wiki/Pumapunku" },
+    { "title": "Wikipedia: Fingerprints of the Gods", "url": "https://en.wikipedia.org/wiki/Fingerprints_of_the_Gods" }
+  ],
+  "checked": "2026-12-23"
+}

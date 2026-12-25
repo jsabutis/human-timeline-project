@@ -1,0 +1,14 @@
+{
+  "year": 1347,
+  "label": "Black Death",
+  "tier": "major",
+  "desc": "The Black Death killed at least a third of Europe's population, more than 25 million people, between 1347 and 1352. With labour short, common workers could demand higher wages and better conditions, and feudal structures broke down.",
+  "sources": [
+    { "title": "The American Journal of Medicine: History of the Plague: An Ancient Pandemic for the Age of COVID-19, by Glatter and Finkelman (2021)", "url": "https://doi.org/10.1016/j.amjmed.2020.08.019", "gives": [1347, 1352], "read": "full", "says": "at least one third of the European population (more than 25 million people) died between 1347 and 1352 from the Black Death. ... The fourteenth-century bubonic plague transformed European society and economies, leading to severe labor shortages in farming and skilled crafts." },
+    { "title": "HISTORY: Black Death", "url": "https://www.history.com/articles/black-death", "read": "page", "says": "Labor shortages gave common laborers a newfound ability to demand higher wages and better working conditions. As feudal social structures collapsed, people also began to question authority" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Black Death", "url": "https://en.wikipedia.org/wiki/Black_Death" }
+  ],
+  "checked": "2026-12-23"
+}

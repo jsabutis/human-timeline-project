@@ -1,0 +1,14 @@
+{
+  "year": -4500,
+  "when": { "from": -4600, "to": -4300, "kind": "span", "method": "radiocarbon", "certainty": "approximate" },
+  "label": "Carnac Stones",
+  "tier": "minor",
+  "desc": "Thousands of standing stones, many set in long rows, stand in and around Carnac in Brittany, France. Radiocarbon dates published in 2025 put the raising of rows at one nearby site between about 4600 and 4300 BC. The rows may mark the start of the megalithic tradition in north-west Europe.",
+  "sources": [
+    { "title": "Antiquity: Le Plasker in Plouharnel (fifth millennium cal BC): a newly discovered section of the megalithic complex of Carnac (2025)", "url": "https://doi.org/10.15184/aqy.2025.10123", "gives": [-4600, -4300], "read": "full", "says": "potentially mark the beginnings of the megalithic tradition in north-west Europe. ... a large megalithic complex stretches from Carnac/La Trinité-sur-Mer to Erdeven, featuring multiple alignments and thousands of standing stones ... three phases of the erection of standing stones and the construction of hearths between 4600 and 4300 cal BC." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Carnac stones", "url": "https://en.wikipedia.org/wiki/Carnac_stones" }
+  ],
+  "checked": "2026-12-23"
+}

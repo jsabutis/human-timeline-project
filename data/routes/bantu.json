@@ -1,0 +1,18 @@
+{
+  "name": "Bantu expansion",
+  "kind": "people",
+  "certainty": "approximate",
+  "desc": "Farmers speaking Bantu languages spread from the area of Nigeria and Cameroon across much of Africa south of the equator. They moved through the Congo rainforest and later into the savannas further east and south.",
+  "sources": [
+    { "title": "PLOS ONE: Assessing the importance of cultural diffusion in the Bantu spread into southeastern Africa (2019)", "url": "https://doi.org/10.1371/journal.pone.0215573", "gives": [-3000, 400], "read": "full", "says": "reaching the southernmost areas of their spread by 400 AD ... may have begun to spread southward and eastward, into or around the equatorial rainforest, some 5,000 years ago" },
+    { "title": "Nature: The genetic legacy of the expansion of Bantu-speaking peoples in Africa (2023)", "url": "https://doi.org/10.1038/s41586-023-06770-6", "gives": [-4000, -2000], "read": "full", "says": "this expansion that started 6,000-4,000 years ago in western Africa. ... ancestral BSP migrated first through the Congo rainforest and later to the savannas further east and south" },
+    { "title": "Proceedings of the National Academy of Sciences: Phylogeographic analysis of the Bantu language expansion supports a rainforest route (2022)", "url": "https://doi.org/10.1073/pnas.2112853119", "read": "full", "says": "supports the hypothesis of an expansion through Central African tropical forests at 4,420 BP (4,040 to 5,000 95% highest posterior density interval)" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Bantu expansion", "url": "https://en.wikipedia.org/wiki/Bantu_expansion" }
+  ],
+  "lines": [
+    [[10, 6.3, -3000], [12, 4, -1500], [13, -1, -1000], [15, -5, -700], [17, -11, -500], [17, -17, 100]],
+    [[12, 4, -1500], [19, 3.5, -1100], [26, 1, -800], [31, -2, -500], [35, -6, -100], [34.5, -14, 100], [32, -21, 250], [30.5, -29, 400]]
+  ]
+}

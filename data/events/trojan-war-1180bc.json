@@ -1,0 +1,11 @@
+{
+  "year": -1180,
+  "label": "Trojan War",
+  "tier": "major",
+  "desc": "In the Greek story, told in part by Homer's Iliad, a siege of many years leads to the sack of Troy, and that war remains a legend. Troy itself was a real Bronze Age city in what is now western Turkey. A layer dated to about 1180 BC shows destruction in war that may have inspired parts of the tale.",
+  "sources": [
+    { "title": "HISTORY: Trojan War", "url": "https://www.history.com/articles/trojan-war", "gives": [-1180], "read": "page", "says": "now western Turkey ... the actual truth is still largely unknown ... The siege, punctuated by battles and skirmishes ... lasted more than 10 years ... Layer VIIa of the excavations, dated to about 1180 B.C., reveals charred debris and scattered skeletons—evidence of a wartime destruction of the city that may have inspired portions of the story of the Trojan War." },
+    { "title": "UNESCO World Heritage List: Archaeological Site of Troy", "url": "https://whc.unesco.org/en/list/849", "gives": [-1300, -1100], "read": "page", "says": "the siege of Troy by Spartan and Achaean warriors from Greece in the 13th or 12th century B.C., immortalized by Homer in the Iliad" }
+  ],
+  "checked": "2026-12-23"
+}

@@ -1,0 +1,13 @@
+{
+  "year": -9700,
+  "when": { "from": -9799, "to": -9601, "kind": "range", "method": "layers", "certainty": "good" },
+  "label": "End of Last Ice Age",
+  "tier": "major",
+  "desc": "The Pleistocene epoch ends about 11,700 years ago as the climate warms, and the Holocene begins. Melting ice raised the seas by well over 100 metres between the glacial peak and about 8,000 years ago. Some researchers argue that farming was impossible before this warmer and steadier climate.",
+  "sources": [
+    { "title": "Journal of Quaternary Science: Formal definition and dating of the GSSP (Global Stratotype Section and Point) for the base of the Holocene using the Greenland NGRIP ice core, and selected auxiliary records (2009)", "url": "https://doi.org/10.1002/jqs.1227", "gives": [-9799, -9600], "read": "abstract", "says": "A timescale based on multi‐parameter annual layer counting provides an age of 11 700 calendar yr b2 k (before AD 2000) for the base of the Holocene, with a maximum counting error of 99 yr." },
+    { "title": "PNAS: Sea level and global ice volumes from the Last Glacial Maximum to the Holocene (2014)", "url": "https://doi.org/10.1073/pnas.1411762111", "read": "abstract", "says": "a slow fall to -134 m from 29 to 21 ka BP ... the main phase of deglaciation occurred from ∼16.5 ka BP to ∼8.2 ka BP" },
+    { "title": "American Antiquity: Was Agriculture Impossible during the Pleistocene but Mandatory during the Holocene? A Climate Change Hypothesis (2001)", "url": "https://doi.org/10.2307/2694241", "read": "abstract", "says": "We hypothesize that agriculture was impossible under last-glacial conditions." }
+  ],
+  "checked": "2026-12-23"
+}

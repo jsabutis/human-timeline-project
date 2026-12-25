@@ -1,0 +1,15 @@
+{
+  "name": "Huns into Europe",
+  "kind": "people",
+  "certainty": "approximate",
+  "desc": "Horse riders the Romans called Huns arrived north of the Black Sea in the 370s and pushed back Goths and Alans. Under Attila they raided Gaul and Italy, and their empire broke up soon after he died.",
+  "sources": [
+    { "title": "Proceedings of the National Academy of Sciences: Ancient genomes reveal trans-Eurasian connections between the European Huns and the Xiongnu Empire (2025)", "url": "https://doi.org/10.1073/pnas.2418485122", "gives": [370, 454], "read": "full", "says": "In the 370s, the Huns suddenly burst into European history when they arrived north of the Black Sea, partially subjugating and partially displacing several ethnic groups, such as the Alans and the Goths ... In the 440s and 450s, Attila ruled ... devastating raids into the Balkan Peninsula, Gaul, and Italy ... once Attila died, his empire disintegrated ... at the Battle of Nedao in 454." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Huns", "url": "https://en.wikipedia.org/wiki/Huns" }
+  ],
+  "lines": [
+    [[62, 49, 370], [46, 48.5, 383], [35, 47.5, 388], [27, 45.5, 404], [20, 47, 425], [11, 49, 450], [4.3, 48.9, 451]]
+  ]
+}

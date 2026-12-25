@@ -1,0 +1,17 @@
+{
+  "year": -31000,
+  "when": { "from": -32000, "to": -31000, "kind": "range", "method": "radiocarbon", "certainty": "good" },
+  "label": "Red Lady of Paviland",
+  "tier": "minor",
+  "desc": "In 1823 William Buckland found a partial skeleton covered in red ochre in Goat's Hole Cave at Paviland, in south Wales. He took the bones for those of a woman, but they belong to a young man. Radiocarbon dating in 2008 showed that they are around 33 to 34 thousand years old.",
+  "remains": { "kind": "sapiens", "by": "form", "site": "Goat's Hole Cave (Paviland Cave), south Wales", "at": [-4.3, 51.6], "found": 1823, "part": "A partial skeleton", "dated": "direct", "with": "Red ochre, shell beads and carved ivory", "now": "On display at the University of Oxford Museum of Natural History" },
+  "sources": [
+    { "title": "Oxford University Museum of Natural History: The 'Red Lady' of Paviland", "url": "https://oumnh.ox.ac.uk/red-lady-of-paviland-0", "gives": [-32000, -31000], "read": "page", "says": "In 1823, geologists excavating the remains of mammoths in Goat’s Hole Cave (also known as Paviland Cave), South Wales, made an intriguing discovery: a partial human skeleton covered in red ochre, accompanied by shell beads and carved ivory ... led him to conclude that the bones were of a woman ... We now know that they are the remains of a young man, and far more ancient. In 2008, scientists used improved radiocarbon-dating techniques, which showed that the bones are around 33–34,000 years old" },
+    { "title": "Journal of Human Evolution: The \"Red Lady\" ages gracefully: new ultrafiltration AMS determinations from Paviland (2008)", "url": "https://doi.org/10.1016/j.jhevol.2008.08.007", "read": "abstract", "says": "partial human skeleton found at Goat's Hole, Paviland, in south Wales by William Buckland in 1823" },
+    { "title": "The Conversation: Red Lady of Paviland, the story of a 33,000 year-old skeleton, and the calls for it to return to Wales (2023)", "url": "https://theconversation.com/red-lady-of-paviland-the-story-of-a-33-000-year-old-skeleton-and-the-calls-for-it-to-return-to-wales-197204", "read": "page", "says": "the remarkable human remains are still on display at the University of Oxford’s Museum of Natural History" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Red Lady of Paviland", "url": "https://en.wikipedia.org/wiki/Red_Lady_of_Paviland" }
+  ],
+  "checked": "2026-12-24"
+}

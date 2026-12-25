@@ -1,0 +1,17 @@
+{
+  "year": -158000,
+  "when": { "to": -158000, "kind": "minimum", "method": "uranium-series", "certainty": "good" },
+  "label": "Xiahe jaw",
+  "tier": "minor",
+  "desc": "A lower jaw found in 1980 in Baishiya Karst Cave on the Tibetan Plateau, China. Ancient proteins identified it in 2019 as Denisovan, and uranium dating of the carbonate crust on it shows it is at least 160,000 years old. It gave direct evidence of Denisovans outside the Altai Mountains.",
+  "remains": { "kind": "denisovan", "by": "protein", "site": "Baishiya Karst Cave, Xiahe, Gansu, China", "at": [102.6, 35.4], "found": 1980, "part": "A lower jaw", "dated": "layer" },
+  "sources": [
+    { "title": "Nature: A late Middle Pleistocene Denisovan mandible from the Tibetan Plateau (2019)", "url": "https://doi.org/10.1038/s41586-019-1139-x", "gives": [-158000], "read": "abstract", "says": "Here we report a Denisovan mandible, identified by ancient protein analysis ... found on the Tibetan Plateau in Baishiya Karst Cave, Xiahe, Gansu, China. ... We determine the mandible to be at least 160 thousand years old through U-series dating of an adhering carbonate matrix. The Xiahe specimen provides direct evidence of the Denisovans outside the Altai Mountains" },
+    { "title": "Nature: Middle and Late Pleistocene Denisovan subsistence at Baishiya Karst Cave (2024)", "url": "https://doi.org/10.1038/s41586-024-07612-9", "read": "full", "says": "The Xiahe mandible (Xiahe 1) was found in this cave in 1980 and has been dated to at least 160 ka by U-series dating of carbonate crust on the mandible ... The Xiahe 1 individual has been identified as a Denisovan by palaeoproteomic analysis" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Xiahe mandible", "url": "https://en.wikipedia.org/wiki/Xiahe_mandible" },
+    { "title": "Wikipedia: Baishiya Karst Cave", "url": "https://en.wikipedia.org/wiki/Baishiya_Karst_Cave" }
+  ],
+  "checked": "2026-12-24"
+}

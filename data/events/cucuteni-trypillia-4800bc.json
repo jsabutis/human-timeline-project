@@ -1,0 +1,16 @@
+{
+  "year": -4800,
+  "when": { "from": -4800, "to": -2800, "kind": "span", "method": "radiocarbon", "certainty": "approximate" },
+  "label": "Cucuteni-Trypillia",
+  "tier": "minor",
+  "desc": "A farming culture across what is now Romania, Moldova and Ukraine, from about 4800 to 2800 BC. Its largest settlements covered more than 100 hectares and were among the biggest of their time, though how many people lived in them is disputed. Its people often deliberately burnt their houses at the end of their use.",
+  "sources": [
+    { "title": "Journal of World Prehistory: The Standard Model, the Maximalists and the Minimalists: New Interpretations of Trypillia Mega-Sites (2017)", "url": "https://doi.org/10.1007/s10963-017-9106-7", "gives": [-4800, -2800], "read": "full", "says": "two millennia (4800–2800 cal BC) ... A common CT practice involved the deliberate burning of the house at the end of its use-life ... settlements covering more than 100 ha (Videiko 2012) or 150 ha (Müller et al. 2016), the biggest of which constitute the largest settlements in fourth millennium BC Eurasia." },
+    { "title": "Scientific Reports: Gene-flow from steppe individuals into Cucuteni-Trypillia associated populations indicates long-standing contacts and gradual admixture (2020)", "url": "https://doi.org/10.1038/s41598-020-61190-0", "gives": [-5100, -2800], "read": "full", "says": "The Cucuteni-Trypillia complex (CTC) flourished in eastern Europe for over two millennia (5100-2800 BCE)" },
+    { "title": "PNAS: Isotopes prove advanced, integral crop production, and stockbreeding strategies nourished Trypillia mega-populations (2023)", "url": "https://doi.org/10.1073/pnas.2312962120", "gives": [-4800, -3000], "read": "full", "says": "Covering up to 320 ha and housing up to 15,000 inhabitants, the latter were the world's largest settlements to date. ... from the early phase (4800-4200/4100 BCE), over the agglomeration of mega-sites (4200/4100-3650 BCE), to the dispersal phase (3650-3000 BCE)." }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Cucuteni-Trypillia culture", "url": "https://en.wikipedia.org/wiki/Cucuteni%E2%80%93Trypillia_culture" }
+  ],
+  "checked": "2026-12-23"
+}

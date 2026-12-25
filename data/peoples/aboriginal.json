@@ -1,0 +1,18 @@
+{
+  "name": "Aboriginal Australians",
+  "group": "southeast-asia",
+  "certainty": "approximate",
+  "desc": "Many peoples with their own lands and languages, on the continent for at least 50,000 years. Some date the arrival to 65,000 years ago, which others reject.",
+  "sources": [
+    { "title": "Nature: Human occupation of northern Australia by 65,000 years ago (2017)", "url": "https://doi.org/10.1038/nature22968", "gives": [-63000, null], "read": "abstract", "says": "Human occupation began around 65,000 years ago" },
+    { "title": "Proceedings of the National Academy of Sciences: When did Homo sapiens first reach Southeast Asia and Sahul? (2018)", "url": "https://doi.org/10.1073/pnas.1808385115", "read": "abstract", "argued": true, "says": "Anatomically modern humans (Homo sapiens, AMH) began spreading across Eurasia from Africa and adjacent Southwest Asia about 50,000-55,000 years ago (ca 50-55 ka). ... We find that an age estimate of >50 ka for this site is unlikely to be valid." },
+    { "title": "Nature: A genomic history of Aboriginal Australia (2016)", "url": "https://doi.org/10.1038/nature18299", "gives": [null, 2026], "read": "abstract", "says": "Here we generate high-coverage genomes for 83 Aboriginal Australians (speakers of Pama" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Aboriginal Australians", "url": "https://en.wikipedia.org/wiki/Aboriginal_Australians" }
+  ],
+  "phases": [
+    { "from": -63000, "to": -48001, "certainty": "disputed", "shape": [[112, -22], [122, -16], [130, -10.6], [137, -10.8], [142.6, -9.8], [147, -18], [154, -25], [154, -34], [149.5, -44], [144, -44], [137, -37], [129, -33], [114, -36]] },
+    { "from": -48000, "to": 2026, "shape": [[112, -22], [122, -16], [130, -10.6], [137, -10.8], [142.6, -9.8], [147, -18], [154, -25], [154, -34], [149.5, -44], [144, -44], [137, -37], [129, -33], [114, -36]] }
+  ]
+}

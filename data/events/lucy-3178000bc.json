@@ -1,0 +1,19 @@
+{
+  "year": -3178000,
+  "when": { "kind": "about", "method": "argon", "certainty": "good" },
+  "label": "Lucy (AL 288-1)",
+  "tier": "minor",
+  "desc": "Lucy is the skeleton of an Australopithecus afarensis, found in 1974 at Hadar, Ethiopia. Argon dating of the volcanic ash layers around her puts her at about 3.18 million years ago. A 2016 study of her bones proposed that she died after a fall, probably out of a tall tree.",
+  "remains": { "kind": "afarensis", "by": "form", "site": "Hadar, Ethiopia", "at": [40.6, 11.2], "found": 1974, "part": "A partial skeleton", "dated": "layer", "now": "National Museum of Ethiopia, Addis Ababa" },
+  "sources": [
+    { "title": "Geology: Age of Lucy and the First Family: Single-crystal 40Ar/39Ar dating of the Denen Dora and lower Kada Hadar members of the Hadar Formation, Ethiopia (1994)", "url": "https://doi.org/10.1130/0091-7613(1994)022<0006:aolatf>2.3.co;2", "gives": [-3178000], "read": "abstract", "says": "Single-crystal laser-fusion 40Ar/39Ar analyses on previously undatable tephra deposits provide the first reliable dates for the important hominid fossils popularly called \"Lucy\" and the \"First Family,\"here dated to 3.18 and 3.20 Ma, respectively." },
+    { "title": "Smithsonian Human Origins: AL 288-1", "url": "https://humanorigins.si.edu/evidence/human-fossils/fossils/al-288-1", "read": "page", "says": "Site: Hadar, Ethiopia Year of Discovery: 1974 ... Species: Australopithecus afarensis ... Partial skeletons like hers" },
+    { "title": "Nature: Perimortem fractures in Lucy suggest mortality from fall out of tall tree (2016)", "url": "https://doi.org/10.1038/nature19332", "read": "abstract", "says": "The Pliocene fossil 'Lucy' (Australopithecus afarensis) was discovered in the Afar region of Ethiopia in 1974 ... her death can be attributed to injuries resulting from a fall, probably out of a tall tree" },
+    { "title": "PLOS ONE: Limb Bone Structural Proportions and Locomotor Behavior in A.L. 288-1 (\"Lucy\") (2016)", "url": "https://doi.org/10.1371/journal.pone.0166095", "read": "full", "says": "original specimens are housed in the National Museum of Ethiopia, Addis Ababa, Ethiopia" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Lucy (hominid)", "url": "https://en.wikipedia.org/wiki/Lucy_(hominid)" },
+    { "title": "Wikipedia: Hadar, Ethiopia", "url": "https://en.wikipedia.org/wiki/Hadar,_Ethiopia" }
+  ],
+  "checked": "2026-12-24"
+}

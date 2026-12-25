@@ -1,0 +1,14 @@
+{
+  "year": 100,
+  "label": "Moche Culture",
+  "tier": "minor",
+  "desc": "On the north coast of Peru from about 100 to 800 AD, the Moche built monumental tomb complexes for their elite. Their pottery includes vessels that show human faces. Researchers speak of northern and southern Moche polities rather than one state.",
+  "sources": [
+    { "title": "PLoS ONE: Pastoralism in Northern Peru during Pre-Hispanic Times: Insights from the Mochica Period (100 to 800 AD) Based on Stable Isotopic Analysis of Domestic Camelids (2014)", "url": "https://doi.org/10.1371/journal.pone.0087559", "gives": [100, 800], "read": "full", "says": "Insights from the Mochica Period (100–800 AD)" },
+    { "title": "UF Journal of Undergraduate Research: Northern and Southern Moche: The Stylistic Distinctions of Face-Neck Vessels Across Regions (2018)", "url": "https://doi.org/10.32473/ufjur.v20i1.106256", "read": "full", "says": "monumental funerary complexes for the elite. ... By comparing vessels produced contemporaneously by Northern and Southern Moche polities" }
+  ],
+  "reading": [
+    { "title": "Wikipedia: Moche culture", "url": "https://en.wikipedia.org/wiki/Moche_culture" }
+  ],
+  "checked": "2026-12-23"
+}
