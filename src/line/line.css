@@ -82,12 +82,12 @@ html, body.page-line { height: 100%; overflow: hidden; overscroll-behavior: none
 .panel-sources h3 { font: 500 13px/1.3 var(--mono); color: var(--muted); padding-bottom: 6px; border-bottom: 1px solid var(--line); }
 .panel-map { flex: none; display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 16px; margin-top: 6px; }
 .panel.has-more .panel-map { border-top: 1px solid var(--line); margin-top: 0; }
-.panel-map a, .panel-cite {
+.panel-map a, .panel-fix a, .panel-cite {
   display: inline-flex; align-items: center; min-height: 44px; color: var(--ink);
   font: 500 13px/1.3 var(--mono);
   text-decoration: underline; text-underline-offset: 3px;
 }
-.panel-map a:hover, .panel-cite:hover { color: var(--accent); }
+.panel-map a:hover, .panel-fix a:hover, .panel-cite:hover { color: var(--accent); }
 .panel-cite[hidden], .panel-map a[hidden] { display: none; }
 .panel-foot {
   flex: none;
