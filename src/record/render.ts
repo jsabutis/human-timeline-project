@@ -6,7 +6,7 @@ import { agoText, formatYear, splitTitle, TIMELINE_START, whenText, type Remains
 import { bibtex, cite, cslJson, linkOf, ris, STYLES, type Item } from '../shared/cite'
 import { esc, renderHead, renderHeader } from '../shared/render'
 import { citeHtml } from './cite-html'
-import { recordPath, SITE_NAME, SITE_URL, type RecordKind } from '../shared/site'
+import { fixPath, recordPath, SITE_NAME, SITE_URL, type RecordKind } from '../shared/site'
 import { slugsFor } from '../shared/slugs'
 
 interface Source { title: string; url: string; says?: string; read?: keyof typeof READ_WORDS; gives?: (number | null)[] }
@@ -333,7 +333,7 @@ ${e.remains ?? ''}
           <p class="r-advice">An AI model read the sources, and no historian has reviewed this entry. To state a fact, cite the original source. Cite this page when you use our compilation.</p>${styles}
           <p class="sr-only" role="status" id="copied"></p>
           <ul class="files" aria-label="Citation files for this entry">${file('bib', 'BibTeX')}${file('ris', 'RIS')}${file('json', 'CSL JSON')}</ul>
-          <p class="r-advice"><a href="https://github.com/jsabutis/human-timeline-project/issues/new?template=fix.yml">Suggest a fix for this entry on GitHub</a></p>
+          <p class="r-advice"><a href="${esc(fixPath(e.name))}">Suggest a fix for this entry on GitHub</a></p>
         </div>
       </section>
     </article>

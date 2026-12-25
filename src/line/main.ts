@@ -5,7 +5,7 @@ import { Timeline, MAX_PPY } from './timeline'
 import {
   sortedEvents, formatYear, splitTitle, whenText, type Source, type TimelineEvent, TIMELINE_END, TIMELINE_START,
 } from '../data/events'
-import { recordPath } from '../shared/site'
+import { fixPath, recordPath } from '../shared/site'
 import { split } from '../shared/wiki'
 
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T
@@ -137,6 +137,7 @@ function showPanel(ev: TimelineEvent | null) {
   $<HTMLAnchorElement>('panel-record').href = recordPath('events', ev.id)
   showSources(ev)
   $<HTMLAnchorElement>('panel-map').href = `/#y=${ev.year}`
+  $<HTMLAnchorElement>('panel-fix').href = fixPath(ev.label)
   $('panel-count').textContent = `Event ${sortedEvents.indexOf(ev) + 1} of ${sortedEvents.length}`
   if (panel.hidden) panel.hidden = false, panel.dataset.fresh = '1'
   setLines(year, how, title, desc, found)

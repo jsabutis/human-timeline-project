@@ -5,7 +5,7 @@ import gsap from 'gsap'
 import { formatYear } from '../data/events'
 import type { Moment } from '../data/moments'
 import { setLines } from '../shared/lines'
-import { recordPath, type RecordKind } from '../shared/site'
+import { fixPath, recordPath, type RecordKind } from '../shared/site'
 import type { Contemporary } from './alive'
 import type { LayerId } from './layers'
 import type { Nearby } from './nearby'
@@ -73,6 +73,12 @@ const n = (v: number) => Math.round(v).toLocaleString('en-US')
 function record(kind: RecordKind, id: string) {
   const a = el('a', 'panel-record', 'Record and citation')
   a.href = a.dataset.key = recordPath(kind, id)
+  return a
+}
+
+function fix(name: string) {
+  const a = el('a', 'panel-record', 'Suggest a fix')
+  a.href = a.dataset.key = fixPath(name)
   return a
 }
 
@@ -203,7 +209,7 @@ export class Panel {
     if (v.desc) out.push(el('p', 'panel-desc prose', v.desc))
     out.push(el('p', 'panel-sure prose', v.sure))
     // states have no record page
-    if (v.id) out.push(record('peoples', v.id))
+    if (v.id) out.push(record('peoples', v.id), fix(v.name))
     if (v.here.length) out.push(this.sameLand('On the same land', v.year, v.here))
 
     const alive = el('div', 'panel-part')
@@ -254,16 +260,16 @@ export class Panel {
     if (v.desc) out.push(el('p', 'panel-desc prose', v.desc))
     out.push(el('p', 'panel-sure prose', v.note))
     if (v.here.length) out.push(this.sameLand('On this land', v.year, v.here))
-    return [...out, this.sources(v.sources, v.reading)]
+    return [...out, this.sources(v.sources, v.reading), fix(v.name)]
   }
 
   private route(v: RouteView) {
-    return [this.title(v.name), this.facts(v.facts), el('p', 'panel-desc prose', v.desc), el('p', 'panel-sure prose', v.sure), record('routes', v.id), this.sources(v.sources, v.reading)]
+    return [this.title(v.name), this.facts(v.facts), el('p', 'panel-desc prose', v.desc), el('p', 'panel-sure prose', v.sure), record('routes', v.id), fix(v.name), this.sources(v.sources, v.reading)]
   }
 
   private remains(v: RemainsView) {
     return [this.title(v.name), this.facts([v.when, v.where]), el('p', 'panel-desc prose', v.desc),
-      ...(v.here.length ? [this.sameLand('On this land', v.year, v.here)] : []), this.sources(v.sources, v.reading), record('events', v.id)]
+      ...(v.here.length ? [this.sameLand('On this land', v.year, v.here)] : []), this.sources(v.sources, v.reading), record('events', v.id), fix(v.name)]
   }
 
   private siteRow(s: SiteRow) {
