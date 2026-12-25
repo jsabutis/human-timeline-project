@@ -4,7 +4,7 @@ See who was alive at the same time, anywhere on Earth, on a map where every coun
 
 **Live site:** https://humantimelineproject.pages.dev
 
-![A world map showing the states and peoples of one year](docs/map.png)
+![The year moving from 3000 BC to 2000 AD while states and peoples appear on the world map](docs/years.gif)
 
 The site has a world map of states and peoples with a year control, a zoomable timeline from 100,000 BC to today, and a record page with sources and citations for every entry. It runs as static files, with no accounts and no tracking.
 
