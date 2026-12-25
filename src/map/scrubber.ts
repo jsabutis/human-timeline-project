@@ -163,6 +163,9 @@ export class Scrubber {
       for (const c of this.counts) ctx.lineTo(this.xOf(c.year), base - (c.n / top) * 30)
       ctx.lineTo(this.xOf(this.counts[this.counts.length - 1].year), base)
       ctx.fill()
+      // Named over the start of the shape, where it is still low.
+      ctx.fillStyle = MUTED
+      ctx.fillText('States on record', this.xOf(this.counts[0].year) + 4, base - 16)
     }
 
     let right = -Infinity
