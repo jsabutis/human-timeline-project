@@ -1,13 +1,15 @@
 {
-  "year": -10900,
-  "when": { "kind": "about", "method": "unstated", "certainty": "disputed" },
-  "label": "Younger Dryas Impact",
+  "year": -11000,
+  "when": { "kind": "about", "method": "unstated", "certainty": "approximate" },
+  "label": "Younger Dryas",
   "tier": "major",
-  "desc": "A disputed idea that a comet or asteroid struck about 12,900 years ago and helped set off the Younger Dryas, a sharp return to cold. A 2023 review rejected it, noting that no crater of that date has been found. Graham Hancock argues that the comet destroyed an advanced Ice Age civilisation, whose survivors carried its knowledge abroad.",
+  "desc": "A sharp return to cold that began about 13,000 years ago, while the world was warming out of the last ice age, and ended about 11,700 years ago. Scientists widely link it to a disruption of the Atlantic Ocean's overturning circulation, which carries warm water north.",
   "sources": [
-    { "title": "PNAS: Evidence for an extraterrestrial impact 12,900 years ago that contributed to the megafaunal extinctions and the Younger Dryas cooling (2007)", "url": "https://doi.org/10.1073/pnas.0706977104", "gives": [-10900], "read": "abstract", "says": "we provide evidence for an extraterrestrial (ET) impact event at approximately equal 12.9 ka, which we hypothesize caused abrupt environmental changes that contributed to YD cooling" },
-    { "title": "Earth Science Reviews: Comprehensive refutation of the Younger Dryas Impact Hypothesis (YDIH), by Holliday and others (2023)", "url": "https://doi.org/10.1016/j.earscirev.2023.104502", "argued": true, "read": "abstract", "says": "No craters have been identified that date to the onset of the Younger Dryas." },
-    { "title": "Graham Hancock: Magicians of the Gods (2015)", "url": "https://grahamhancock.com/magicians/", "read": "page", "says": "an advanced civilization that flourished during the Ice Age was destroyed in the global cataclysms between 12,800 and 11,600 years ago. But there were survivors" }
+    { "title": "Paleoceanography: The age and origin of the Younger Dryas climate event in Greenland ice cores, by Fairbanks (1990)", "url": "https://doi.org/10.1029/pa005i006p00937", "gives": [-11000], "read": "abstract", "says": "The Younger Dryas chronozone, defined as 11,000 to 10,000 14C years B.P., corresponds to 13,000 to 11,700 calendar years B.P." },
+    { "title": "Science Advances: Surface freshening in the subpolar North Atlantic sustaining the weakened AMOC during the late Younger Dryas (2026)", "url": "https://doi.org/10.1126/sciadv.adv6220", "read": "abstract", "says": "The Younger Dryas (YD) cold event is widely attributed to a disruption of the Atlantic Meridional Overturning Circulation (AMOC)" }
   ],
-  "checked": "2026-12-23"
+  "reading": [
+    { "title": "Wikipedia: Younger Dryas", "url": "https://en.wikipedia.org/wiki/Younger_Dryas" }
+  ],
+  "checked": "2026-12-26"
 }

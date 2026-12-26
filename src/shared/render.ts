@@ -363,7 +363,7 @@ export function renderMethod(): string {
       <div class="m-text">
         <p>Dates before about 3000 BC come from radiocarbon, uranium series and luminescence methods. Most are ranges, often thousands of years wide, and a stem marks only one point in them. Treat every stem in the deep past as a best estimate.</p>
         <p>Pick an early event and a red bar shows its dates. A hatched bar is one date somewhere inside a range, and a solid bar is something that lasted. A bar that fades to the left is a minimum age, so the real one may be older. A soft mark means about that year, and no bar means the age is unknown. We copy each range from a source and never work one out ourselves.</p>
-        <p>There is no year zero. The ruler counts 1 BC straight into 1 AD, as historians do. A few entries describe ideas that are still argued over, such as a cosmic impact at the start of the Younger Dryas. Their text says so.</p>
+        <p>There is no year zero. The ruler counts 1 BC straight into 1 AD, as historians do. A few entries describe ideas that are still argued over. Their text says so.</p>
       </div>
     </section>
 
