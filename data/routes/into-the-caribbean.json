@@ -1,0 +1,53 @@
+{
+  "name": "Arawak voyages into the Caribbean",
+  "kind": "people",
+  "certainty": "good",
+  "desc": "Farmers and potters related to Arawak speakers moved by sea from northeast South America up the island chain. They had reached the larger islands by about 300 AD and largely replaced the earlier islanders.",
+  "sources": [
+    {
+      "title": "Nature: A genetic history of the pre-contact Caribbean, by Fernandes and others (2020)",
+      "url": "https://doi.org/10.1038/s41586-020-03053-2",
+      "gives": [
+        -500,
+        300
+      ],
+      "read": "abstract",
+      "says": "ceramic use and intensified agriculture mark a shift from the Archaic to the Ceramic Age at around 2,500 years ago ... these people moved through the Lesser Antilles and into the Greater Antilles at least 1,700 years ago"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Saladoid culture",
+      "url": "https://en.wikipedia.org/wiki/Saladoid_culture"
+    }
+  ],
+  "lines": [
+    [
+      [
+        -62.5,
+        9.8,
+        -500
+      ],
+      [
+        -61.7,
+        12.1,
+        -300
+      ],
+      [
+        -61.8,
+        17.1,
+        -100
+      ],
+      [
+        -66.5,
+        18.2,
+        100
+      ],
+      [
+        -71,
+        19,
+        300
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Polynesians meet South Americans",
+  "kind": "people",
+  "certainty": "good",
+  "desc": "DNA shows that Polynesians and Native Americans met around 1200 AD. Who crossed the ocean is still argued, so the two lines meet halfway.",
+  "sources": [
+    {
+      "title": "Nature: Native American gene flow into Polynesia predating Easter Island settlement, by Ioannidis and others (2020)",
+      "url": "https://doi.org/10.1038/s41586-020-2487-2",
+      "gives": [
+        1200,
+        1200
+      ],
+      "read": "abstract",
+      "says": "We find conclusive evidence for prehistoric contact of Polynesian individuals with Native American individuals (around AD 1200) contemporaneous with the settlement of remote Oceania"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Pre-Columbian transoceanic contact theories",
+      "url": "https://en.wikipedia.org/wiki/Pre-Columbian_transoceanic_contact_theories"
+    }
+  ],
+  "lines": [
+    [
+      [
+        -140,
+        -9.5,
+        1200
+      ],
+      [
+        -109,
+        -4,
+        1200
+      ]
+    ],
+    [
+      [
+        -77.5,
+        3.5,
+        1200
+      ],
+      [
+        -109,
+        -4,
+        1200
+      ]
+    ]
+  ]
+}

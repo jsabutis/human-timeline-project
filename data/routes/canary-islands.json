@@ -1,0 +1,43 @@
+{
+  "name": "Settling the Canary Islands",
+  "kind": "people",
+  "certainty": "approximate",
+  "desc": "People from North Africa crossed to the Canary Islands during the first thousand years AD. Ancient DNA and archaeology suggest they came in two separate movements.",
+  "sources": [
+    {
+      "title": "PLOS ONE: Mitogenomes illuminate the origin and migration patterns of the indigenous people of the Canary Islands, by Fregel and others (2019)",
+      "url": "https://doi.org/10.1371/journal.pone.0209125",
+      "gives": [
+        1,
+        1000
+      ],
+      "read": "abstract",
+      "says": "four new Canarian-specific lineages (H1e1a9, H4a1e, J2a2d1a and L3b1a12) whose coalescence dates correlate with the estimated time for the colonization of the islands (1st millennia CE)"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Guanches",
+      "url": "https://en.wikipedia.org/wiki/Guanches"
+    }
+  ],
+  "lines": [
+    [
+      [
+        -10,
+        29.5,
+        1
+      ],
+      [
+        -13.6,
+        29,
+        500
+      ],
+      [
+        -16.5,
+        28.3,
+        1000
+      ]
+    ]
+  ]
+}

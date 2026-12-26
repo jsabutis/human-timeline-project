@@ -1,0 +1,57 @@
+{
+  "name": "Anglo-Saxons cross to Britain",
+  "kind": "people",
+  "certainty": "approximate",
+  "desc": "Ancient DNA shows many people crossing the North Sea into England in the early Middle Ages. The years drawn here, about 450 to 700, are our estimate.",
+  "estimate": true,
+  "sources": [
+    {
+      "title": "Nature: The Anglo-Saxon migration and the formation of the early English gene pool, by Gretzinger and others (2022)",
+      "url": "https://doi.org/10.1038/s41586-022-05247-2",
+      "read": "abstract",
+      "says": "implying large-scale substantial migration across the North Sea into Britain during the Early Middle Ages"
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wikipedia: Anglo-Saxon settlement of Britain",
+      "url": "https://en.wikipedia.org/wiki/Anglo-Saxon_settlement_of_Britain"
+    }
+  ],
+  "lines": [
+    [
+      [
+        8.6,
+        53.8,
+        450
+      ],
+      [
+        4,
+        53.6,
+        500
+      ],
+      [
+        1,
+        52.7,
+        550
+      ]
+    ],
+    [
+      [
+        8.3,
+        55.5,
+        450
+      ],
+      [
+        3,
+        55,
+        550
+      ],
+      [
+        -0.3,
+        53.5,
+        700
+      ]
+    ]
+  ]
+}
