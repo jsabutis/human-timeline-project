@@ -194,8 +194,8 @@ kbd {
   font: 400 13px/1.5 var(--mono);
 }
 .foot-name { grid-column: 1 / span 5; font-weight: 500; }
-.foot-note { grid-column: 6 / span 4; color: var(--muted); }
-.foot-links { grid-column: 10 / span 3; display: flex; gap: 18px; justify-content: flex-end; list-style: none; flex-wrap: wrap; }
+.foot-note { grid-column: 6 / span 3; color: var(--muted); }
+.foot-links { grid-column: 9 / span 4; display: flex; column-gap: 6px; justify-content: flex-end; list-style: none; flex-wrap: wrap; }
 .foot-links a { text-decoration: none; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; }
 .foot-links a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 

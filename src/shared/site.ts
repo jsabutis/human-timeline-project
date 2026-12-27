@@ -7,8 +7,11 @@ export const SITE_URL = 'https://humantimelineproject.pages.dev'
 
 /** The public repository, where corrections are sent. */
 export const SITE_REPO = 'https://github.com/jsabutis/human-timeline-project'
-/** The correction form, with the entry's name filled in. `entry` is the field's id in .github/ISSUE_TEMPLATE/fix.yml. */
-export const fixPath = (entry: string) => `${SITE_REPO}/issues/new?template=fix.yml&entry=${encodeURIComponent(entry)}`
+/** The site's own form, with the entry's name filled in. No account needed. */
+export const fixPath = (entry: string) => `/submit/?entry=${encodeURIComponent(entry)}`
+
+/** Public by design. This is Cloudflare's test key: release-check fails until the real widget key is here. */
+export const TURNSTILE_SITE_KEY = '1x00000000000000000000AA'
 
 export type RecordKind = 'events' | 'peoples' | 'routes'
 /** The address of an entry's own page. It is cited, so it must not change once the site is live. */

@@ -333,7 +333,7 @@ ${e.remains ?? ''}
           <p class="r-advice">An AI model read the sources, and no historian has reviewed this entry. To state a fact, cite the original source. Cite this page when you use our compilation.</p>${styles}
           <p class="sr-only" role="status" id="copied"></p>
           <ul class="files" aria-label="Citation files for this entry">${file('bib', 'BibTeX')}${file('ris', 'RIS')}${file('json', 'CSL JSON')}</ul>
-          <p class="r-advice"><a href="${esc(fixPath(e.name))}">Suggest a fix for this entry on GitHub</a></p>
+          <p class="r-advice"><a href="${esc(fixPath(e.name))}">Suggest a fix for this entry</a></p>
         </div>
       </section>
     </article>

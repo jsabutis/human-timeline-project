@@ -37,6 +37,8 @@ async function open(url, { width = 1440, height = 900, js = true, permissions = 
   const page = await context.newPage(), errors = []
   page.on('pageerror', (e) => errors.push(e.message))
   page.on('console', (m) => m.type() === 'error' && errors.push(m.text()))
+  // The bot check is Cloudflare's script, and it never lets the network go quiet.
+  await page.route('https://challenges.cloudflare.com/**', (r) => r.fulfill({ contentType: 'text/javascript', body: '' }))
   await page.goto(base + url)
   await page.waitForLoadState('networkidle')
   return { context, page, errors }
@@ -652,7 +654,7 @@ async function research() {
 
   const map = fs.readFileSync(path.join(dist, 'sitemap.xml'), 'utf8')
   const locs = [...map.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => new URL(m[1]).pathname)
-  const pages = ['/', '/line/', '/events/', '/research/', '/research/compare/', '/research/dates/', '/method/']
+  const pages = ['/', '/line/', '/events/', '/research/', '/research/compare/', '/research/dates/', '/method/', '/submit/']
   const expected = [...pages, ...events.map((e) => `/events/${e.id}/`), ...peoples.map((e) => `/peoples/${e.id}/`), ...routes.map((e) => `/routes/${e.id}/`)]
   check('the sitemap lists every page once', String([...locs].sort()) === String(expected.sort()) ? [] : [`${locs.length} addresses, expected ${expected.length}`], `${locs.length} addresses`)
 
@@ -696,7 +698,7 @@ async function research() {
   // The map with its panel open, at the link a people's own page carries.
   const picked = /href="(\/#y=[^"]*)"/.exec(fs.readFileSync(path.join(dist, 'peoples', peoples[0].id, 'index.html'), 'utf8'))[1].replace('&amp;', '&')
   for (const [width, height] of [[320, 640], [360, 740], [390, 844], [520, 900], [568, 320], [768, 1024], [1440, 900]]) {
-    for (const url of ['/', picked, '/line/', '/events/', '/research/', '/method/', record, '/404.html']) {
+    for (const url of ['/', picked, '/line/', '/events/', '/research/', '/method/', '/submit/', record, '/404.html']) {
       const { context, page } = await open(url, { width, height })
       if (url.includes('who=')) await page.waitForSelector('#panel h2')
       const found = await page.evaluate(() => {
@@ -712,12 +714,12 @@ async function research() {
           if (!a.contains(hit)) out.push(`${a.textContent.trim()} is covered`)
         }
         const hidden = all.filter((a) => !a.offsetParent).map((a) => a.textContent.trim())
-        if (links.length !== 5) out.push(`hidden: ${hidden.join() || 'nothing'}`)
+        if (links.length !== 6) out.push(`hidden: ${hidden.join() || 'nothing'}`)
         if (!document.querySelector('.site-foot') || document.querySelector('.foot-links a[href="/research/"]')) return out
         return [...out, 'the footer has no Research link']
       })
       const current = await page.$$eval('.nav a[aria-current=page]', (els) => els.map((e) => e.textContent.trim()).join())
-      const want = url === '/404.html' ? '' : url.startsWith('/events') ? 'Index' : url === '/research/' ? 'Research' : url === '/method/' ? 'Method' : url === '/line/' ? 'Line' : 'Map'
+      const want = url === '/404.html' ? '' : url.startsWith('/events') ? 'Index' : url === '/research/' ? 'Research' : url === '/method/' ? 'Method' : url === '/submit/' ? 'Submit' : url === '/line/' ? 'Line' : 'Map'
       if (current !== want) found.push(`current is "${current}", expected "${want}"`)
       menu.push(...[...new Set(found)].map((f) => `${url} at ${width}: ${f}`))
       await context.close()

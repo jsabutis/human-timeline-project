@@ -10,7 +10,7 @@ import { citeStyles, kindOf, type Kind } from '../record/render'
 import { split } from './wiki'
 import type { Item } from './cite'
 import { counts } from './counts'
-import { recordPath, SITE_NAME, SITE_SHORT, SITE_URL } from './site'
+import { recordPath, SITE_NAME, SITE_REPO, SITE_SHORT, SITE_URL, TURNSTILE_SITE_KEY } from './site'
 
 /** Placeholder until the site has a domain. */
 
@@ -23,7 +23,7 @@ const about = (y: number) => formatYear(Math.round(y / 1000) * 1000)
 const are = (v: number) => `${n(v)} ${v === 1 ? 'is' : 'are'}`
 const listed = (names: string[]) => names.length < 2 ? names.join('') : `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`
 
-type Page = 'line' | 'map' | 'events' | 'method' | 'research' | 'compare' | 'dates' | 'notfound'
+type Page = 'line' | 'map' | 'events' | 'method' | 'research' | 'compare' | 'dates' | 'submit' | 'notfound'
 
 const META: Record<Page, { title: string; desc: string; path: string }> = {
   line: {
@@ -53,6 +53,7 @@ const META: Record<Page, { title: string; desc: string; path: string }> = {
   },
   compare: { title: `Compare states and peoples through time | ${SITE_NAME}`, desc: 'Pick states and peoples, or a continent, and see which overlapped, as bars on one line of years with events above.', path: '/research/compare/' },
   dates: { title: `Date converter and radiocarbon calibration | ${SITE_NAME}`, desc: 'Convert between BC and AD, BP, years ago and b2k, and calibrate a single radiocarbon age with the IntCal20 curve, in your browser.', path: '/research/dates/' },
+  submit: { title: `Submit a correction or an addition | ${SITE_NAME}`, desc: 'Report a wrong date or claim, or tell us about a people, place or event that is missing. No account is needed.', path: '/submit/' },
   notfound: {
     title: `Off the line | ${SITE_NAME}`,
     desc: 'This page does not exist on the ruler.',
@@ -109,6 +110,7 @@ export function renderHeader(page: string): string {
           ${link('/events/', 'Index', 'events')}
           ${link('/research/', 'Research', 'research')}
           ${link('/method/', 'Method', 'method')}
+          ${link('/submit/', 'Submit', 'submit')}
         </ul>
       </nav>
     </header>`
@@ -626,6 +628,40 @@ ${block('terms', 'Terms', prose(
     <script type="application/json" id="self">${JSON.stringify(self).replace(/</g, '\\u003c')}</script>`
 }
 
+export function renderSubmit(): string {
+  const field = (id: string, label: string, control: string, help = '', cls = '') => `
+          <div class="s-field${cls}">
+            <label for="s-${id}">${label}</label>
+            ${control}${help ? `
+            <p class="s-help" id="s-${id}-help">${help}</p>` : ''}
+          </div>`
+
+  return `
+    <section class="m-hero" aria-labelledby="s-h">
+      <h1 id="s-h">Submit</h1>
+      <p class="m-lede">Report a wrong date or claim, or tell us about a people, place or event that is missing. You do not need an account.</p>
+    </section>
+
+    <section class="m-block" aria-labelledby="form-h">
+      <h2 id="form-h">Your message</h2>
+      <div class="s-body">
+        <form class="s-form" id="submit-form" method="post" action="/api/submit">${field('kind', 'What is it about?', `<select id="s-kind" name="kind">
+              <option value="wrong">A wrong date or claim</option>
+              <option value="missing">Something is missing</option>
+              <option value="other">Something else</option>
+            </select>`)}${field('entry', 'Which entry? (optional)', `<input id="s-entry" name="entry" type="text" maxlength="300" aria-describedby="s-entry-help" />`, 'Give its name, or paste the address of its page.')}${field('message', 'What should we know?', `<textarea id="s-message" name="message" required minlength="2" maxlength="5000" rows="6"></textarea>`)}${field('source', 'Your source', `<textarea id="s-source" name="source" required maxlength="2000" rows="3" aria-describedby="s-source-help"></textarea>`, 'A link or a full citation that we can check. A wiki alone is not enough.')}${field('name', 'Your name (optional)', `<input id="s-name" name="name" type="text" maxlength="120" autocomplete="name" />`, '', ' s-half')}${field('email', 'Your email (optional)', `<input id="s-email" name="email" type="email" maxlength="254" autocomplete="email" aria-describedby="s-email-help" />`, 'Only used if we have a question for you.', ' s-half')}
+          <div class="s-trap" aria-hidden="true"><label>Leave this empty <input name="website" type="text" tabindex="-1" autocomplete="off" /></label></div>
+          <div class="cf-turnstile" data-sitekey="${TURNSTILE_SITE_KEY}" data-theme="light" data-size="flexible"></div>
+          <button type="submit" class="btn">Send</button>
+          <p class="s-status" role="status"></p>
+          <noscript><p class="s-status is-error">This form needs JavaScript to run in your browser.</p></noscript>
+        </form>
+        <p class="s-help">Your message is emailed to the person who keeps the site and is not published. Cloudflare Turnstile checks that you are not a bot. If you use GitHub, you can also <a href="${SITE_REPO}/issues/new?template=fix.yml">open an issue there</a>.</p>
+      </div>
+    </section>
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>`
+}
+
 export function renderFooter(): string {
   return `<footer class="site-foot">
       <p class="foot-name">${SITE_NAME}</p>
@@ -636,6 +672,7 @@ export function renderFooter(): string {
         <li><a href="/events/">Index</a></li>
         <li><a href="/research/">Research</a></li>
         <li><a href="/method/">Method</a></li>
+        <li><a href="/submit/">Submit</a></li>
         <li><a href="#top">Back to top</a></li>
       </ul>
     </footer>`

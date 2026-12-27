@@ -13,7 +13,7 @@ import { downloads } from './scripts/downloads.mjs'
 import { spansFile } from './scripts/build-spans.mjs'
 import { records, type Page } from './src/record/render'
 import { SITE_URL } from './src/shared/site'
-import { renderEvents, renderMethod, renderResearch, renderHeader, renderMeta, renderFooter } from './src/shared/render'
+import { renderEvents, renderMethod, renderResearch, renderSubmit, renderHeader, renderMeta, renderFooter } from './src/shared/render'
 
 const pages = {
   map: resolve(__dirname, 'index.html'),
@@ -23,6 +23,7 @@ const pages = {
   research: resolve(__dirname, 'research/index.html'),
   compare: resolve(__dirname, 'research/compare/index.html'),
   dates: resolve(__dirname, 'research/dates/index.html'),
+  submit: resolve(__dirname, 'submit/index.html'),
   notfound: resolve(__dirname, '404.html'),
   // A template, not a page: recordPages() fills it for every entry and removes it.
   record: resolve(__dirname, 'record/index.html'),
@@ -39,6 +40,7 @@ function staticPages(): Plugin {
         .replace('<!--EVENTS-->', () => renderEvents(remainsOf(), json('data/kinds.json')))
         .replace('<!--METHOD-->', () => renderMethod())
         .replace('<!--RESEARCH-->', () => renderResearch(Object.entries(allDownloads()).map(([name, f]) => ({ name, bytes: Buffer.byteLength(f.body), count: f.count, unit: f.unit }))))
+        .replace('<!--SUBMIT-->', () => renderSubmit())
         .replace('<!--FOOTER-->', () => renderFooter())
     },
   }
@@ -84,7 +86,7 @@ const allDownloads = (): Record<string, { body: string; type: string; count: num
 
 /** Every address a search engine should know: the pages, then every record page. */
 const sitemap = () => {
-  const paths = ['/', '/line/', '/events/', '/research/', '/research/compare/', '/research/dates/', '/method/', ...allRecords().map((p) => p.path)]
+  const paths = ['/', '/line/', '/events/', '/research/', '/research/compare/', '/research/dates/', '/method/', '/submit/', ...allRecords().map((p) => p.path)]
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${paths.map((p) => `<url><loc>${SITE_URL}${p}</loc></url>`).join('\n')}

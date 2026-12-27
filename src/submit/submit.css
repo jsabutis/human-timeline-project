@@ -1,0 +1,23 @@
+/* /submit/: the blocks of the method page and one form. */
+@import '../pages/pages.css';
+
+.s-body { grid-column: 6 / span 7; min-width: 0; }
+.s-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; }
+.s-field { grid-column: 1 / -1; min-width: 0; }
+.s-half { grid-column: span 1; }
+.s-field label { display: block; font: 500 13px/1.5 var(--mono); margin-bottom: 4px; }
+.s-field :is(input, select, textarea) {
+  display: block; width: 100%; min-height: 48px; padding: 0 12px; border: 1px solid var(--ink); border-radius: 0;
+  background: var(--ground); color: var(--ink); font: 400 17px/1.4 var(--sans);
+}
+.s-field textarea { padding: 10px 12px; min-height: 140px; resize: vertical; }
+.s-help { font-size: 14px; color: var(--muted); margin-top: 6px; text-wrap: pretty; }
+/* The honeypot: people never see it, and bots read the HTML anyway. */
+.s-trap { display: none; }
+.s-form > :is(.cf-turnstile, .btn, .s-status, noscript) { grid-column: 1 / -1; justify-self: start; }
+.s-status { max-width: 36em; text-wrap: pretty; font-weight: 600; }
+.s-status.is-error { color: var(--accent); }
+.s-status:empty { display: none; }
+
+@media (max-width: 899px) { .s-body { margin-top: 20px; } }
+@media (max-width: 599px) { .s-half { grid-column: 1 / -1; } }

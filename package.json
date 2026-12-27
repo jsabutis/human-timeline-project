@@ -21,7 +21,7 @@
     "gaps": "node scripts/gaps.mjs",
     "release-check": "node scripts/check-release.mjs",
     "rank-report": "node scripts/rank-report.mjs",
-    "test": "node --test scripts/source-rank.test.mjs"
+    "test": "node --test scripts/source-rank.test.mjs scripts/submit.test.mjs"
   },
   "devDependencies": {
     "axe-core": "^4.14.1",

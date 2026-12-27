@@ -57,6 +57,7 @@ research/index.html     Research hub: tools, downloads, field guide, how to cite
 research/compare/       Peoples and states side by side on one time axis
 research/dates/         Year conversion and radiocarbon calibration
 record/index.html       Template for the record pages, filled for every entry by recordPages() in vite.config.ts
+submit/index.html       Form for corrections and additions, posting to functions/api/submit.js (mailed, never stored)
 method/index.html       How to read the ruler and the map, keys, how sure we are, sources and licenses
 404.html                Off the line
 vite.config.ts          Injects meta, header, footer and page bodies from src/shared/render.ts
@@ -184,4 +185,4 @@ src/shared/wipe.ts      Page change curtain (one GSAP tween each way)
 
 - No photos or illustrations
 - No dark mode
-- No backend, accounts, social features or CMS
+- No accounts, social features, database or CMS. The only server code is the submit form's mailer (`functions/api/submit.js`)

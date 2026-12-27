@@ -6,11 +6,11 @@ See who was alive at the same time, anywhere on Earth, on a map where every coun
 
 ![The year moving from 3000 BC to 2000 AD while states and peoples appear on the world map](docs/years.gif)
 
-The site has a world map of states and peoples with a year control, a zoomable timeline from 100,000 BC to today, and a record page with sources and citations for every entry. It runs as static files, with no accounts and no tracking.
+The site has a world map of states and peoples with a year control, a zoomable timeline from 100,000 BC to today, and a record page with sources and citations for every entry. It runs as static files, plus one small function that mails the submit form, with no accounts and no tracking.
 
 ## Ways to help
 
-1. **Report a wrong date or claim.** [Open the form](https://github.com/jsabutis/human-timeline-project/issues/new?template=fix.yml) and link a source we can check. You do not need to know Git.
+1. **Report a wrong date or claim.** [Send it from the site](https://humantimelineproject.pages.dev/submit/) and link a source we can check. You do not need a GitHub account.
 2. **Add a people, a place or an event.** Each one is a single JSON file. [CONTRIBUTING.md](CONTRIBUTING.md) explains the fields and the source rules.
 3. **Improve the code.** TypeScript, Vite, Canvas 2D and GSAP, with no framework.
 

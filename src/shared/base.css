@@ -110,9 +110,14 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .nav a { padding: 0 7px; }
   .nav a::after { left: 7px; right: 7px; }
 }
-/* The smallest phones: five links still fit beside the name, set a size smaller. The map has no footer to hold one. */
-@media (max-width: 359px) {
-  .nav { margin-right: -2px; }
+@media (max-width: 429px) {
+  .nav a { padding: 0 3px; }
+  .nav a::after { left: 6px; right: 6px; }
+}
+/* The smallest phones: six links do not fit beside the name, so Map stands for home and the links take the row. */
+@media (max-width: 379px) {
+  .brand { display: none; }
+  .nav { flex: 1; justify-content: space-between; margin: 0 -2px; }
   .nav a { padding: 0 2px; font-size: 12px; letter-spacing: 0; }
   .nav a::after { left: 6px; right: 6px; }
 }

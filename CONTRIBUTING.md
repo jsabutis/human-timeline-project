@@ -4,7 +4,7 @@ Corrections matter most. If you know one people, place or date well, tell us, wi
 
 ## Without Git
 
-[Open the form](https://github.com/jsabutis/human-timeline-project/issues/new?template=fix.yml). Name the entry, say what is wrong and link your source.
+[Use the form on the site](https://humantimelineproject.pages.dev/submit/). Name the entry, say what is wrong and link your source.
 
 ## With a pull request
 
